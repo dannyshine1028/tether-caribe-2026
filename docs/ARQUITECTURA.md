@@ -33,14 +33,18 @@ una vez y queda en disco.
 
 ### Endpoints
 
-| Método | Ruta | Función |
-|---|---|---|
-| GET | `/api/health` | estado del modelo, backend (gpu/cpu), tiempo de carga |
-| GET | `/api/evidencia` | prueba de ejecución local para el jurado |
-| GET | `/api/inmuebles?rol=` | datos **según rol**, filtrado en el servidor |
-| POST | `/api/explicar` | explicación en lenguaje natural de un inmueble |
-| POST | `/api/plan` | justificación redactada de la medida de una zona |
-| POST | `/api/mensaje` | borrador de mensaje para un hogar (**nunca se envía**) |
+| Método | Ruta | Acceso | Función |
+|---|---|---|---|
+| GET | `/api/health` | público | estado del modelo, backend (gpu/cpu), tiempo de carga |
+| GET | `/api/evidencia` | público | prueba de ejecución local para el jurado |
+| POST | `/api/sesion` | público | valida la clave de un rol sin entregar datos |
+| GET | `/api/inmuebles?rol=` | según rol | datos **según rol**, autorizados en el servidor |
+| POST | `/api/explicar` | público | explicación en lenguaje natural de un inmueble |
+| POST | `/api/plan` | público | justificación redactada de la medida de una zona |
+| POST | `/api/mensaje` | público | borrador de mensaje para un hogar (**nunca se envía**) |
+| GET | `/api/export` | público | índice de exportaciones |
+| GET | `/api/openapi.json` | público | contrato OpenAPI 3.1 de toda la API |
+| GET | `/api/export/*.geojson\|csv\|json` | mixto | exportaciones (ver §4) |
 
 ### Configuración
 
@@ -49,6 +53,11 @@ una vez y queda en disco.
 | `PORT` / `HOST` | `8081` / `127.0.0.1` | solo escucha en loopback por defecto |
 | `QVAC_MODEL_PATH` | `models/Qwen3-0.6B-Q4_0.gguf` | permite apuntar a otro GGUF |
 | `QVAC_CTX` | `4096` | ventana de contexto |
+| `TP_CLAVE_PREVENCION` | clave de demostración | autoriza el tablero completo |
+| `TP_CLAVE_CAMPO` | clave de demostración | autoriza la lista de visitas |
+
+Sin `TP_CLAVE_*` el puente usa claves de demostración, lo imprime al arrancar y lo
+declara en `/api/health`. En una entidad las fija el despliegue y nunca viajan al cliente.
 
 ---
 
@@ -64,13 +73,11 @@ curl -s http://127.0.0.1:8081/api/health
 # {"modelo_listo":true,"ms_carga":7649,"backendDevice":"gpu", ...}
 ```
 
-Medición real en el equipo de desarrollo: carga **7,6 s**, primera respuesta **7,4 s**,
-**3,5 tok/s**, 152 tokens generados, backend GPU.
+Medición real: carga **7,6 s**, primera respuesta **7,4 s**, **3,5 tok/s**, backend GPU.
 
-**La prueba definitiva es apagar la red.** El mapa usa teselas locales
-(`web/tiles/`, 201 archivos), Leaflet está vendorizado en `web/vendor/`, los datos son
-archivos y el modelo ya está en disco. Con la red desconectada la aplicación sigue
-completa: solo deja de funcionar lo que nunca dependió de ella.
+**La prueba definitiva es apagar la red.** Teselas locales (`web/tiles/`), Leaflet
+vendorizado, datos en archivos y el modelo en disco: con la red desconectada la
+aplicación sigue completa.
 
 ---
 
@@ -84,8 +91,7 @@ Decisión de diseño deliberada: **el puntaje no lo produce el modelo de lenguaj
 | Redacción de explicaciones y mensajes | QVAC (LLM local) | lenguaje natural para el funcionario y la familia |
 
 Si el LLM generara el puntaje, dos ejecuciones darían dos números y la entidad no podría
-defender una priorización. El modelo aporta lo que un cálculo no puede: explicar en
-lenguaje claro y redactar el mensaje para una familia.
+defender la priorización. El modelo aporta lo que un cálculo no puede: lenguaje claro.
 
 El prompt recibe la ficha completa (componentes, aporte frente a la mediana de la zona,
 evidencia textual) y devuelve un JSON validado contra un esquema. La interfaz muestra la
@@ -109,12 +115,20 @@ del reto), pero el modelo de datos está pensado para absorberlos.
 
 ### Estándares
 
-- **GeoJSON** para geometría (zonas, cauces). Entrada y salida: `zonas_amenaza.geojson`
-  se lee tal cual y `out/map.json` conserva las features.
-- **REST + JSON** para la API (`/api/*`).
-- **CSV** para todo lo que un funcionario quiera abrir en Excel: puntajes, plan, costos,
+- **GeoJSON (RFC 7946)** para geometría. `zonas_amenaza.geojson` se lee tal cual, y
+  `/api/export/zonas.geojson` devuelve los mismos polígonos **con la decisión del plan
+  en las propiedades** (medida, regla, orden, cobertura, costo, meta): se abre en QGIS
+  o ArcGIS sin transformar nada.
+- **CSV (RFC 4180)** para lo que un funcionario abre en Excel: puntajes, plan, costos,
   alertas, cola de notificaciones.
-- **WGS84** en todas las coordenadas.
+- **REST + JSON** para la API (`/api/*`), con contrato **OpenAPI 3.1** publicado en
+  `/api/openapi.json`: la integración no depende de que alguien lea el código fuente.
+- **CORS** abierto en lectura, para que otra herramienta del municipio consulte desde
+  el navegador; las rutas con datos por inmueble siguen exigiendo `X-TP-Clave`.
+- **WGS84 / CRS84** en todas las coordenadas, declarado en los FeatureCollection.
+
+Las exportaciones agregadas son públicas; las que identifican un inmueble exigen
+la clave de rol. Lista completa en `/api/export`.
 
 ### Actualización de datos
 
@@ -133,7 +147,8 @@ comparables en el tiempo.
 | Sin teléfonos reales | los del sample están enmascarados (`***-***-1234`); la demo **no envía** mensajes: los simula y marca `simulado: True` |
 | Vistas públicas solo agregadas | `/api/inmuebles?rol=publico` devuelve `por_inmueble: null` y solo agregados por zona; la negativa es del **servidor**, no de la interfaz |
 | Mensajes solo con consentimiento | la cola filtra `acepta_notificaciones = True`; los hogares que no aceptan quedan contados como bloqueados, no contactados |
-| Mínimo privilegio | tres roles con ámbito distinto, validados en el servidor; rol desconocido -> 403 |
+| Mínimo privilegio | la aplicación arranca en el rol sin privilegios; `campo` y `prevencion` exigen una clave del entorno del servidor (`X-TP-Clave`), comparada en tiempo constante. Sin clave: **401**. Rol desconocido: **403** |
+| Protección también de los archivos | `out/map.json`, `out/inmuebles_scored.csv` y `out/notificaciones_cola.csv` responden 401 sin clave: no tendría sentido proteger la API dejando el archivo servido al descubierto |
 
 Minimización adicional: la vista pública no expone coordenadas de viviendas ni
 identificadores de inmueble. El principio de finalidad se respeta porque el dato personal

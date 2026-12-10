@@ -18,9 +18,18 @@
  *   POST /api/explicar    explicación en lenguaje natural de un inmueble
  *   POST /api/plan        justificación redactada de la medida de una zona
  *   POST /api/mensaje     borrador de mensaje para un hogar (nunca se envía)
+ *   POST /api/sesion      valida la clave de un rol (no entrega datos)
+ *   GET  /api/inmuebles   datos por rol; prevención y campo exigen clave
+ *   GET  /api/export      índice de exportaciones (GeoJSON / CSV / JSON)
+ *   GET  /api/openapi.json  contrato de la API, para integrarla sin leer el código
+ *
+ * Claves de rol (entorno del servidor, nunca en el cliente):
+ *   TP_CLAVE_PREVENCION   acceso al tablero completo
+ *   TP_CLAVE_CAMPO        acceso a la lista de visitas
+ *   Sin definirlas se usan claves de demostración y el servidor lo advierte al arrancar.
  */
 import { createServer } from 'node:http';
-import { createHash } from 'node:crypto';
+import { createHash, timingSafeEqual } from 'node:crypto';
 import { readFile, stat, writeFile, mkdir } from 'node:fs/promises';
 import { extname, join, normalize, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -46,6 +55,29 @@ const CTX_SIZE = Number(process.env.QVAC_CTX || 4096);
 // 5 minutos eso no es aceptable. La clave incluye el prompt completo.
 const CACHE_DIR = resolve(ROOT, 'out', '.cache');
 const SIN_CACHE = process.env.QVAC_NO_CACHE === '1';
+
+// ---------------------------------------------------------------------------
+// Control de acceso por rol.
+//
+// `publico` es el rol por defecto y no necesita clave: solo recibe agregados.
+// Los roles que ven datos por inmueble (`prevencion`, `campo`) exigen una clave
+// que vive en el entorno del servidor. No es una regla de interfaz: sin clave
+// válida, ni la API ni los archivos de `out/` con datos por inmueble se entregan.
+// ---------------------------------------------------------------------------
+const CLAVES = {
+  prevencion: process.env.TP_CLAVE_PREVENCION || 'demo-prevencion',
+  campo: process.env.TP_CLAVE_CAMPO || 'demo-campo',
+};
+// Basta con que falte una para que haya una clave de demostración en juego.
+const CLAVES_DE_DEMO = !process.env.TP_CLAVE_PREVENCION || !process.env.TP_CLAVE_CAMPO;
+
+// Archivos de `out/` que contienen información por inmueble: mismo control que la API.
+// El resto (indicadores, plan por zona, limpieza, alertas) es agregado y es público.
+const OUT_RESTRINGIDO = new Set([
+  'map.json',
+  'inmuebles_scored.csv',
+  'notificaciones_cola.csv',
+]);
 
 // ---------------------------------------------------------------------------
 // Contadores de evidencia: qué se ejecutó, cuánto tardó, qué salió a la red.
@@ -125,6 +157,16 @@ async function cargarModelo() {
     console.error('✖ no se pudo cargar el modelo:', errorCarga);
     console.error('  la app sigue funcionando con la explicación determinista del pipeline.');
   }
+}
+
+// Dónde corre realmente el modelo. `gpuLayers` viene del propio motor: si es > 0,
+// hay capas en la GPU de este equipo. Sin eso se declara CPU, sin adornar.
+function dispositivoComputo() {
+  const m = evidencia.modelo_info?.fitProbe?.models?.[0];
+  const capas = m?.stats?.gpuLayers ?? 0;
+  const gpu = (m?.devices || []).find((d) => d.id !== 'CPU');
+  if (capas > 0 && gpu) return `${gpu.name} · ${capas} capas en GPU`;
+  return 'CPU';
 }
 
 // ---------------------------------------------------------------------------
@@ -292,6 +334,7 @@ const MIME = {
 function enviarJSON(res, code, obj) {
   const body = JSON.stringify(obj);
   res.writeHead(code, {
+    ...CORS,
     'Content-Type': 'application/json; charset=utf-8',
     'Cache-Control': 'no-store',
     'Content-Length': Buffer.byteLength(body),
@@ -309,6 +352,248 @@ async function leerJSON(req, limite = 2_000_000) {
   }
   if (!partes.length) return {};
   return JSON.parse(Buffer.concat(partes).toString('utf8'));
+}
+
+// ---------------------------------------------------------------------------
+// Autenticación de rol
+// ---------------------------------------------------------------------------
+function claveDe(req, url) {
+  // Cabecera para la aplicación, query para `curl` y para integraciones simples.
+  return String(req.headers['x-tp-clave'] || url.searchParams.get('clave') || '');
+}
+
+function claveValida(rol, clave) {
+  const esperada = CLAVES[rol];
+  if (!esperada) return false;
+  const a = Buffer.from(clave, 'utf8');
+  const b = Buffer.from(esperada, 'utf8');
+  // Comparación en tiempo constante: la longitud se iguala antes de comparar.
+  if (a.length !== b.length) return false;
+  return timingSafeEqual(a, b);
+}
+
+function exigirRol(req, url, res) {
+  const rol = (url.searchParams.get('rol') || 'publico').toLowerCase();
+  if (rol === 'publico') return 'publico';
+  if (!Object.prototype.hasOwnProperty.call(CLAVES, rol)) {
+    enviarJSON(res, 403, { error: 'rol no reconocido', roles: ['publico', 'campo', 'prevencion'] });
+    return null;
+  }
+  if (!claveValida(rol, claveDe(req, url))) {
+    enviarJSON(res, 401, {
+      error: 'clave de rol inválida o ausente',
+      rol_solicitado: rol,
+      como: 'Envía la clave en la cabecera X-TP-Clave (o ?clave=). La define el servidor '
+          + 'en TP_CLAVE_PREVENCION / TP_CLAVE_CAMPO; el cliente nunca la contiene.',
+    });
+    return null;
+  }
+  return rol;
+}
+
+// ---------------------------------------------------------------------------
+// Exportaciones — interoperabilidad
+//
+// Todo lo que la herramienta calcula sale por formatos estándar (GeoJSON RFC 7946
+// y CSV RFC 4180), para que otra entidad lo consuma sin leer este código. Las
+// exportaciones agregadas son públicas; las que identifican un inmueble exigen la
+// misma clave de rol que la API.
+// ---------------------------------------------------------------------------
+const CORS = {
+  'Access-Control-Allow-Origin': '*',
+  'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
+  'Access-Control-Allow-Headers': 'Content-Type, X-TP-Clave',
+  'Access-Control-Max-Age': '600',
+};
+
+function enviarArchivo(res, code, cuerpo, tipo, nombre) {
+  const body = Buffer.isBuffer(cuerpo) ? cuerpo : Buffer.from(cuerpo, 'utf8');
+  res.writeHead(code, {
+    ...CORS,
+    'Content-Type': tipo,
+    'Content-Length': body.length,
+    'Content-Disposition': `attachment; filename="${nombre}"`,
+    'Cache-Control': 'no-store',
+  });
+  res.end(body);
+}
+
+async function leerSalida(nombre) {
+  return readFile(join(OUT_ROOT, nombre), 'utf8');
+}
+
+// Parser CSV mínimo (RFC 4180: comillas dobles y comas dentro del campo).
+function parseCSV(texto) {
+  const filas = [];
+  let campo = '', fila = [], comillas = false;
+  for (let i = 0; i < texto.length; i++) {
+    const c = texto[i];
+    if (comillas) {
+      if (c === '"') {
+        if (texto[i + 1] === '"') { campo += '"'; i++; } else comillas = false;
+      } else campo += c;
+    } else if (c === '"') comillas = true;
+    else if (c === ',') { fila.push(campo); campo = ''; }
+    else if (c === '\n') { fila.push(campo); filas.push(fila); fila = []; campo = ''; }
+    else if (c !== '\r') campo += c;
+  }
+  if (campo.length || fila.length) { fila.push(campo); filas.push(fila); }
+  const head = filas.shift() || [];
+  return filas.filter((f) => f.length === head.length)
+    .map((f) => Object.fromEntries(head.map((k, i) => [k, f[i]])));
+}
+
+const num = (v) => (v === '' || v == null || Number.isNaN(Number(v)) ? null : Number(v));
+
+// FeatureCollection de zonas: la geometría del reto más la decisión del plan.
+// Es el archivo que una alcaldía cargaría en su propio visor (QGIS, ArcGIS, Leaflet).
+async function zonasGeoJSON() {
+  const mapa = JSON.parse(await leerSalida('map.json'));
+  const plan = parseCSV(await leerSalida('plan_zonas.csv'));
+  const porZona = new Map(plan.map((r) => [r.zona_id, r]));
+  const alertas = parseCSV(await leerSalida('alertas_lluvia.csv'));
+  const alertaDe = new Map(alertas.map((a) => [a.zona_id, a]));
+
+  return {
+    type: 'FeatureCollection',
+    name: 'zonas_amenaza_con_plan',
+    crs: { type: 'name', properties: { name: 'urn:ogc:def:crs:OGC:1.3:CRS84' } },
+    generado: mapa.generado,
+    features: mapa.zonas.map((f) => {
+      const pr = f.properties || {};
+      const r = porZona.get(pr.zona_id);
+      const al = alertaDe.get(pr.zona_id);
+      return {
+        type: 'Feature',
+        geometry: f.geometry,
+        properties: {
+          ...pr,
+          ...(r ? {
+            medida: r.medida,
+            regla_id: r.regla_id,
+            orden_intervencion: num(r.orden_intervencion),
+            inmuebles_totales: num(r.inmuebles_totales),
+            inmuebles_cubiertos: num(r.inmuebles_cubiertos),
+            personas_cubiertas: num(r.personas_cubiertas),
+            criticos_antes: num(r.criticos_antes),
+            criticos_despues: num(r.criticos_despues),
+            meta_reduccion_criticos_pct: num(r.meta_reduccion_criticos_pct),
+            costo_estimado_cop: num(r.costo_estimado_cop),
+            justificacion: r.justificacion,
+          } : {}),
+          ...(al ? {
+            horas_sobre_umbral: num(al.horas_sobre_umbral),
+            pico_mm_h: num(al.pico_mm_h),
+          } : {}),
+        },
+      };
+    }),
+  };
+}
+
+// FeatureCollection de inmuebles: un punto por predio con puntaje, nivel, posición
+// en la priorización y los factores que explican el puntaje. Datos por inmueble:
+// exige clave de rol.
+async function inmueblesGeoJSON() {
+  const mapa = JSON.parse(await leerSalida('map.json'));
+  return {
+    type: 'FeatureCollection',
+    name: 'inmuebles_priorizados',
+    crs: { type: 'name', properties: { name: 'urn:ogc:def:crs:OGC:1.3:CRS84' } },
+    generado: mapa.generado,
+    features: mapa.inmuebles
+      .filter((i) => i.lat != null && i.lon != null)
+      .map((i) => ({
+        type: 'Feature',
+        geometry: { type: 'Point', coordinates: [i.lon, i.lat] },
+        properties: {
+          id_inmueble: i.id,
+          puntaje: i.score,
+          nivel: i.nivel,
+          posicion_priorizacion: i.orden,
+          zona_id: i.zona,
+          barrio: i.barrio,
+          localidad: i.localidad,
+          tipo_amenaza: i.tipo,
+          personas: i.personas,
+          menores_5: i.menores_5,
+          adultos_mayores: i.adultos_mayores,
+          discapacidad: i.discapacidad,
+          amenaza: i.comp?.amenaza,
+          vuln_fisica: i.comp?.vf,
+          vuln_social: i.comp?.vs,
+          exposicion: i.comp?.ex,
+          conductores: (i.explicacion?.conductores || []).join(' + '),
+        },
+      })),
+  };
+}
+
+// Índice de exportaciones. Se publica para que la integración no dependa de que
+// alguien lea el código fuente.
+const EXPORTS = [
+  { ruta: '/api/export/zonas.geojson', formato: 'GeoJSON', acceso: 'publico',
+    descripcion: 'Zonas de amenaza y cauces con la medida, el orden y la meta del plan.' },
+  { ruta: '/api/export/plan.csv', formato: 'CSV', acceso: 'publico',
+    descripcion: 'Plan de prevención por zona: medida, cobertura, orden, costo y meta.' },
+  { ruta: '/api/export/indicadores.json', formato: 'JSON', acceso: 'publico',
+    descripcion: 'Inmuebles y personas por nivel, grupos vulnerables en crítico y meta.' },
+  { ruta: '/api/export/publico.json', formato: 'JSON', acceso: 'publico',
+    descripcion: 'Vista agregada por zona y barrio (la que recibe la consulta pública).' },
+  { ruta: '/api/export/alertas.csv', formato: 'CSV', acceso: 'publico',
+    descripcion: 'Estaciones que superaron el umbral de lluvia de su zona.' },
+  { ruta: '/api/export/limpieza.json', formato: 'JSON', acceso: 'publico',
+    descripcion: 'Cada reparación aplicada al sample, con su conteo.' },
+  { ruta: '/api/export/inmuebles.geojson', formato: 'GeoJSON', acceso: 'clave de rol',
+    descripcion: 'Un punto por inmueble con puntaje, nivel, posición y componentes.' },
+  { ruta: '/api/export/inmuebles.csv', formato: 'CSV', acceso: 'clave de rol',
+    descripcion: 'id_inmueble, puntaje, nivel, posicion_priorizacion y factores.' },
+  { ruta: '/api/export/notificaciones.csv', formato: 'CSV', acceso: 'clave de rol',
+    descripcion: 'Cola simulada de mensajes; solo hogares con acepta_notificaciones = True.' },
+];
+
+function openapi() {
+  const ruta = (e) => [e.ruta, {
+    get: {
+      summary: e.descripcion,
+      security: e.acceso === 'publico' ? [] : [{ claveRol: [] }],
+      responses: {
+        200: { description: e.formato },
+        ...(e.acceso === 'publico' ? {} : { 401: { description: 'clave de rol ausente o inválida' } }),
+      },
+    },
+  }];
+  return {
+    openapi: '3.1.0',
+    info: {
+      title: 'Territorio Previene — API local',
+      version: '1.0.0',
+      description: 'Riesgo por inmueble y plan de prevención por zona. Toda la inferencia '
+        + 'de IA corre localmente con QVAC. Formatos de intercambio: GeoJSON (RFC 7946) y '
+        + 'CSV (RFC 4180).',
+      license: { name: 'Apache-2.0' },
+    },
+    servers: [{ url: `http://${HOST}:${PORT}` }],
+    components: {
+      securitySchemes: {
+        claveRol: { type: 'apiKey', in: 'header', name: 'X-TP-Clave' },
+      },
+    },
+    paths: Object.fromEntries([
+      ['/api/health', { get: { summary: 'Estado del modelo local', responses: { 200: { description: 'JSON' } } } }],
+      ['/api/evidencia', { get: { summary: 'Evidencia de ejecución local (sin nube)', responses: { 200: { description: 'JSON' } } } }],
+      ['/api/sesion', { post: { summary: 'Valida la clave de un rol', responses: { 200: { description: 'JSON' }, 401: { description: 'clave inválida' } } } }],
+      ['/api/inmuebles', {
+        get: {
+          summary: 'Datos según rol. publico: solo agregados. prevencion/campo: exigen clave.',
+          parameters: [{ name: 'rol', in: 'query', schema: { enum: ['publico', 'campo', 'prevencion'] } }],
+          responses: { 200: { description: 'JSON' }, 401: { description: 'clave de rol ausente o inválida' } },
+        },
+      }],
+      ['/api/export', { get: { summary: 'Índice de exportaciones', responses: { 200: { description: 'JSON' } } } }],
+      ...EXPORTS.map(ruta),
+    ]),
+  };
 }
 
 // Solo se publican estas dos carpetas. `models/` (382 MB) queda fuera del servidor.
@@ -351,6 +636,12 @@ const server = createServer(async (req, res) => {
   const url = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
 
   try {
+    // Preflight: la API es consumible desde otra herramienta del municipio.
+    if (req.method === 'OPTIONS' && url.pathname.startsWith('/api/')) {
+      res.writeHead(204, CORS);
+      return res.end();
+    }
+
     if (url.pathname === '/api/health') {
       return enviarJSON(res, 200, {
         modelo_listo: modeloListo,
@@ -358,6 +649,7 @@ const server = createServer(async (req, res) => {
         solicitado: evidencia.modelo_solicitado,
         ms_carga: evidencia.ms_carga,
         inferencias: evidencia.inferencias,
+        claves_de_demostracion: CLAVES_DE_DEMO,
         error: errorCarga,
       });
     }
@@ -371,6 +663,11 @@ const server = createServer(async (req, res) => {
       }
       return enviarJSON(res, 200, {
         ...evidencia,
+        // Resumen legible: es lo que mira el jurado, no el volcado completo.
+        modelo_listo: modeloListo,
+        ruta_modelo: evidencia.modelo_info?.path || evidencia.modelo_solicitado,
+        dispositivo_computo: dispositivoComputo(),
+        cpu: recursos?.capabilities?.cpu?.value?.name?.value || null,
         recursos_equipo: recursos,
         nota: 'El puntaje de riesgo lo calcula la fórmula auditable de pipeline/score.py. '
             + 'El modelo local redacta la explicación. Cero llamadas a APIs de IA externas.',
@@ -428,10 +725,27 @@ const server = createServer(async (req, res) => {
       }
     }
 
+    if (url.pathname === '/api/sesion' && req.method === 'POST') {
+      // Valida una clave sin entregar datos: la interfaz la usa para saber si puede
+      // pedir el tablero. Una clave incorrecta no revela nada.
+      const body = await leerJSON(req).catch(() => ({}));
+      const rol = String(body.rol || '').toLowerCase();
+      if (rol === 'publico') return enviarJSON(res, 200, { ok: true, rol });
+      if (!Object.prototype.hasOwnProperty.call(CLAVES, rol)) {
+        return enviarJSON(res, 403, { ok: false, error: 'rol no reconocido' });
+      }
+      if (!claveValida(rol, String(body.clave || ''))) {
+        return enviarJSON(res, 401, { ok: false, error: 'clave de rol inválida' });
+      }
+      return enviarJSON(res, 200, { ok: true, rol });
+    }
+
     if (url.pathname === '/api/inmuebles') {
-      // Control de acceso real: la consulta pública NO recibe datos por inmueble.
-      // No es una regla de interfaz; el servidor se niega a entregarlos.
-      const rol = (url.searchParams.get('rol') || 'prevencion').toLowerCase();
+      // Control de acceso real: la consulta pública NO recibe datos por inmueble, y
+      // los roles que sí los ven exigen una clave del servidor. No es una regla de
+      // interfaz; cambiar `?rol=` en la barra de direcciones no entrega nada.
+      const rol = exigirRol(req, url, res);
+      if (rol === null) return;
       const mapa = JSON.parse(await readFile(join(OUT_ROOT, 'map.json'), 'utf8'));
 
       if (rol === 'publico') {
@@ -446,10 +760,6 @@ const server = createServer(async (req, res) => {
           motivo: 'La consulta pública solo accede a información agregada por barrio y zona.',
         });
       }
-      if (!['prevencion', 'campo'].includes(rol)) {
-        return enviarJSON(res, 403, { error: 'rol no reconocido' });
-      }
-
       let inmuebles = mapa.inmuebles;
       if (rol === 'campo') {
         // El funcionario de campo ve su lista de visitas, no el tablero completo.
@@ -461,8 +771,103 @@ const server = createServer(async (req, res) => {
       });
     }
 
+    // -----------------------------------------------------------------------
+    // Exportaciones (interoperabilidad)
+    // -----------------------------------------------------------------------
+    if (url.pathname === '/api/openapi.json') {
+      res.writeHead(200, { ...CORS, 'Content-Type': 'application/json; charset=utf-8' });
+      return res.end(JSON.stringify(openapi(), null, 2));
+    }
+
+    if (url.pathname === '/api/export') {
+      res.writeHead(200, { ...CORS, 'Content-Type': 'application/json; charset=utf-8' });
+      return res.end(JSON.stringify({
+        formatos: ['GeoJSON (RFC 7946)', 'CSV (RFC 4180)', 'JSON'],
+        contrato: '/api/openapi.json',
+        autenticacion: 'Cabecera X-TP-Clave (o ?clave=) para las rutas con acceso "clave de rol".',
+        exportaciones: EXPORTS,
+      }, null, 2));
+    }
+
+    if (url.pathname.startsWith('/api/export/')) {
+      const nombre = url.pathname.slice('/api/export/'.length);
+      const meta = EXPORTS.find((e) => e.ruta === url.pathname);
+      if (!meta) return enviarJSON(res, 404, { error: 'exportación desconocida', indice: '/api/export' });
+
+      if (meta.acceso !== 'publico') {
+        // Mismo control que la API: sin clave no salen datos por inmueble.
+        const clave = claveDe(req, url);
+        const ok = claveValida('prevencion', clave) || claveValida('campo', clave);
+        if (!ok) {
+          res.writeHead(401, { ...CORS, 'Content-Type': 'application/json; charset=utf-8' });
+          return res.end(JSON.stringify({
+            error: 'clave de rol inválida o ausente',
+            recurso: url.pathname,
+            como: 'curl -H "X-TP-Clave: <clave>" http://' + HOST + ':' + PORT + url.pathname,
+          }));
+        }
+      }
+
+      try {
+        switch (nombre) {
+          case 'zonas.geojson':
+            return enviarArchivo(res, 200, JSON.stringify(await zonasGeoJSON()),
+              'application/geo+json; charset=utf-8', 'zonas_amenaza_con_plan.geojson');
+          case 'inmuebles.geojson':
+            return enviarArchivo(res, 200, JSON.stringify(await inmueblesGeoJSON()),
+              'application/geo+json; charset=utf-8', 'inmuebles_priorizados.geojson');
+          case 'plan.csv':
+            return enviarArchivo(res, 200, await leerSalida('plan_zonas.csv'),
+              'text/csv; charset=utf-8', 'plan_zonas.csv');
+          case 'inmuebles.csv':
+            return enviarArchivo(res, 200, await leerSalida('inmuebles_scored.csv'),
+              'text/csv; charset=utf-8', 'inmuebles_scored.csv');
+          case 'alertas.csv':
+            return enviarArchivo(res, 200, await leerSalida('alertas_lluvia.csv'),
+              'text/csv; charset=utf-8', 'alertas_lluvia.csv');
+          case 'notificaciones.csv':
+            return enviarArchivo(res, 200, await leerSalida('notificaciones_cola.csv'),
+              'text/csv; charset=utf-8', 'notificaciones_cola.csv');
+          case 'indicadores.json':
+            return enviarArchivo(res, 200, await leerSalida('indicadores.json'),
+              'application/json; charset=utf-8', 'indicadores.json');
+          case 'publico.json':
+            return enviarArchivo(res, 200, await leerSalida('publico.json'),
+              'application/json; charset=utf-8', 'publico.json');
+          case 'limpieza.json':
+            return enviarArchivo(res, 200, await leerSalida('clean_report.json'),
+              'application/json; charset=utf-8', 'clean_report.json');
+          default:
+            return enviarJSON(res, 404, { error: 'exportación desconocida', indice: '/api/export' });
+        }
+      } catch (err) {
+        return enviarJSON(res, 500, {
+          error: 'no se pudo generar la exportación',
+          detalle: String(err?.message || err),
+          sugerencia: 'Ejecuta primero: python3 pipeline/score.py --data data/sample --out out',
+        });
+      }
+    }
+
     if (url.pathname.startsWith('/api/')) {
       return enviarJSON(res, 404, { error: 'endpoint desconocido' });
+    }
+
+    // Los archivos de `out/` con datos por inmueble se protegen igual que la API:
+    // de nada sirve que /api/inmuebles exija clave si /out/map.json no lo hace.
+    if (url.pathname.startsWith('/out/')) {
+      const base = url.pathname.slice('/out/'.length);
+      if (base.startsWith('.')) return enviarJSON(res, 404, { error: 'no encontrado' });
+      if (OUT_RESTRINGIDO.has(base)) {
+        const clave = claveDe(req, url);
+        if (!claveValida('prevencion', clave) && !claveValida('campo', clave)) {
+          return enviarJSON(res, 401, {
+            error: 'archivo con datos por inmueble: requiere clave de rol',
+            recurso: url.pathname,
+            publico: '/api/export/publico.json',
+          });
+        }
+      }
     }
 
     return servirEstatico(res, url.pathname);
@@ -489,5 +894,13 @@ process.on('SIGTERM', apagar);
 server.listen(PORT, HOST, async () => {
   console.log(`▸ Territorio Previene en http://${HOST}:${PORT}`);
   console.log('  (la app y los datos se sirven desde el mismo proceso)');
+  console.log('▸ exportaciones: /api/export · contrato: /api/openapi.json');
+  if (CLAVES_DE_DEMO) {
+    console.log('▸ claves de rol (DEMOSTRACIÓN — defínelas por entorno en producción):');
+    console.log(`    prevención: ${CLAVES.prevencion}    campo: ${CLAVES.campo}`);
+    console.log('    TP_CLAVE_PREVENCION=… TP_CLAVE_CAMPO=… node server.mjs');
+  } else {
+    console.log('▸ claves de rol tomadas del entorno (TP_CLAVE_PREVENCION / TP_CLAVE_CAMPO)');
+  }
   await cargarModelo();
 });

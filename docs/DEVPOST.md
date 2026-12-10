@@ -39,7 +39,13 @@ frente a una contraloría porque **cada número tiene una explicación**.
 4. **Genera un plan por zona** con 7 reglas auditables: medida, inmuebles y personas
    cubiertas, orden de intervención, costo y meta de reducción **recalculada** aplicando
    la medida — no un descuento inventado.
-5. **Separa roles en el servidor**: público solo ve agregados por zona.
+5. **Separa roles en el servidor**: la aplicación arranca en consulta pública (solo
+   agregados por zona y barrio); ver datos por vivienda exige una clave que vive en el
+   entorno del servidor. Cambiar `?rol=` en la URL devuelve **401**, y los archivos de
+   `out/` con datos por inmueble están protegidos igual.
+6. **Exporta en formatos estándar**: GeoJSON (RFC 7946) y CSV (RFC 4180), con el
+   contrato de la API publicado en `/api/openapi.json`. `zonas.geojson` sale con la
+   medida, el orden y la meta en las propiedades: se abre en QGIS sin transformar nada.
 
 Con el sample: **11 críticos → 0**, 42 personas en riesgo crítico (4 menores de 5 años,
 8 adultos mayores, 3 con discapacidad), 306.450.000 COP estimados en 14 zonas.
@@ -118,8 +124,8 @@ dato es sensible: es la razón por la que el municipio puede usarla.
 
 ### Built with
 
-`python` `node.js` `qvac` `@qvac/sdk` `gguf` `llama.cpp` `leaflet` `geojson` `javascript`
-`csv` `html` `css`
+`python` `node.js` `qvac` `@qvac/sdk` `gguf` `llama.cpp` `leaflet` `geojson` `openapi`
+`rest-api` `javascript` `csv` `html` `css`
 
 ### Try it out
 
@@ -127,11 +133,29 @@ dato es sensible: es la razón por la que el municipio puede usarla.
 python3 pipeline/score.py --data data/sample --out out
 cd qvac && npm install && node server.mjs
 # abrir http://127.0.0.1:8081
+#
+# La app arranca en «consulta pública». Para el tablero completo hace falta la clave
+# del rol: el servidor la imprime al arrancar (o se fija con TP_CLAVE_PREVENCION).
+```
+
+Comprobar sin abrir el navegador:
+
+```bash
+curl -s http://127.0.0.1:8081/api/health      # modelo local cargado, dispositivo, claves
+curl -s http://127.0.0.1:8081/api/export      # exportaciones disponibles
+curl -s "http://127.0.0.1:8081/api/inmuebles?rol=prevencion"   # -> 401 sin clave
 ```
 
 ### Video demo
 
 <!-- PENDIENTE: pegar aquí la URL del video de 2 minutos -->
+
+El video se regenera con un solo comando (≈ 1:50, subtítulos quemados, sin audio):
+
+```bash
+python3 tools/record_demo.py --comprobar   # verifica que todo está listo
+python3 tools/record_demo.py               # graba docs/demo.webm y docs/demo.mp4
+```
 
 ---
 
@@ -141,7 +165,7 @@ cd qvac && npm install && node server.mjs
 - [ ] Tagline
 - [ ] Descripción (arriba)
 - [ ] **URL del repositorio público de GitHub** — crear y subir (ver `.gitignore`)
-- [ ] **URL del video (≤ 2 min)**
+- [ ] **URL del video (≤ 2 min)** — subir `docs/demo.mp4` a YouTube/Vimeo como «no listado»
 - [ ] URL del prototipo o instrucciones de ejecución local
 - [ ] Todos los integrantes registrados en Devpost y añadidos al proyecto
 - [ ] Confirmar que el equipo no supera 4 personas

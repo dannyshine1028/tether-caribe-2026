@@ -12,7 +12,8 @@
 // Estado
 // ===========================================================================
 const S = {
-  rol: 'prevencion',
+  rol: 'publico',
+  claves: {},          // rol -> clave, solo en memoria y sessionStorage de esta pestaña
   meta: null,          // map.json
   plan: [],
   ind: null,
@@ -47,12 +48,55 @@ const cop = (v) => '$' + nf.format(Math.round(Number(v) || 0));
 const RUTA_TESELAS = 'tiles/{z}/{x}/{y}.png';
 const rutaAPI = (p) => `${BASE}api/${p}`;
 
+// Claves de rol. Viven en `sessionStorage` (se borran al cerrar la pestaña) y se
+// envían en la cabecera X-TP-Clave. El cliente nunca contiene la clave correcta:
+// solo la que el usuario escribió. Quien decide es el servidor.
+function cargarClaves() {
+  try { S.claves = JSON.parse(sessionStorage.getItem('tp_claves') || '{}'); }
+  catch { S.claves = {}; }
+}
+
+function guardarClaves() {
+  try { sessionStorage.setItem('tp_claves', JSON.stringify(S.claves)); } catch { /* sesión privada */ }
+}
+
+function cabeceras(rol = S.rol) {
+  const c = S.claves[rol];
+  return c ? { 'X-TP-Clave': c } : {};
+}
+
+// Clave para descargas directas (<a href>), donde no se puede poner una cabecera.
+function sufijoClave(rol = S.rol) {
+  const c = S.claves[rol];
+  return c ? `?clave=${encodeURIComponent(c)}` : '';
+}
+
+// Valida una clave sin pedir datos: el servidor responde ok/401 y nada más.
+async function validarClave(rol, clave) {
+  try {
+    const r = await fetch(rutaAPI('sesion'), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ rol, clave }),
+    });
+    return r.ok;
+  } catch {
+    return null;   // sin puente local: no hay servidor que valide
+  }
+}
+
 // La lista de inmuebles se pide al puente local, que aplica el control de acceso por
 // rol en el servidor. Si la app se abre como sitio estático (sin puente), se usa el
 // archivo completo y se avisa en pantalla de que las restricciones son solo de interfaz.
 async function cargarInmuebles(rol) {
   try {
-    const r = await fetch(`${BASE}api/inmuebles?rol=${encodeURIComponent(rol)}`, { cache: 'no-store' });
+    const r = await fetch(`${BASE}api/inmuebles?rol=${encodeURIComponent(rol)}`,
+      { cache: 'no-store', headers: cabeceras(rol) });
+    if (r.status === 401 || r.status === 403) {
+      const e = new Error('sin autorización');
+      e.sinClave = true;
+      throw e;
+    }
     if (!r.ok) throw new Error('HTTP ' + r.status);
     const j = await r.json();
     S.apiRol = true;
@@ -60,10 +104,11 @@ async function cargarInmuebles(rol) {
     S.todos = j.por_inmueble || [];
     if (j.agregado) S.publico = j.agregado;
     if (j.motivo) S.motivoRol = j.motivo;
-  } catch {
+  } catch (err) {
+    if (err && err.sinClave) throw err;   // lo gestiona aplicarRol: pide la clave
     S.apiRol = false;
     S.motivoRol = null;
-    const mapa = await cargarJSON('out/map.json');
+    const mapa = await cargarJSON('out/map.json', rol);
     S.meta = mapa;
     // Sin puente no hay control de acceso: se entrega el archivo completo, que es
     // público en el repositorio de la demo y no contiene datos personales.
@@ -122,10 +167,22 @@ async function resolverBase() {
     + '`python3 -m http.server 8080` y abre http://localhost:8080/web/');
 }
 
-async function cargarJSON(ruta) {
-  const r = await fetch(`${BASE}${ruta}`, { cache: 'no-store' });
+async function cargarJSON(ruta, rol = S.rol) {
+  const r = await fetch(`${BASE}${ruta}`, { cache: 'no-store', headers: cabeceras(rol) });
   if (!r.ok) throw new Error(`${ruta}: HTTP ${r.status}`);
   return r.json();
+}
+
+// Reanuda la sesión de esta pestaña si la clave guardada sigue siendo válida.
+// Si el servidor la rechaza (se reinició con otra clave), se descarta.
+async function reanudarSesion() {
+  for (const rol of ['prevencion', 'campo']) {
+    if (!S.claves[rol]) continue;
+    const ok = await validarClave(rol, S.claves[rol]);
+    if (ok) return rol;
+    if (ok === false) { delete S.claves[rol]; guardarClaves(); }
+  }
+  return 'publico';
 }
 
 async function cargarTexto(ruta) {
@@ -167,7 +224,17 @@ async function iniciar() {
       costo_por_inmueble_cop: +p.costo_por_inmueble_cop,
     }));
 
-    await cargarInmuebles('prevencion');
+    cargarClaves();
+    await comprobarIA();                 // estado del modelo y tipo de claves del servidor
+
+    // La aplicación arranca en el rol sin privilegios. Si esta pestaña ya tenía una
+    // sesión válida, se reanuda; si no, el tablero exige clave.
+    const rolInicial = await reanudarSesion();
+    try {
+      await cargarInmuebles(rolInicial);
+    } catch {
+      S.todos = [];
+    }
 
     iniciarMapa();
     renderKpis();
@@ -178,8 +245,7 @@ async function iniciar() {
     renderDatos();
     renderCampo();
     aplicarFiltros();
-    await aplicarRol('prevencion');
-    comprobarIA();
+    await aplicarRol(rolInicial);
   } catch (err) {
     document.body.insertAdjacentHTML('afterbegin',
       `<div style="position:fixed;z-index:9999;inset:0;display:grid;place-items:center;
@@ -349,6 +415,15 @@ function renderFiltros() {
   $('fLocalidad').innerHTML = '<option value="">Todas las localidades</option>' +
     locs.map((l) => `<option value="${esc(l)}">${esc(l)}</option>`).join('');
 
+  // El barrio es la unidad con la que trabaja el equipo de prevención en campo:
+  // se ordena con criterio local (acentos) y conserva la selección si sigue existiendo.
+  const barrios = [...new Set(S.todos.map((a) => a.barrio).filter(Boolean))]
+    .sort((a, b) => a.localeCompare(b, 'es'));
+  const barrioSel = $('fBarrio').value;
+  $('fBarrio').innerHTML = '<option value="">Todos los barrios</option>' +
+    barrios.map((b) => `<option value="${esc(b)}">${esc(b)}</option>`).join('');
+  if (barrios.includes(barrioSel)) $('fBarrio').value = barrioSel;
+
   const zonas = [...new Set(S.todos.map((a) => a.zona).filter(Boolean))].sort();
   $('fZona').innerHTML = '<option value="">Todas las zonas</option>' +
     zonas.map((z) => `<option value="${esc(z)}">${esc(z)}</option>`).join('');
@@ -357,13 +432,13 @@ function renderFiltros() {
   $('fTipo').innerHTML = '<option value="">Todas las amenazas</option>' +
     tipos.map((t) => `<option value="${esc(t)}">${esc(t)}</option>`).join('');
 
-  ['fLocalidad', 'fZona', 'fTipo'].forEach((id) => { $(id).onchange = aplicarFiltros; });
+  ['fLocalidad', 'fBarrio', 'fZona', 'fTipo'].forEach((id) => { $(id).onchange = aplicarFiltros; });
   $('fOrden').onchange = () => { S.orden = $('fOrden').value; aplicarFiltros(); };
   let deb;
   $('fTexto').oninput = () => { clearTimeout(deb); deb = setTimeout(aplicarFiltros, 160); };
   $('btnLimpiar').onclick = () => {
     S.niveles = new Set(['critico', 'alto', 'medio', 'bajo']);
-    $('fLocalidad').value = ''; $('fZona').value = ''; $('fTipo').value = '';
+    $('fLocalidad').value = ''; $('fBarrio').value = ''; $('fZona').value = ''; $('fTipo').value = '';
     $('fTexto').value = ''; $('fOrden').value = 'prioridad'; S.orden = 'prioridad';
     document.querySelectorAll('.chip').forEach((c) => c.classList.add('on'));
     S.selId = null; S.selZona = null;
@@ -373,6 +448,7 @@ function renderFiltros() {
 
 function aplicarFiltros() {
   const loc = $('fLocalidad').value;
+  const barrio = $('fBarrio').value;
   const zona = $('fZona').value;
   const tipo = $('fTipo').value;
   const q = $('fTexto').value.trim().toLowerCase();
@@ -380,6 +456,7 @@ function aplicarFiltros() {
   let arr = S.todos.filter((a) =>
     S.niveles.has(a.nivel) &&
     (!loc || a.localidad === loc) &&
+    (!barrio || a.barrio === barrio) &&
     (!zona || a.zona === zona) &&
     (!tipo || a.tipo === tipo) &&
     (!q || (a.id || '').toLowerCase().includes(q) || (a.barrio || '').toLowerCase().includes(q)));
@@ -895,7 +972,53 @@ function renderDatos() {
     ['Hogares con suma inconsistente', c.hogares_inconsistentes ?? 0],
   ];
 
+  const conClave = !!S.claves[S.rol];
+  const sfx = sufijoClave();
+  const pub = [
+    ['Zonas + plan', 'zonas.geojson', 'GeoJSON'],
+    ['Plan por zona', 'plan.csv', 'CSV'],
+    ['Indicadores', 'indicadores.json', 'JSON'],
+    ['Vista pública', 'publico.json', 'JSON'],
+    ['Alertas de lluvia', 'alertas.csv', 'CSV'],
+    ['Reporte de limpieza', 'limpieza.json', 'JSON'],
+  ];
+  const priv = [
+    ['Inmuebles priorizados', 'inmuebles.geojson', 'GeoJSON'],
+    ['Inmuebles puntuados', 'inmuebles.csv', 'CSV'],
+    ['Cola de notificaciones', 'notificaciones.csv', 'CSV'],
+  ];
+  const enlace = ([t, f, fmt], restringido) => `
+    <a class="exp" href="${BASE}api/export/${f}${restringido ? sfx : ''}" download>
+      <span>${esc(t)}</span><b>${esc(fmt)}</b></a>`;
+
   $('datos').innerHTML = `
+    <div class="ind-card">
+      <h3>Exportar · interoperabilidad</h3>
+      <p class="muted" style="font-size:10px;line-height:1.55;margin-bottom:8px">
+        Todo lo que calcula la herramienta sale en formatos estándar
+        (GeoJSON RFC 7946, CSV RFC 4180) para cargarlo en QGIS, ArcGIS o el sistema de
+        la entidad. El contrato de la API está publicado en
+        <code>/api/openapi.json</code>.
+      </p>
+      <div class="exp-grid">${pub.map((e) => enlace(e, false)).join('')}</div>
+
+      <h4 style="margin-top:12px;font-size:11px;color:#94a2b3">Con datos por inmueble</h4>
+      ${conClave
+        ? `<div class="exp-grid">${priv.map((e) => enlace(e, true)).join('')}</div>`
+        : `<p class="muted" style="font-size:10px;line-height:1.55">
+             Requieren clave de rol. Entra como <b>Prevención</b> o <b>Campo</b> para
+             habilitarlas; la consulta pública no las descarga.</p>`}
+
+      <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">
+        <button class="ghost" id="btnProbarSinClave">Probar acceso sin clave</button>
+        <a class="ghost" href="${BASE}api/export" target="_blank" rel="noopener"
+           style="text-decoration:none">Ver índice /api/export</a>
+      </div>
+      <div id="pruebaAcceso" class="callout hidden"
+           style="margin-top:10px;font-family:ui-monospace,monospace;font-size:10px;
+                  white-space:pre-wrap;max-height:180px;overflow:auto"></div>
+    </div>
+
     <div class="ind-card">
       <h3>Limpieza aplicada al sample</h3>
       <dl class="dl">${filas.map(([k, v]) =>
@@ -943,9 +1066,27 @@ function renderDatos() {
         <li>Los teléfonos del sample están enmascarados y nunca se usan números reales.</li>
         <li>Los mensajes a hogares solo se generan si <code>acepta_notificaciones = True</code>.</li>
         <li>La demo no envía mensajes: los simula y lo dice en pantalla.</li>
+        <li>El rol se autoriza en el servidor con una clave; <code>?rol=</code> no basta.</li>
       </ul>
     </div>
   `;
+
+  // Prueba a la vista del jurado: se pide el tablero completo SIN cabecera de clave.
+  // El servidor responde 401 y no entrega ni un registro.
+  const btn = $('btnProbarSinClave');
+  if (btn) btn.onclick = async () => {
+    const caja = $('pruebaAcceso');
+    caja.classList.remove('hidden');
+    caja.textContent = 'GET /api/inmuebles?rol=prevencion  (sin cabecera X-TP-Clave)…';
+    try {
+      const r = await fetch(`${BASE}api/inmuebles?rol=prevencion`, { cache: 'no-store' });
+      const txt = await r.text();
+      caja.textContent = `GET /api/inmuebles?rol=prevencion  (sin clave)\n`
+        + `HTTP ${r.status} ${r.statusText}\n\n${txt}`;
+    } catch (e) {
+      caja.textContent = 'Sin puente local: la prueba necesita el servidor QVAC.';
+    }
+  };
 }
 
 // ===========================================================================
@@ -1028,7 +1169,108 @@ function descargar(nombre, contenido, tipo = 'text/csv;charset=utf-8') {
 // ===========================================================================
 // Roles
 // ===========================================================================
+// Clave de rol
+// ===========================================================================
+
+// Pide la clave en un diálogo. Devuelve la clave escrita o null si se cancela.
+function pedirClave(rol, aviso = '') {
+  const etiqueta = rol === 'campo' ? 'Funcionario de campo' : 'Equipo de prevención';
+  const demo = S.clavesDemo
+    ? `<p class="muted" style="font-size:10px;margin-top:10px;line-height:1.6">
+         El servidor arrancó con <b>claves de demostración</b> porque no se definieron
+         <code>TP_CLAVE_PREVENCION</code> / <code>TP_CLAVE_CAMPO</code> en el entorno.
+         Para probar: <code>demo-${rol === 'campo' ? 'campo' : 'prevencion'}</code>.
+         En una entidad, la clave la fija el servidor y nunca viaja en el código del cliente.
+       </p>` : '';
+
+  $('modalBody').innerHTML = `
+    <div class="det-head" style="margin-bottom:6px">
+      <div>
+        <h2 id="modalTitle">Acceso restringido · ${esc(etiqueta)}</h2>
+        <div class="sub">Este rol ve datos por inmueble. La consulta pública no los recibe.</div>
+      </div>
+    </div>
+    <div class="det-section">
+      ${aviso ? `<div class="callout warn" style="margin-bottom:10px">${esc(aviso)}</div>` : ''}
+      <label class="muted" for="inClave" style="font-size:11px">Clave del rol</label>
+      <input id="inClave" type="password" autocomplete="off" placeholder="clave"
+             style="width:100%;margin-top:6px">
+      <div style="display:flex;gap:8px;margin-top:12px">
+        <button class="primary sm" id="btnEntrar">Entrar</button>
+        <button class="ghost" id="btnCancelarClave">Seguir en consulta pública</button>
+      </div>
+      ${demo}
+      <p class="muted" style="font-size:10px;margin-top:12px;line-height:1.6">
+        La clave se guarda solo en esta pestaña (<code>sessionStorage</code>) y viaja en la
+        cabecera <code>X-TP-Clave</code>. El servidor es quien autoriza: cambiar
+        <code>?rol=</code> en la barra de direcciones no entrega ningún dato.
+      </p>
+    </div>`;
+
+  $('modal').classList.remove('hidden');
+  const input = $('inClave');
+  input.focus();
+
+  return new Promise((resolve) => {
+    let resuelto = false;
+    const salir = (valor) => {
+      if (resuelto) return;
+      resuelto = true;
+      $('modal').classList.add('hidden');
+      resolve(valor);
+    };
+    $('btnEntrar').onclick = () => salir(input.value.trim());
+    $('btnCancelarClave').onclick = () => salir(null);
+    input.onkeydown = (e) => {
+      if (e.key === 'Enter') salir(input.value.trim());
+      if (e.key === 'Escape') salir(null);
+    };
+  });
+}
+
+// Garantiza que hay una clave válida para `rol`. Reintenta mientras el usuario quiera.
+async function asegurarClave(rol) {
+  if (rol === 'publico') return true;
+
+  const guardada = S.claves[rol];
+  if (guardada) {
+    const ok = await validarClave(rol, guardada);
+    if (ok === null) return true;        // sin puente: modo estático, se avisa en pantalla
+    if (ok) return true;
+    delete S.claves[rol];
+    guardarClaves();
+  }
+
+  let aviso = '';
+  for (;;) {
+    const clave = await pedirClave(rol, aviso);
+    if (clave === null) return false;
+    const ok = await validarClave(rol, clave);
+    if (ok === null) {                   // no hay servidor que valide
+      S.claves[rol] = clave;
+      guardarClaves();
+      return true;
+    }
+    if (ok) {
+      S.claves[rol] = clave;
+      guardarClaves();
+      toast(`Sesión iniciada como ${rol}.`);
+      return true;
+    }
+    aviso = 'Clave incorrecta. El servidor rechazó el acceso a este rol.';
+  }
+}
+
+// ===========================================================================
 async function aplicarRol(rol) {
+  // Los roles con datos por inmueble exigen clave del servidor. Sin ella no se
+  // cambia de rol: la interfaz se queda donde estaba.
+  if (!(await asegurarClave(rol))) {
+    document.querySelectorAll('.rol-btn').forEach((b) =>
+      b.classList.toggle('on', b.dataset.rol === S.rol));
+    return;
+  }
+
   S.rol = rol;
   document.querySelectorAll('.rol-btn').forEach((b) =>
     b.classList.toggle('on', b.dataset.rol === rol));
@@ -1037,11 +1279,19 @@ async function aplicarRol(rol) {
   const campo = rol === 'campo';
 
   // Se vuelve a pedir la lista: el servidor decide qué datos entrega a cada rol.
-  await cargarInmuebles(rol);
+  try {
+    await cargarInmuebles(rol);
+  } catch (err) {
+    // El servidor rechazó la clave entre medias (p. ej. se reinició con otra).
+    delete S.claves[rol];
+    guardarClaves();
+    toast('El servidor rechazó la clave. Vuelves a consulta pública.');
+    if (rol !== 'publico') return aplicarRol('publico');
+    throw err;
+  }
 
   // En consulta pública no existe la lista de inmuebles: solo agregados.
-  $('panelLeft').style.display = pub ? 'none' : '';
-  $('app').style.gridTemplateColumns = pub ? '0 minmax(0,1fr) 396px' : '';
+  $('app').classList.toggle('rol-publico', pub);
 
   $('tabs').querySelector('[data-tab="campo"]').classList.toggle('hidden', !campo);
 
@@ -1055,13 +1305,19 @@ async function aplicarRol(rol) {
     if (!S.meta || !S.meta.zonas) await cargarInmuebles(rol);
     renderFiltros();
     dibujarZonas();
+    // Los indicadores se vuelven a pintar completos: al venir de consulta pública
+    // la pestaña se quedaría con la versión agregada.
+    renderIndicadores();
     aplicarFiltros();
     mostrarTab(campo ? 'campo' : 'plan');
     if (campo) renderCampo();
   }
 
+  renderDatos();
+
   $('leftFoot').innerHTML = S.apiRol
-    ? `Datos servidos por el puente local con control de acceso por rol (<b>${esc(rol)}</b>).`
+    ? `Sesión <b>${esc(rol)}</b> autorizada por el puente local (cabecera X-TP-Clave). `
+      + 'El rol se valida en el servidor, no en esta página.'
     : 'Modo estático: el control de acceso por rol solo se aplica cuando la app se sirve '
       + 'desde el puente QVAC (<code>cd qvac &amp;&amp; npm start</code>).';
 
@@ -1088,6 +1344,9 @@ async function comprobarIA() {
     const j = await r.json();
     S.ai.listo = !!j.modelo_listo;
     S.ai.modelo = j.modelo || null;
+    // Si el servidor arrancó sin TP_CLAVE_*, el diálogo de acceso lo dice y muestra
+    // la clave de prueba: el jurado puede entrar sin preguntarle a nadie.
+    S.clavesDemo = j.claves_de_demostracion === true;
     pintarBadgeIA(S.ai.listo);
   } catch {
     S.ai.listo = false;
@@ -1119,16 +1378,19 @@ async function verEvidencia() {
   } catch { /* sin puente local */ }
 
   const base = [
-    ['Modelo solicitado', j?.solicitado || '—'],
-    ['Modelo cargado', j?.modelo_cargado || 'no cargado'],
+    ['Modelo', j?.ruta_modelo || j?.modelo_solicitado || '—'],
+    ['Identificador en memoria', j?.modelo_cargado || 'no cargado'],
     ['Tiempo de carga', j?.ms_carga ? (j.ms_carga / 1000).toFixed(1) + ' s' : '—'],
+    ['Dispositivo de cómputo', j?.dispositivo_computo || '—'],
+    ['Procesador de este equipo', j?.cpu || '—'],
     ['Inferencias en esta sesión', j?.inferencias ?? 0],
-    ['Tokens generados', j?.tokens_generados ?? 0],
+    ['Respuestas servidas desde caché', j?.cache_hits ?? 0],
+    // El contador de tokens depende del motor; si no lo informa, no se inventa una cifra.
+    ...(j?.tokens_generados ? [['Tokens generados', j.tokens_generados]] : []),
     ['Tiempo medio por inferencia', j?.inferencias
       ? (j.ms_inferencia_total / j.inferencias / 1000).toFixed(2) + ' s' : '—'],
     ['Llamadas a APIs de IA externas', j?.llamadas_api_ia_externa ?? 0],
     ['Hosts externos contactados', (j?.hosts_externos_contactados || []).join(', ') || 'ninguno'],
-    ['Dispositivo de cómputo', j?.modelo_info?.backendDevice || j?.recursos_equipo?.device || '—'],
   ];
 
   $('modalBody').innerHTML = `

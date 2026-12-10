@@ -135,22 +135,80 @@ con un descuento arbitrario: reubicar lleva la exposición a cero; mitigar baja 
 amenaza (×0.85-0.90) y sube un escalón material/estado; vigilar y comunicar no cambian
 el puntaje porque miden, no intervienen.
 
-## 7. Roles
+## 7. Roles y control de acceso
 
-El control de acceso es **del servidor**, no de la interfaz
-(`qvac/server.mjs`, `/api/inmuebles?rol=`):
+La aplicación arranca en **consulta pública**, el rol sin privilegios. Los roles que
+ven datos por inmueble exigen una clave que vive en el entorno del servidor:
 
-| Rol | Recibe |
-|---|---|
-| `prevencion` | tablero completo |
-| `campo` | solo inmuebles críticos y altos (lista de visitas) |
-| `publico` | **solo agregados por zona** y geometría; `por_inmueble: null` |
-| otro | 403 |
+| Rol | Clave | Recibe |
+|---|---|---|
+| `publico` | — | **solo agregados por zona y barrio**; `por_inmueble: null` |
+| `campo` | `TP_CLAVE_CAMPO` | inmuebles críticos y altos (lista de visitas) |
+| `prevencion` | `TP_CLAVE_PREVENCION` | tablero completo |
+| otro | — | 403 |
 
-La vista pública **no recibe datos por inmueble**. No es una regla de interfaz: el
-servidor se niega a entregarlos.
+```bash
+TP_CLAVE_PREVENCION=… TP_CLAVE_CAMPO=… node server.mjs
+```
 
-## 8. Datos personales
+Sin esas variables el puente arranca con **claves de demostración**, lo imprime al
+arrancar y lo declara en `/api/health` (`claves_de_demostracion: true`), para que
+nadie confunda la demo con un despliegue.
+
+La clave viaja en la cabecera `X-TP-Clave` y se guarda solo en la pestaña
+(`sessionStorage`). **Cambiar `?rol=` en la barra de direcciones no entrega nada:**
+
+```bash
+curl -s "http://127.0.0.1:8081/api/inmuebles?rol=prevencion"
+# -> HTTP 401 {"error":"clave de rol inválida o ausente", ...}
+
+curl -s -H "X-TP-Clave: $TP_CLAVE_PREVENCION" \
+     "http://127.0.0.1:8081/api/inmuebles?rol=prevencion" | head -c 80
+```
+
+El mismo control cubre los archivos de `out/`: `map.json`,
+`inmuebles_scored.csv` y `notificaciones_cola.csv` también responden 401 sin clave.
+De poco serviría proteger la API dejando el archivo al descubierto.
+
+La pestaña **Datos** trae el botón «Probar acceso sin clave», que hace esa petición a
+la vista del jurado y muestra el 401 en pantalla.
+
+## 8. Interoperabilidad: exportar y consumir
+
+Todo lo que calcula la herramienta sale en formatos estándar, para que otra entidad
+la consuma sin leer este código. Índice en `/api/export`, contrato en
+`/api/openapi.json` (OpenAPI 3.1).
+
+| Ruta | Formato | Acceso |
+|---|---|---|
+| `/api/export/zonas.geojson` | GeoJSON (RFC 7946) | público |
+| `/api/export/plan.csv` | CSV (RFC 4180) | público |
+| `/api/export/indicadores.json` | JSON | público |
+| `/api/export/publico.json` | JSON | público |
+| `/api/export/alertas.csv` | CSV | público |
+| `/api/export/limpieza.json` | JSON | público |
+| `/api/export/inmuebles.geojson` | GeoJSON | clave de rol |
+| `/api/export/inmuebles.csv` | CSV | clave de rol |
+| `/api/export/notificaciones.csv` | CSV | clave de rol |
+
+```bash
+# zonas con la medida, el orden y la meta del plan: se abre en QGIS tal cual
+curl -s http://127.0.0.1:8081/api/export/zonas.geojson -o zonas.geojson
+
+# puntos por inmueble (requiere clave)
+curl -s -H "X-TP-Clave: $TP_CLAVE_PREVENCION" \
+     http://127.0.0.1:8081/api/export/inmuebles.geojson -o inmuebles.geojson
+```
+
+`zonas.geojson` no es la geometría pelada: cada polígono lleva la medida asignada,
+la regla que la justifica, el orden de intervención, la cobertura, el costo y la meta
+de reducción. Es el archivo que un municipio cargaría en su propio visor.
+
+Las respuestas llevan `Access-Control-Allow-Origin: *`, así que otra herramienta del
+municipio puede consultarlas desde el navegador. Las rutas con datos por inmueble
+siguen exigiendo la clave.
+
+## 9. Datos personales
 
 - Solo se usa el sample sintético o datos abiertos publicados. **Nunca datos reales.**
 - Los teléfonos del sample están enmascarados (`***-***-1234`). No hay números reales.
@@ -159,7 +217,7 @@ servidor se niega a entregarlos.
 - La vista pública es agregada por zona/barrio.
 - Detalle en [`docs/ARQUITECTURA.md`](docs/ARQUITECTURA.md).
 
-## 9. Limpieza de datos
+## 10. Limpieza de datos
 
 El sample trae defectos intencionales. El pipeline los repara y **registra cada
 reparación** en `clean_report.json`, porque ese registro es parte de la evaluación
@@ -174,15 +232,16 @@ técnica:
 | Pendientes vacías o > 90° | puestas a 0 y contadas |
 | Material/estado vacíos o desconocidos | valor neutro documentado |
 
-## 10. Bonus implementados
+## 11. Bonus implementados
 
 - Alertas por zona cuando la lluvia supera el umbral (`alertas_lluvia.csv`).
 - Costeo del plan y comparación mitigar vs reubicar por costo por crítico evitado.
 - Cola de notificaciones respetando `acepta_notificaciones`.
 - Ficha del inmueble con explicación legible.
-- Interfaz con roles diferenciados.
+- Interfaz con roles diferenciados y filtros por localidad, barrio, zona y amenaza.
+- Exportación en GeoJSON y CSV con contrato OpenAPI publicado.
 
-## 11. Sin conexión
+## 12. Sin conexión
 
 La aplicación no depende de internet:
 
@@ -191,6 +250,27 @@ La aplicación no depende de internet:
 - Los datos son archivos locales.
 - La inferencia es local vía QVAC.
 
-## 12. Licencia
+## 13. Grabar la demo
+
+El video de la demo se regenera con un comando. Recorre la aplicación real, lleva los
+subtítulos quemados (no hace falta audio) y dura **1:48**, por debajo del límite de 2
+minutos del reto:
+
+```bash
+cd qvac && node server.mjs          # dejarlo corriendo en otra terminal
+python3 tools/prewarm.py            # llena el caché de explicaciones
+python3 tools/record_demo.py --comprobar   # verifica antes de gastar 2 minutos
+python3 tools/record_demo.py               # -> docs/demo.webm y docs/demo.mp4
+```
+
+Con la red desconectada, `--sin-red` rotula el video como tal. El script **verifica** la
+afirmación: si el equipo todavía tiene salida a internet, aborta en vez de rotular algo
+que no es cierto.
+
+Antes de grabar fuerza una inferencia real, para que el panel «Evidencia IA» muestre
+trabajo del equipo y no los contadores en cero del caché. Si un paso no encuentra su
+botón, falla en voz alta: es preferible a publicar un video incompleto sin notarlo.
+
+## 14. Licencia
 
 Apache-2.0. Ver [`LICENSE`](LICENSE).

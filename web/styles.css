@@ -132,12 +132,12 @@ button{font-family:inherit;font-size:inherit;color:inherit;cursor:pointer;border
 .chip.on[data-l="medio"]{background:var(--med);border-color:var(--med);color:#231c00}
 .chip.on[data-l="bajo"]{background:var(--low);border-color:var(--low);color:#fff}
 
-select,input[type=search]{
+select,input[type=search],input[type=password]{
   background:var(--bg-3);border:1px solid var(--line);color:var(--txt);
   border-radius:7px;padding:6px 8px;font-size:11.5px;outline:none;width:100%;
   min-width:0;
 }
-select:focus,input[type=search]:focus{border-color:var(--accent)}
+select:focus,input[type=search]:focus,input[type=password]:focus{border-color:var(--accent)}
 
 .list-head{
   display:flex;align-items:center;justify-content:space-between;
@@ -455,3 +455,40 @@ tr.best td{color:#8fd8a0}
 ::-webkit-scrollbar-track{background:transparent}
 ::-webkit-scrollbar-thumb{background:#2b3644;border-radius:5px;border:2px solid var(--bg-2)}
 ::-webkit-scrollbar-thumb:hover{background:#3a4859}
+
+
+/* ===================== ROLES CON CLAVE ===================== */
+/* El candado no es decorativo: marca los roles que el servidor exige autorizar. */
+.rol-btn[data-clave]::before{content:"🔒";font-size:9px;margin-right:4px;opacity:.65}
+.rol-btn[data-clave].on::before{opacity:1}
+
+/* ===================== EXPORTACIONES ===================== */
+.exp-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.exp{
+  display:flex;align-items:center;justify-content:space-between;gap:6px;
+  padding:7px 9px;border-radius:7px;border:1px solid var(--line-2);
+  background:var(--bg-3);color:var(--txt);font-size:10.5px;text-decoration:none;
+  transition:border-color .12s,color .12s;
+}
+.exp:hover{border-color:var(--accent);color:#fff}
+.exp b{font-size:9px;color:var(--dim);letter-spacing:.4px;text-transform:uppercase}
+.exp:hover b{color:var(--accent)}
+
+
+/* ===================== VISTA PÚBLICA ===================== */
+/* La consulta pública no tiene lista de inmuebles: el tablero agregado ocupa su sitio.
+   Va en CSS y no como estilo en línea, para que las reglas responsivas sigan valiendo. */
+#app.rol-publico{grid-template-columns:0 minmax(0,1fr) 396px}
+#app.rol-publico .panel-left{display:none}
+
+@media (max-width:1280px){
+  #app.rol-publico{grid-template-columns:0 minmax(0,1fr) 344px}
+}
+@media (max-width:1020px){
+  #app.rol-publico{
+    grid-template-columns:minmax(0,1fr);
+    grid-template-rows:56px 44vh minmax(0,1fr);
+    grid-template-areas:"top" "map" "right";
+  }
+  #app.rol-publico .panel-right{display:flex}
+}

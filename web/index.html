@@ -28,9 +28,9 @@
       </div>
 
       <div class="rol" role="group" aria-label="Rol de usuario">
-        <button class="rol-btn on" data-rol="prevencion">Prevención</button>
-        <button class="rol-btn" data-rol="campo">Campo</button>
-        <button class="rol-btn" data-rol="publico">Consulta pública</button>
+        <button class="rol-btn" data-rol="prevencion" data-clave="1" title="Requiere clave de rol">Prevención</button>
+        <button class="rol-btn" data-rol="campo" data-clave="1" title="Requiere clave de rol">Campo</button>
+        <button class="rol-btn on" data-rol="publico">Consulta pública</button>
       </div>
 
       <button class="ghost" id="btnEvidencia">Evidencia IA</button>
@@ -46,10 +46,13 @@
       <div class="chips" id="levelChips"></div>
       <div class="row">
         <select id="fLocalidad" aria-label="Filtrar por localidad"><option value="">Todas las localidades</option></select>
-        <select id="fZona" aria-label="Filtrar por zona"><option value="">Todas las zonas</option></select>
+        <select id="fBarrio" aria-label="Filtrar por barrio"><option value="">Todos los barrios</option></select>
       </div>
       <div class="row">
+        <select id="fZona" aria-label="Filtrar por zona"><option value="">Todas las zonas</option></select>
         <select id="fTipo" aria-label="Filtrar por tipo de amenaza"><option value="">Todas las amenazas</option></select>
+      </div>
+      <div class="row">
         <select id="fOrden" aria-label="Ordenar">
           <option value="prioridad">Orden: prioridad</option>
           <option value="puntaje">Orden: puntaje</option>
