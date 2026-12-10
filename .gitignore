@@ -23,6 +23,7 @@ Thumbs.db
 # Grabaciones temporales de Playwright
 docs/.rec/
 docs/.rectest/
+docs/DEVPOST.md
 
 # El entregable es docs/demo.mp4 (se versiona). El .webm es el archivo intermedio
 # que escribe Playwright, y las tomas de prueba no tienen por qué viajar al repo.
