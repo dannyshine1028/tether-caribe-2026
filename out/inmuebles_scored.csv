@@ -1,0 +1,911 @@
+id_inmueble,puntaje,nivel,posicion_priorizacion,prioridad_puntaje,zona_id,barrio,localidad,tipo_amenaza,personas,menores_5,adultos_mayores,discapacidad,amenaza,vuln_fisica,vuln_social,exposicion,conductores_principales
+INM-0206,83,critico,1,85,DES-03,La Magdalena,Centro,deslizamiento,1,0,1,0,0.98,0.843,0.855,1.0,amenaza + vulnerabilidad_fisica
+INM-0803,65,critico,2,69,INU-05,El Prado,Norte,inundación,4,1,1,0,0.85,0.827,0.687,1.0,vulnerabilidad_fisica + amenaza
+INM-0642,66,critico,3,68,DES-05,Rebolo,Centro,deslizamiento,3,0,1,0,1.0,0.698,0.618,1.0,amenaza + vulnerabilidad_fisica
+INM-0024,65,critico,4,67,DES-03,LaChinita,Suroccidente,deslizamiento,4,0,1,0,1.0,0.714,0.567,1.0,amenaza + vulnerabilidad_fisica
+INM-0869,64,critico,5,66,INU-01,Rebolo,Norte,inundación,1,0,0,1,0.85,0.843,0.647,1.0,vulnerabilidad_fisica + amenaza
+INM-0663,62,critico,6,66,INU-05,San Roque,Suroccidente,inundación,4,1,0,1,1.0,0.675,0.911,0.8,amenaza + vulnerabilidad_social
+INM-0134,63,critico,7,65,DES-01,La Magdalena,Ribera,deslizamiento,1,0,1,0,0.93,0.81,0.526,1.0,vulnerabilidad_fisica + amenaza
+INM-0031,61,critico,8,65,INU-03,El Prado,Centro,inundación,9,1,0,1,0.9,0.827,0.491,1.0,vulnerabilidad_fisica + amenaza
+INM-0603,61,critico,9,65,INU-01,LasNieves,Ribera,inundación,3,1,1,0,0.9,0.512,0.893,1.0,amenaza + vulnerabilidad_social
+INM-0759,62,critico,10,64,INU-03,La Magdalena,Suroccidente,inundación,8,0,1,0,0.98,0.788,0.455,1.0,vulnerabilidad_fisica + amenaza
+INM-0091,62,critico,11,64,INU-07,Villa del Carmen,Suroccidente,inundación,4,0,1,0,0.95,0.714,0.567,1.0,amenaza + vulnerabilidad_fisica
+INM-0745,59,alto,12,61,INU-03,Rebolo,Suroriente,inundación,1,0,1,0,0.9,0.416,0.943,1.0,vulnerabilidad_social + amenaza
+INM-0376,58,alto,13,60,DES-05,Villa del Carmen,Suroccidente,deslizamiento,4,0,1,0,1.0,0.686,0.444,1.0,amenaza + vulnerabilidad_fisica
+INM-0396,58,alto,14,60,INU-04,LasNieves,Ribera,inundación,1,0,0,1,1.0,0.698,0.427,1.0,amenaza + vulnerabilidad_fisica
+INM-0572,57,alto,15,59,DES-05,simón bolívar,Suroccidente,deslizamiento,7,0,1,0,0.93,0.798,0.392,1.0,vulnerabilidad_fisica + amenaza
+INM-0227,57,alto,16,59,INU-03,San Roque,Suroccidente,inundación,1,0,1,0,0.98,0.528,0.637,1.0,amenaza + exposicion
+INM-0390,56,alto,17,58,DES-05,Siape,Suroriente,deslizamiento,3,1,0,0,1.0,0.708,0.682,0.8,amenaza + vulnerabilidad_fisica
+INM-0693,57,alto,18,57,INU-07,La Magdalena,Ribera,inundación,3,0,0,0,0.8,0.81,0.593,1.0,vulnerabilidad_fisica + amenaza
+INM-0247,57,alto,19,57,DES-02,LasNieves,Norte,deslizamiento,2,0,0,0,0.88,0.81,0.438,1.0,vulnerabilidad_fisica + amenaza
+INM-0177,55,alto,20,57,DES-02,Rebolo,Norte,deslizamiento,2,0,0,1,0.63,0.81,0.943,1.0,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0611,55,alto,21,57,DES-02,Siape,Suroccidente,deslizamiento,2,0,1,0,0.88,0.653,0.589,1.0,amenaza + vulnerabilidad_fisica
+INM-0885,56,alto,22,56,INU-03,Rebolo,Suroccidente,inundación,6,0,0,0,0.98,0.798,0.305,1.0,vulnerabilidad_fisica + amenaza
+INM-0431,54,alto,23,56,DES-04,El Prado,Ribera,deslizamiento,4,0,0,1,0.95,0.495,0.651,1.0,amenaza + vulnerabilidad_social
+INM-0148,54,alto,24,56,DES-01,Villa del Carmen,Ribera,deslizamiento,2,0,1,0,0.75,0.81,0.615,1.0,vulnerabilidad_fisica + exposicion
+INM-0018,55,alto,25,55,INU-04,San Roque,Suroccidente,inundación,3,0,0,0,0.95,0.669,0.457,1.0,exposicion + amenaza
+INM-0773,55,alto,26,55,INU-03,los andes,Norte,inundación,1,0,0,0,0.8,0.782,0.561,1.0,vulnerabilidad_fisica + exposicion
+INM-0492,53,alto,27,55,INU-02,LasNieves,Norte,inundación,5,1,0,0,0.98,0.798,0.532,0.8,amenaza + vulnerabilidad_fisica
+INM-0058,51,alto,28,55,INU-02,LaChinita,Norte,inundación,6,1,1,0,0.68,0.788,0.718,1.0,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0033,49,alto,29,55,INU-05,LasNieves,Norte,inundación,9,1,2,0,0.85,0.438,0.754,1.0,amenaza + vulnerabilidad_social
+INM-0274,52,alto,30,54,DES-01,LaChinita,Norte,deslizamiento,2,0,1,0,0.93,0.698,0.709,0.8,amenaza + vulnerabilidad_fisica
+INM-0716,50,alto,31,54,INU-02,los andes,Suroriente,inundación,8,1,1,0,0.85,0.788,0.675,0.8,amenaza + vulnerabilidad_fisica
+INM-0252,51,alto,32,53,INC-02,Villa del Carmen,Suroriente,incendio,3,0,0,1,0.8,0.765,0.477,1.0,amenaza + vulnerabilidad_fisica
+INM-0669,51,alto,33,53,DES-04,Siape,Ribera,deslizamiento,2,0,1,0,0.7,0.765,0.694,1.0,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0185,50,alto,34,52,INU-03,LaChinita,Ribera,inundación,4,1,0,0,0.8,0.804,0.768,0.8,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0397,50,alto,35,52,INU-05,La Magdalena,Ribera,inundación,2,0,1,0,0.6,0.81,0.855,1.0,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0442,48,alto,36,52,DES-01,LasNieves,Centro,deslizamiento,8,2,0,0,1.0,0.438,0.526,1.0,amenaza + exposicion
+INM-0563,48,alto,37,52,INU-03,Siape,Centro,inundación,8,1,1,0,0.9,0.692,0.633,0.8,vulnerabilidad_fisica + amenaza
+INM-0211,51,alto,38,51,INU-01,Rebolo,Norte,inundación,3,0,0,0,0.85,0.714,0.457,1.0,amenaza + vulnerabilidad_fisica
+INM-0736,49,alto,39,51,DES-01,simón bolívar,Ribera,deslizamiento,9,0,1,0,0.75,0.788,0.486,1.0,vulnerabilidad_fisica + exposicion
+INM-0026,48,alto,40,50,DES-05,La Magdalena,Suroriente,deslizamiento,1,0,1,0,0.68,0.669,0.757,1.0,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0817,49,alto,41,49,INU-05,La Magdalena,Norte,inundación,4,0,0,0,0.85,0.714,0.409,1.0,vulnerabilidad_fisica + amenaza
+INM-0141,49,alto,42,49,INU-01,El Prado,Suroriente,inundación,3,0,0,0,0.98,0.557,0.425,1.0,amenaza + exposicion
+INM-0236,49,alto,43,49,DES-05,La Magdalena,Norte,deslizamiento,3,0,0,0,0.93,0.551,0.505,1.0,amenaza + exposicion
+INM-0856,47,alto,44,49,INU-02,Rebolo,Ribera,inundación,5,1,0,0,1.0,0.489,0.457,1.0,amenaza + exposicion
+INM-0679,47,alto,45,49,INU-07,La Magdalena,Suroccidente,inundación,3,0,1,0,0.8,0.669,0.808,0.8,vulnerabilidad_social + amenaza
+INM-0865,47,alto,46,49,DES-04,LaChinita,Centro,deslizamiento,2,0,0,1,0.68,0.827,0.925,0.8,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0901,47,alto,47,49,INU-05,Villa del Carmen,Centro,inundación,1,0,1,0,0.98,0.422,0.805,0.8,amenaza + vulnerabilidad_social
+INM-0841,45,alto,48,49,INU-01,simón bolívar,Norte,inundación,7,1,1,0,0.68,0.788,0.517,1.0,vulnerabilidad_fisica + exposicion
+INM-0063,46,alto,49,48,INU-07,Rebolo,Centro,inundación,5,0,0,1,0.7,0.698,0.605,1.0,vulnerabilidad_fisica + exposicion
+INM-0221,46,alto,50,48,DES-04,simón bolívar,Suroccidente,deslizamiento,2,0,0,1,0.95,0.393,0.589,1.0,amenaza + exposicion
+INM-0799,44,medio,51,48,INU-01,Villa del Carmen,Suroccidente,inundación,6,1,1,0,0.65,0.827,0.484,1.0,vulnerabilidad_fisica + exposicion
+INM-0898,47,alto,52,47,INU-02,Rebolo,Norte,inundación,5,0,0,0,0.93,0.686,0.575,0.8,amenaza + vulnerabilidad_fisica
+INM-0477,47,alto,53,47,INU-01,San Roque,Suroriente,inundación,2,0,0,0,0.75,0.804,0.409,1.0,vulnerabilidad_fisica + amenaza
+INM-0291,45,alto,54,47,DES-04,los andes,Centro,deslizamiento,12,0,0,1,1.0,0.506,0.385,1.0,amenaza + exposicion
+INM-0822,45,alto,55,47,DES-03,San Roque,Suroccidente,deslizamiento,7,1,0,0,0.75,0.714,0.472,1.0,vulnerabilidad_fisica + exposicion
+INM-0243,45,alto,56,47,INU-05,San Roque,Ribera,inundación,4,1,0,0,0.9,0.81,0.4,0.8,vulnerabilidad_fisica + amenaza
+INM-0248,45,alto,57,47,DES-03,San Roque,Ribera,deslizamiento,3,1,0,0,1.0,0.602,0.503,0.8,amenaza + vulnerabilidad_fisica
+INM-0032,45,alto,58,47,INU-04,simón bolívar,Norte,inundación,2,0,0,1,0.9,0.495,0.787,0.8,vulnerabilidad_social + amenaza
+INM-0700,45,alto,59,47,INC-02,La Magdalena,Suroccidente,incendio,2,0,1,0,0.85,0.36,0.742,1.0,amenaza + exposicion
+INM-0751,43,medio,60,47,DES-02,Villa del Carmen,Centro,deslizamiento,3,1,1,0,0.63,0.602,0.787,1.0,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0823,46,alto,61,46,DES-04,La Magdalena,Suroccidente,deslizamiento,3,0,0,0,0.88,0.489,0.575,1.0,amenaza + exposicion
+INM-0059,44,medio,62,46,INU-03,La Magdalena,Suroccidente,inundación,3,1,0,0,0.78,0.782,0.626,0.8,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0673,42,medio,63,46,INU-01,La Magdalena,Suroccidente,inundación,3,1,0,1,0.9,0.36,0.861,0.8,amenaza + vulnerabilidad_social
+INM-0695,42,medio,64,46,DES-02,El Prado,Norte,deslizamiento,3,1,0,1,0.95,0.203,0.975,0.8,vulnerabilidad_social + amenaza
+INM-0909,42,medio,65,46,INC-01,El Prado,Suroccidente,incendio,3,1,1,0,0.85,0.495,0.756,0.8,amenaza + vulnerabilidad_social
+INM-0188,40,medio,66,46,INU-06,El Prado,Ribera,inundación,4,1,1,1,0.85,0.551,0.639,0.8,amenaza + vulnerabilidad_social
+INM-0778,38,medio,67,46,DES-01,San Roque,Ribera,deslizamiento,9,2,2,0,0.68,0.489,0.658,1.0,exposicion + vulnerabilidad_social
+INM-0802,45,alto,68,45,INU-04,los andes,Centro,inundación,10,0,0,0,0.95,0.551,0.38,1.0,exposicion + amenaza
+INM-0046,43,medio,69,45,INU-04,Siape,Suroriente,inundación,5,1,0,0,1.0,0.708,0.317,0.8,amenaza + vulnerabilidad_fisica
+INM-0654,43,medio,70,45,DES-03,El Prado,Centro,deslizamiento,4,0,1,0,0.85,0.495,0.519,1.0,amenaza + exposicion
+INM-0131,43,medio,71,45,INU-05,LasNieves,Centro,inundación,3,0,0,1,0.9,0.517,0.69,0.8,amenaza + vulnerabilidad_social
+INM-0267,41,medio,72,45,INU-01,Rebolo,Ribera,inundación,9,1,0,1,0.85,0.495,0.468,1.0,amenaza + exposicion
+INM-0538,39,medio,73,45,INU-06,Rebolo,Suroccidente,inundación,11,2,1,0,0.75,0.618,0.395,1.0,amenaza + exposicion
+INM-0015,37,medio,74,45,INU-01,LasNieves,Norte,inundación,7,1,1,2,0.85,0.213,0.71,1.0,amenaza + vulnerabilidad_social
+INM-0382,44,medio,75,44,INU-04,Villa del Carmen,Centro,inundación,5,0,0,0,1.0,0.602,0.481,0.8,amenaza + vulnerabilidad_fisica
+INM-0479,44,medio,76,44,INU-03,El Prado,Centro,inundación,4,0,0,0,0.9,0.788,0.392,0.8,vulnerabilidad_fisica + amenaza
+INM-0400,44,medio,77,44,DES-01,La Magdalena,Suroriente,deslizamiento,2,0,0,0,0.75,0.692,0.455,1.0,vulnerabilidad_fisica + exposicion
+INM-0764,44,medio,78,44,DES-01,Rebolo,Norte,deslizamiento,1,0,0,0,0.73,0.81,0.359,1.0,vulnerabilidad_fisica + exposicion
+INM-0879,42,medio,79,44,DES-04,Villa del Carmen,Suroccidente,deslizamiento,9,1,0,0,0.88,0.506,0.435,1.0,amenaza + exposicion
+INM-0445,42,medio,80,44,DES-04,Rebolo,Suroccidente,deslizamiento,7,1,0,0,1.0,0.489,0.581,0.8,amenaza + vulnerabilidad_social
+INM-0726,42,medio,81,44,DES-05,los andes,Norte,deslizamiento,6,0,1,0,0.75,0.422,0.742,1.0,vulnerabilidad_social + exposicion
+INM-0067,42,medio,82,44,DES-04,simón bolívar,Suroccidente,deslizamiento,5,0,1,0,0.7,0.788,0.363,1.0,vulnerabilidad_fisica + exposicion
+INM-0723,42,medio,83,44,DES-02,Rebolo,Suroriente,deslizamiento,4,0,1,0,0.88,0.393,0.574,1.0,amenaza + exposicion
+INM-0010,42,medio,84,44,DES-03,simón bolívar,Centro,deslizamiento,1,0,1,0,1.0,0.377,0.709,0.8,amenaza + vulnerabilidad_social
+INM-0797,42,medio,85,44,INC-01,La Magdalena,Suroccidente,incendio,1,0,1,0,0.6,0.798,0.975,0.8,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0614,40,medio,86,44,DES-05,los andes,Centro,deslizamiento,5,1,0,1,0.85,0.495,0.689,0.8,amenaza + vulnerabilidad_social
+INM-0270,40,medio,87,44,INU-04,Villa del Carmen,Centro,inundación,3,1,1,0,0.98,0.551,0.452,0.8,amenaza + vulnerabilidad_fisica
+INM-0354,43,medio,88,43,INU-04,los andes,Ribera,inundación,5,0,0,0,0.9,0.804,0.331,0.8,vulnerabilidad_fisica + amenaza
+INM-0051,43,medio,89,43,DES-02,Villa del Carmen,Norte,deslizamiento,4,0,0,0,0.88,0.512,0.449,1.0,amenaza + exposicion
+INM-0666,43,medio,90,43,DES-01,simón bolívar,Suroriente,deslizamiento,3,0,0,0,0.93,0.528,0.625,0.8,amenaza + vulnerabilidad_fisica
+INM-0298,43,medio,91,43,INU-04,simón bolívar,Suroriente,inundación,2,0,0,0,1.0,0.602,0.215,1.0,amenaza + exposicion
+INM-0322,43,medio,92,43,INC-02,Rebolo,Suroccidente,incendio,1,0,0,0,0.8,0.798,0.513,0.8,amenaza + vulnerabilidad_fisica
+INM-0806,41,medio,93,43,DES-01,Siape,Suroccidente,deslizamiento,2,0,1,0,0.93,0.393,0.756,0.8,amenaza + vulnerabilidad_social
+INM-0761,39,medio,94,43,INU-05,El Prado,Suroriente,inundación,4,0,2,0,0.6,0.573,0.735,1.0,vulnerabilidad_social + exposicion
+INM-0403,42,medio,95,42,DES-04,Rebolo,Suroriente,deslizamiento,5,0,0,0,0.75,0.669,0.427,1.0,vulnerabilidad_fisica + exposicion
+INM-0284,42,medio,96,42,INU-04,los andes,Norte,inundación,4,0,0,0,1.0,0.551,0.481,0.8,amenaza + vulnerabilidad_fisica
+INM-0631,40,medio,97,42,INU-01,LasNieves,Norte,inundación,13,1,0,0,1.0,0.528,0.253,1.0,amenaza + exposicion
+INM-0199,40,medio,98,42,INU-03,Rebolo,Suroriente,inundación,6,0,0,1,0.65,0.782,0.42,1.0,vulnerabilidad_fisica + exposicion
+INM-0136,40,medio,99,42,DES-03,los andes,Suroriente,deslizamiento,4,0,1,0,0.93,0.36,0.512,1.0,amenaza + exposicion
+INM-0424,40,medio,100,42,INU-04,los andes,Centro,inundación,4,0,1,0,0.9,0.54,0.575,0.8,amenaza + vulnerabilidad_social
+INM-0482,40,medio,101,42,INU-06,LaChinita,Ribera,inundación,2,0,1,0,0.85,0.146,0.855,1.0,amenaza + vulnerabilidad_social
+INM-0705,40,medio,102,42,INU-05,Rebolo,Centro,inundación,2,0,0,1,0.85,0.528,0.647,0.8,amenaza + vulnerabilidad_social
+INM-0699,40,medio,103,42,INC-01,Rebolo,Centro,incendio,1,0,1,0,0.6,0.518,0.855,1.0,vulnerabilidad_social + exposicion
+INM-0776,38,medio,104,42,INU-06,LaChinita,Ribera,inundación,6,1,0,1,0.58,0.81,0.808,0.8,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0648,38,medio,105,42,INU-04,La Magdalena,Norte,inundación,4,1,0,1,0.65,0.798,0.639,0.8,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0732,38,medio,106,42,INU-04,LaChinita,Norte,inundación,4,0,1,1,0.9,0.213,0.689,1.0,exposicion + vulnerabilidad_social
+INM-0697,36,medio,107,42,DES-04,La Magdalena,Suroriente,deslizamiento,5,0,2,1,0.88,0.203,0.667,1.0,amenaza + vulnerabilidad_social
+INM-0421,41,medio,108,41,INU-01,Villa del Carmen,Norte,inundación,5,0,0,0,1.0,0.765,0.215,0.8,amenaza + vulnerabilidad_fisica
+INM-0835,41,medio,109,41,DES-02,La Magdalena,Norte,deslizamiento,4,0,0,0,0.75,0.669,0.407,1.0,vulnerabilidad_fisica + exposicion
+INM-0264,39,medio,110,41,DES-05,simón bolívar,Suroccidente,deslizamiento,5,1,0,0,0.68,0.675,0.443,1.0,vulnerabilidad_fisica + exposicion
+INM-0722,37,medio,111,41,DES-01,Villa del Carmen,Centro,deslizamiento,8,1,1,0,0.93,0.36,0.454,1.0,amenaza + exposicion
+INM-0013,40,medio,112,40,INC-01,Rebolo,Ribera,incendio,3,0,0,0,0.85,0.506,0.438,1.0,amenaza + exposicion
+INM-0514,38,medio,113,40,DES-03,LasNieves,Ribera,deslizamiento,7,1,0,0,0.75,0.573,0.438,1.0,exposicion + amenaza
+INM-0230,38,medio,114,40,INU-06,simón bolívar,Norte,inundación,6,1,0,0,0.85,0.692,0.384,0.8,amenaza + vulnerabilidad_fisica
+INM-0035,38,medio,115,40,INU-07,LasNieves,Centro,inundación,4,1,0,0,0.88,0.473,0.623,0.8,amenaza + vulnerabilidad_social
+INM-0232,38,medio,116,40,DES-01,Siape,Ribera,deslizamiento,4,0,1,0,1.0,0.264,0.524,1.0,amenaza + exposicion
+INM-0501,38,medio,117,40,DES-04,San Roque,Suroccidente,deslizamiento,4,0,1,0,0.7,0.692,0.658,0.8,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0839,38,medio,118,40,INC-01,LasNieves,Suroccidente,incendio,4,0,1,0,0.65,0.686,0.472,1.0,vulnerabilidad_fisica + exposicion
+INM-0787,38,medio,119,40,INU-03,los andes,Ribera,inundación,2,0,1,0,0.9,0.843,0.855,0.5,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0843,36,medio,120,40,INU-03,San Roque,Norte,inundación,14,1,0,1,0.9,0.348,0.462,1.0,amenaza + exposicion
+INM-0002,36,medio,121,40,INU-02,El Prado,Ribera,inundación,4,0,1,1,0.53,0.788,0.911,0.8,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0123,39,medio,122,39,DES-04,El Prado,Suroccidente,deslizamiento,4,0,0,0,0.63,0.827,0.373,1.0,vulnerabilidad_fisica + exposicion
+INM-0310,39,medio,123,39,INU-02,El Prado,Ribera,inundación,4,0,0,0,0.93,0.765,0.215,0.8,amenaza + vulnerabilidad_fisica
+INM-0401,37,medio,124,39,DES-02,Rebolo,Suroriente,deslizamiento,8,1,0,0,0.88,0.438,0.394,1.0,amenaza + exposicion
+INM-0902,37,medio,125,39,INU-06,Rebolo,Suroccidente,inundación,5,0,1,0,0.85,0.473,0.379,1.0,amenaza + exposicion
+INM-0664,37,medio,126,39,INU-06,Siape,Suroccidente,inundación,3,0,1,0,0.6,0.788,0.41,1.0,vulnerabilidad_fisica + exposicion
+INM-0174,35,medio,127,39,INU-06,Rebolo,Centro,inundación,8,0,2,0,0.68,0.698,0.576,0.8,vulnerabilidad_fisica + amenaza
+INM-0249,35,medio,128,39,DES-04,los andes,Centro,deslizamiento,7,2,0,0,0.55,0.557,0.737,1.0,vulnerabilidad_social + exposicion
+INM-0219,35,medio,129,39,DES-02,los andes,Norte,deslizamiento,5,1,1,0,0.48,0.782,0.676,1.0,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0895,35,medio,130,39,INC-01,Villa del Carmen,Ribera,incendio,3,1,1,0,0.85,0.219,0.637,1.0,amenaza + exposicion
+INM-0752,38,medio,131,38,DES-03,Siape,Centro,deslizamiento,7,0,0,0,0.85,0.506,0.367,1.0,amenaza + exposicion
+INM-0667,38,medio,132,38,DES-02,La Magdalena,Centro,deslizamiento,5,0,0,0,0.88,0.377,0.505,1.0,amenaza + exposicion
+INM-0532,38,medio,133,38,INC-02,San Roque,Centro,incendio,4,0,0,0,0.8,0.731,0.15,1.0,amenaza + vulnerabilidad_fisica
+INM-0837,38,medio,134,38,DES-04,los andes,Ribera,deslizamiento,4,0,0,0,0.88,0.489,0.373,1.0,amenaza + exposicion
+INM-0159,38,medio,135,38,INU-05,LaChinita,Ribera,inundación,3,0,0,0,0.93,0.618,0.392,0.8,amenaza + vulnerabilidad_fisica
+INM-0605,38,medio,136,38,INU-03,LaChinita,Centro,inundación,3,0,0,0,0.9,0.585,0.222,1.0,amenaza + exposicion
+INM-0880,38,medio,137,38,DES-05,Siape,Norte,deslizamiento,2,0,0,0,0.85,0.788,0.265,0.8,vulnerabilidad_fisica + amenaza
+INM-0491,38,medio,138,38,INU-01,los andes,Suroriente,inundación,1,0,0,0,0.85,0.489,0.407,1.0,amenaza + exposicion
+INM-0313,36,medio,139,38,INU-05,Rebolo,Norte,inundación,6,1,0,0,0.93,0.393,0.386,1.0,amenaza + exposicion
+INM-0242,36,medio,140,38,INU-04,La Magdalena,Ribera,inundación,5,0,0,1,0.7,0.506,0.513,1.0,exposicion + vulnerabilidad_social
+INM-0770,36,medio,141,38,INC-02,La Magdalena,Centro,incendio,2,0,0,1,0.55,0.557,0.756,1.0,exposicion + vulnerabilidad_social
+INM-0166,34,medio,142,38,DES-05,El Prado,Ribera,deslizamiento,6,1,0,1,0.93,0.332,0.618,0.8,amenaza + vulnerabilidad_social
+INM-0080,37,medio,143,37,DES-03,Villa del Carmen,Norte,deslizamiento,1,0,0,0,0.93,0.405,0.392,1.0,amenaza + exposicion
+INM-0746,35,medio,144,37,INU-04,San Roque,Norte,inundación,5,0,0,1,1.0,0.506,0.358,0.8,amenaza
+INM-0104,35,medio,145,37,INU-06,Villa del Carmen,Ribera,inundación,4,1,0,0,0.6,0.798,0.632,0.8,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0224,35,medio,146,37,INC-02,El Prado,Suroriente,incendio,4,1,0,0,0.8,0.518,0.567,0.8,amenaza + vulnerabilidad_social
+INM-0882,35,medio,147,37,INC-02,El Prado,Suroccidente,incendio,3,0,1,0,0.8,0.399,0.738,0.8,amenaza + vulnerabilidad_social
+INM-0336,35,medio,148,37,INC-02,Siape,Suroriente,incendio,2,0,1,0,0.6,0.602,0.565,1.0,exposicion + amenaza
+INM-0255,35,medio,149,37,INU-03,Villa del Carmen,Suroriente,inundación,1,0,1,0,1.0,0.377,0.502,0.8,amenaza
+INM-0610,31,medio,150,37,DES-01,San Roque,Centro,deslizamiento,10,2,1,0,0.6,0.438,0.6,1.0,exposicion + vulnerabilidad_social
+INM-0801,31,medio,151,37,INU-03,Rebolo,Suroccidente,inundación,9,2,0,1,0.43,0.81,0.624,1.0,vulnerabilidad_fisica + exposicion
+INM-0896,36,medio,152,36,INC-02,San Roque,Centro,incendio,6,0,0,0,0.8,0.692,0.407,0.8,amenaza + vulnerabilidad_fisica
+INM-0638,36,medio,153,36,DES-01,La Magdalena,Suroccidente,deslizamiento,4,0,0,0,0.93,0.416,0.561,0.8,amenaza + vulnerabilidad_social
+INM-0683,36,medio,154,36,DES-04,los andes,Centro,deslizamiento,4,0,0,0,0.63,0.534,0.625,1.0,exposicion + vulnerabilidad_social
+INM-0584,36,medio,155,36,DES-03,Villa del Carmen,Suroriente,deslizamiento,3,0,0,0,0.6,0.618,0.561,1.0,exposicion + vulnerabilidad_fisica
+INM-0495,36,medio,156,36,INU-05,los andes,Centro,inundación,2,0,0,0,0.93,0.551,0.407,0.8,amenaza + vulnerabilidad_fisica
+INM-0325,34,medio,157,36,INU-03,El Prado,Norte,inundación,6,1,0,0,0.73,0.377,0.576,1.0,exposicion + vulnerabilidad_social
+INM-0370,34,medio,158,36,INU-06,los andes,Norte,inundación,6,0,1,0,0.75,0.534,0.622,0.8,amenaza + vulnerabilidad_social
+INM-0408,34,medio,159,36,INU-02,los andes,Suroriente,inundación,4,1,0,0,0.85,0.399,0.632,0.8,amenaza + vulnerabilidad_social
+INM-0812,34,medio,160,36,INC-02,La Magdalena,Ribera,incendio,4,0,1,0,0.8,0.438,0.649,0.8,amenaza + vulnerabilidad_social
+INM-0286,34,medio,161,36,INU-06,San Roque,Centro,inundación,3,1,0,0,0.75,0.315,0.858,0.8,vulnerabilidad_social + amenaza
+INM-0014,34,medio,162,36,INC-02,los andes,Ribera,incendio,2,0,1,0,0.55,0.506,0.742,1.0,exposicion + vulnerabilidad_social
+INM-0623,34,medio,163,36,INU-07,Rebolo,Suroriente,inundación,1,0,1,0,0.8,0.393,0.709,0.8,amenaza + vulnerabilidad_social
+INM-0832,32,medio,164,36,INU-06,LaChinita,Centro,inundación,3,1,1,0,0.38,0.765,0.943,1.0,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0456,32,medio,165,36,DES-01,El Prado,Suroriente,deslizamiento,2,0,1,1,0.46,0.495,0.943,1.0,vulnerabilidad_social + exposicion
+INM-0591,30,medio,166,36,INU-03,LaChinita,Suroccidente,inundación,5,0,2,1,0.9,0.236,0.645,0.8,amenaza + vulnerabilidad_social
+INM-0269,35,medio,167,35,INU-03,La Magdalena,Suroccidente,inundación,6,0,0,0,0.9,0.54,0.215,1.0,amenaza + exposicion
+INM-0395,35,medio,168,35,INU-03,Rebolo,Suroccidente,inundación,6,0,0,0,0.98,0.405,0.505,0.8,amenaza
+INM-0138,35,medio,169,35,DES-05,Siape,Suroriente,deslizamiento,4,0,0,0,0.9,0.473,0.513,0.8,amenaza + vulnerabilidad_social
+INM-0281,35,medio,170,35,INU-01,los andes,Suroccidente,inundación,2,0,0,0,0.85,0.821,0.15,0.8,amenaza + vulnerabilidad_fisica
+INM-0348,35,medio,171,35,DES-05,El Prado,Suroriente,deslizamiento,2,0,0,0,0.93,0.534,0.392,0.8,amenaza + vulnerabilidad_fisica
+INM-0208,33,medio,172,35,DES-05,LaChinita,Centro,deslizamiento,9,1,0,0,1.0,0.698,0.611,0.5,amenaza + vulnerabilidad_fisica
+INM-0585,33,medio,173,35,DES-04,Rebolo,Norte,deslizamiento,9,0,1,0,0.95,0.438,0.418,0.8,amenaza
+INM-0214,33,medio,174,35,INU-04,San Roque,Ribera,inundación,7,1,0,0,1.0,0.146,0.557,1.0,amenaza + exposicion
+INM-0186,33,medio,175,35,INU-04,los andes,Suroccidente,inundación,5,0,1,0,0.8,0.264,0.596,1.0,exposicion + vulnerabilidad_social
+INM-0289,31,medio,176,35,DES-02,Villa del Carmen,Suroriente,deslizamiento,5,1,1,0,0.7,0.506,0.599,0.8,vulnerabilidad_social + amenaza
+INM-0375,31,medio,177,35,DES-04,simón bolívar,Suroriente,deslizamiento,5,1,1,0,0.95,0.129,0.569,1.0,amenaza + exposicion
+INM-0547,31,medio,178,35,INU-01,los andes,Norte,inundación,5,0,2,0,0.6,0.573,0.74,0.8,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0794,31,medio,179,35,DES-03,San Roque,Norte,deslizamiento,4,1,0,1,0.68,0.438,0.751,0.8,vulnerabilidad_social
+INM-0258,34,medio,180,34,INU-06,El Prado,Suroriente,inundación,7,0,0,0,0.85,0.675,0.297,0.8,amenaza + vulnerabilidad_fisica
+INM-0143,34,medio,181,34,INU-03,Siape,Suroriente,inundación,4,0,0,0,1.0,0.377,0.297,1.0,amenaza + exposicion
+INM-0415,34,medio,182,34,DES-02,Rebolo,Suroccidente,deslizamiento,4,0,0,0,0.63,0.653,0.406,1.0,vulnerabilidad_fisica + exposicion
+INM-0878,34,medio,183,34,DES-03,LasNieves,Centro,deslizamiento,4,0,0,0,1.0,0.489,0.344,0.8,amenaza
+INM-0297,34,medio,184,34,INU-03,los andes,Suroccidente,inundación,2,0,0,0,0.65,0.714,0.575,0.8,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0529,34,medio,185,34,DES-04,simón bolívar,Centro,deslizamiento,2,0,0,0,0.95,0.236,0.505,1.0,amenaza + exposicion
+INM-0853,34,medio,186,34,INC-01,simón bolívar,Suroriente,incendio,2,0,0,0,0.6,0.81,0.575,0.8,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0312,34,medio,187,34,INU-04,Rebolo,Norte,inundación,1,0,0,0,0.8,0.54,0.289,1.0,exposicion + amenaza
+INM-0627,34,medio,188,34,DES-04,El Prado,Suroccidente,deslizamiento,1,0,0,0,0.85,0.264,0.575,1.0,amenaza + exposicion
+INM-0826,34,medio,189,34,INC-02,LaChinita,Centro,incendio,1,0,0,0,0.55,0.827,0.344,1.0,vulnerabilidad_fisica + exposicion
+INM-0020,32,medio,190,34,INU-06,El Prado,Centro,inundación,2,0,0,1,0.98,0.765,0.526,0.5,amenaza + vulnerabilidad_fisica
+INM-0285,32,medio,191,34,INU-05,los andes,Ribera,inundación,2,0,1,0,0.53,0.506,0.724,1.0,vulnerabilidad_social + exposicion
+INM-0721,32,medio,192,34,INU-07,simón bolívar,Suroriente,inundación,2,0,1,0,0.55,0.731,0.724,0.8,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0484,32,medio,193,34,DES-01,Villa del Carmen,Suroccidente,deslizamiento,1,0,1,0,0.6,0.472,0.615,1.0,exposicion + vulnerabilidad_social
+INM-0741,30,medio,194,34,INC-01,Siape,Norte,incendio,15,0,1,1,0.6,0.573,0.395,1.0,exposicion + vulnerabilidad_fisica
+INM-0528,30,medio,195,34,DES-03,El Prado,Norte,deslizamiento,7,1,0,1,0.85,0.472,0.418,0.8,amenaza
+INM-0314,30,medio,196,34,INU-06,Rebolo,Ribera,inundación,6,1,1,0,0.68,0.36,0.55,1.0,exposicion + amenaza
+INM-0800,30,medio,197,34,INU-02,El Prado,Suroccidente,inundación,5,0,2,0,0.43,0.731,0.66,1.0,vulnerabilidad_fisica + exposicion
+INM-0830,33,medio,198,33,INU-04,LaChinita,Ribera,inundación,7,0,0,0,0.65,0.782,0.455,0.8,vulnerabilidad_fisica
+INM-0536,33,medio,199,33,INU-04,San Roque,Norte,inundación,5,0,0,0,0.98,0.54,0.289,0.8,amenaza + vulnerabilidad_fisica
+INM-0820,33,medio,200,33,DES-01,San Roque,Suroriente,deslizamiento,5,0,0,0,0.68,0.675,0.265,1.0,vulnerabilidad_fisica + exposicion
+INM-0840,33,medio,201,33,INC-02,San Roque,Centro,incendio,5,0,0,0,0.8,0.472,0.344,1.0,amenaza + exposicion
+INM-0576,33,medio,202,33,INU-02,Siape,Suroriente,inundación,4,0,0,0,0.85,0.377,0.409,1.0,amenaza + exposicion
+INM-0383,33,medio,203,33,INU-05,El Prado,Norte,inundación,3,0,0,0,0.6,0.821,0.225,1.0,vulnerabilidad_fisica + exposicion
+INM-0609,33,medio,204,33,INU-07,LaChinita,Centro,inundación,3,0,0,0,0.63,0.765,0.239,1.0,vulnerabilidad_fisica + exposicion
+INM-0704,33,medio,205,33,INU-04,los andes,Suroccidente,inundación,3,0,0,0,0.8,0.518,0.511,0.8,amenaza + vulnerabilidad_fisica
+INM-0160,33,medio,206,33,INU-06,San Roque,Norte,inundación,1,0,0,0,0.6,0.675,0.409,1.0,exposicion + vulnerabilidad_fisica
+INM-0142,31,medio,207,33,INU-02,Rebolo,Norte,inundación,12,0,0,1,0.85,0.348,0.375,1.0,amenaza + exposicion
+INM-0557,31,medio,208,33,DES-04,LaChinita,Centro,deslizamiento,11,0,0,1,0.7,0.405,0.491,1.0,exposicion + vulnerabilidad_social
+INM-0022,31,medio,209,33,DES-01,Siape,Ribera,deslizamiento,8,0,0,1,0.93,0.36,0.487,0.8,amenaza
+INM-0458,31,medio,210,33,DES-03,Siape,Norte,deslizamiento,4,0,0,1,0.68,0.517,0.632,0.8,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0494,31,medio,211,33,INU-04,simón bolívar,Suroriente,inundación,4,0,1,0,0.65,0.534,0.68,0.8,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0771,31,medio,212,33,INU-01,Siape,Suroccidente,inundación,4,0,1,0,0.85,0.518,0.397,0.8,amenaza + vulnerabilidad_fisica
+INM-0133,31,medio,213,33,INU-07,LasNieves,Centro,inundación,3,0,0,1,0.8,0.383,0.592,0.8,amenaza + vulnerabilidad_social
+INM-0153,31,medio,214,33,INC-01,Siape,Suroccidente,incendio,3,0,0,1,0.85,0.281,0.671,0.8,amenaza + vulnerabilidad_social
+INM-0194,31,medio,215,33,DES-05,Rebolo,Suroriente,deslizamiento,3,1,0,0,0.68,0.422,0.498,1.0,exposicion + vulnerabilidad_social
+INM-0171,31,medio,216,33,INU-03,San Roque,Centro,inundación,2,0,1,0,0.65,0.219,0.798,1.0,vulnerabilidad_social + exposicion
+INM-0282,31,medio,217,33,INU-02,La Magdalena,Norte,inundación,2,0,1,0,0.9,0.669,0.709,0.5,amenaza + vulnerabilidad_social
+INM-0497,31,medio,218,33,INU-07,simón bolívar,Norte,inundación,2,0,1,0,0.88,0.129,0.831,0.8,amenaza + vulnerabilidad_social
+INM-0712,29,medio,219,33,DES-05,Siape,Suroriente,deslizamiento,7,0,1,1,1.0,0.602,0.54,0.5,amenaza + vulnerabilidad_fisica
+INM-0463,25,bajo,220,33,INU-01,Rebolo,Norte,inundación,14,3,2,1,0.68,0.788,0.639,0.5,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0574,32,medio,221,32,INC-02,Rebolo,Suroriente,incendio,5,0,0,0,0.8,0.534,0.461,0.8,amenaza
+INM-0650,32,medio,222,32,INU-06,La Magdalena,Suroriente,inundación,4,0,0,0,0.46,0.843,0.527,1.0,vulnerabilidad_fisica + exposicion
+INM-0071,32,medio,223,32,INU-01,los andes,Suroriente,inundación,3,0,0,0,0.6,0.551,0.513,1.0,exposicion + vulnerabilidad_fisica
+INM-0525,32,medio,224,32,INU-07,Rebolo,Centro,inundación,3,0,0,0,0.95,0.551,0.265,0.8,amenaza + vulnerabilidad_fisica
+INM-0545,32,medio,225,32,INC-01,los andes,Centro,incendio,3,0,0,0,0.6,0.669,0.364,1.0,vulnerabilidad_fisica + exposicion
+INM-0125,32,medio,226,32,INC-01,Rebolo,Norte,incendio,2,0,0,0,0.85,0.557,0.359,0.8,amenaza + vulnerabilidad_fisica
+INM-0661,32,medio,227,32,INU-03,los andes,Norte,inundación,2,0,0,0,1.0,0.765,0.481,0.5,amenaza + vulnerabilidad_fisica
+INM-0847,32,medio,228,32,INU-07,Siape,Norte,inundación,2,0,0,0,0.8,0.438,0.575,0.8,amenaza + vulnerabilidad_social
+INM-0210,30,medio,229,32,INC-02,los andes,Ribera,incendio,7,0,1,0,0.55,0.81,0.504,0.8,vulnerabilidad_fisica
+INM-0217,30,medio,230,32,INU-07,Siape,Ribera,inundación,6,0,0,1,0.88,0.782,0.572,0.5,amenaza + vulnerabilidad_fisica
+INM-0223,30,medio,231,32,INC-01,El Prado,Ribera,incendio,5,1,0,0,0.65,0.585,0.317,1.0,exposicion + vulnerabilidad_fisica
+INM-0061,30,medio,232,32,INU-05,simón bolívar,Ribera,inundación,3,1,0,0,0.38,0.782,0.808,1.0,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0675,30,medio,233,32,INU-03,Siape,Suroccidente,inundación,3,1,0,0,0.73,0.557,0.455,0.8,vulnerabilidad_fisica
+INM-0316,30,medio,234,32,DES-01,Villa del Carmen,Norte,deslizamiento,2,0,1,0,0.75,0.692,0.911,0.5,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0645,30,medio,235,32,INU-01,Siape,Suroriente,inundación,2,0,1,0,0.6,0.377,0.647,1.0,exposicion + vulnerabilidad_social
+INM-0788,30,medio,236,32,INU-04,Rebolo,Ribera,inundación,2,0,1,0,0.43,0.551,0.893,1.0,vulnerabilidad_social + exposicion
+INM-0906,30,medio,237,32,DES-03,San Roque,Centro,deslizamiento,1,0,1,0,1.0,0.377,0.855,0.5,amenaza + vulnerabilidad_social
+INM-0564,28,medio,238,32,INU-04,los andes,Suroccidente,inundación,9,2,0,0,0.65,0.315,0.56,1.0,exposicion + vulnerabilidad_social
+INM-0828,28,medio,239,32,INU-02,LasNieves,Norte,inundación,7,1,1,0,0.85,0.405,0.419,0.8,amenaza
+INM-0488,28,medio,240,32,DES-05,los andes,Centro,deslizamiento,4,1,1,0,0.43,0.506,0.807,1.0,vulnerabilidad_social + exposicion
+INM-0561,26,bajo,241,32,INU-01,simón bolívar,Centro,inundación,5,0,2,1,0.68,0.247,0.537,1.0,exposicion + amenaza
+INM-0515,31,medio,242,31,DES-04,los andes,Centro,deslizamiento,12,0,0,0,0.63,0.827,0.362,0.8,vulnerabilidad_fisica
+INM-0220,31,medio,243,31,DES-03,LaChinita,Suroccidente,deslizamiento,10,0,0,0,0.85,0.517,0.365,0.8,amenaza + vulnerabilidad_fisica
+INM-0306,31,medio,244,31,DES-05,Rebolo,Ribera,deslizamiento,7,0,0,0,0.73,0.489,0.593,0.8,vulnerabilidad_social + amenaza
+INM-0106,31,medio,245,31,DES-01,Siape,Centro,deslizamiento,6,0,0,0,0.68,0.81,0.265,0.8,vulnerabilidad_fisica
+INM-0038,31,medio,246,31,DES-03,los andes,Suroccidente,deslizamiento,4,0,0,0,0.6,0.686,0.297,1.0,vulnerabilidad_fisica + exposicion
+INM-0657,31,medio,247,31,INC-01,San Roque,Suroriente,incendio,4,0,0,0,0.65,0.708,0.459,0.8,vulnerabilidad_fisica + amenaza
+INM-0871,31,medio,248,31,INU-03,LaChinita,Centro,inundación,4,0,0,0,0.9,0.692,0.102,0.8,vulnerabilidad_fisica + amenaza
+INM-0429,31,medio,249,31,DES-02,San Roque,Suroriente,deslizamiento,2,0,0,0,0.63,0.512,0.455,1.0,exposicion + vulnerabilidad_fisica
+INM-0519,31,medio,250,31,INU-01,los andes,Suroriente,inundación,2,0,0,0,0.85,0.551,0.344,0.8,amenaza + vulnerabilidad_fisica
+INM-0628,31,medio,251,31,DES-05,simón bolívar,Norte,deslizamiento,2,0,0,0,1.0,0.473,0.289,0.8,amenaza
+INM-0468,31,medio,252,31,INU-06,El Prado,Norte,inundación,1,0,0,0,0.75,0.765,0.215,0.8,vulnerabilidad_fisica + amenaza
+INM-0686,31,medio,253,31,INC-02,La Magdalena,Ribera,incendio,1,0,0,0,0.55,0.686,0.406,1.0,exposicion + vulnerabilidad_fisica
+INM-0701,29,medio,254,31,INU-01,los andes,Suroccidente,inundación,9,0,1,0,0.46,0.557,0.703,1.0,vulnerabilidad_social + exposicion
+INM-0848,29,medio,255,31,DES-01,Rebolo,Centro,deslizamiento,6,1,0,0,0.68,0.203,0.692,1.0,exposicion + vulnerabilidad_social
+INM-0827,29,medio,256,31,INU-01,LasNieves,Norte,inundación,5,1,0,0,0.85,0.416,0.428,0.8,amenaza
+INM-0874,29,medio,257,31,INU-06,La Magdalena,Norte,inundación,5,1,0,0,0.85,0.827,0.513,0.5,amenaza + vulnerabilidad_fisica
+INM-0873,29,medio,258,31,INU-05,Siape,Centro,inundación,4,0,1,0,0.68,0.534,0.523,0.8,vulnerabilidad_fisica + amenaza
+INM-0266,29,medio,259,31,INC-02,los andes,Suroriente,incendio,3,0,1,0,0.55,0.686,0.626,0.8,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0422,29,medio,260,31,INU-02,Rebolo,Suroccidente,inundación,3,1,0,0,1.0,0.686,0.455,0.5,amenaza + vulnerabilidad_fisica
+INM-0845,29,medio,261,31,INU-05,los andes,Suroriente,inundación,3,1,0,0,0.93,0.18,0.639,0.8,amenaza + vulnerabilidad_social
+INM-0302,29,medio,262,31,DES-01,La Magdalena,Suroriente,deslizamiento,2,0,1,0,0.53,0.489,0.637,1.0,exposicion + vulnerabilidad_social
+INM-0241,29,medio,263,31,INU-03,La Magdalena,Norte,inundación,1,0,1,0,0.73,0.393,0.637,0.8,vulnerabilidad_social
+INM-0145,27,bajo,264,31,INU-05,simón bolívar,Suroriente,inundación,10,1,1,0,0.85,0.422,0.363,0.8,amenaza
+INM-0602,27,bajo,265,31,INC-02,El Prado,Centro,incendio,5,1,0,1,0.8,0.618,0.728,0.5,amenaza + vulnerabilidad_social
+INM-0095,23,bajo,266,31,DES-04,LaChinita,Ribera,deslizamiento,15,1,2,1,0.48,0.675,0.523,0.8,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0041,23,bajo,267,31,INC-01,simón bolívar,Suroccidente,incendio,11,1,1,2,0.85,0.528,0.56,0.5,amenaza + vulnerabilidad_social
+INM-0309,30,medio,268,30,INU-01,simón bolívar,Suroccidente,inundación,12,0,0,0,0.93,0.377,0.265,1.0,amenaza + exposicion
+INM-0184,30,medio,269,30,INU-02,LasNieves,Suroccidente,inundación,5,0,0,0,0.85,0.827,0.543,0.5,amenaza + vulnerabilidad_fisica
+INM-0303,30,medio,270,30,DES-02,El Prado,Ribera,deslizamiento,3,0,0,0,1.0,0.692,0.505,0.5,amenaza + vulnerabilidad_fisica
+INM-0891,30,medio,271,30,DES-02,los andes,Suroccidente,deslizamiento,3,0,0,0,0.95,0.495,0.265,0.8,amenaza + vulnerabilidad_fisica
+INM-0200,30,medio,272,30,INU-04,los andes,Suroccidente,inundación,1,0,0,0,0.58,0.827,0.15,1.0,vulnerabilidad_fisica + exposicion
+INM-0809,28,medio,273,30,DES-04,simón bolívar,Ribera,deslizamiento,9,1,0,0,0.63,0.489,0.385,1.0,exposicion
+INM-0082,28,medio,274,30,DES-05,LaChinita,Suroriente,deslizamiento,5,0,1,0,0.53,0.602,0.429,1.0,exposicion + vulnerabilidad_fisica
+INM-0212,28,medio,275,30,INU-02,Siape,Centro,inundación,5,0,1,0,0.38,0.804,0.63,1.0,vulnerabilidad_fisica + exposicion
+INM-0073,28,medio,276,30,INU-03,El Prado,Suroriente,inundación,4,0,1,0,0.65,0.517,0.325,1.0,exposicion + vulnerabilidad_fisica
+INM-0829,28,medio,277,30,INU-03,Villa del Carmen,Suroriente,inundación,4,0,1,0,0.8,0.438,0.444,0.8,amenaza
+INM-0706,26,bajo,278,30,INU-06,El Prado,Norte,inundación,11,1,0,1,0.9,0.332,0.407,0.8,amenaza
+INM-0181,26,bajo,279,30,INC-01,los andes,Suroriente,incendio,6,1,1,0,0.85,0.573,0.665,0.5,amenaza + vulnerabilidad_social
+INM-0367,26,bajo,280,30,INU-03,San Roque,Ribera,inundación,6,1,1,0,0.9,0.489,0.677,0.5,amenaza + vulnerabilidad_social
+INM-0541,29,medio,281,29,DES-02,Villa del Carmen,Suroccidente,deslizamiento,4,0,0,0,0.7,0.698,0.297,0.8,vulnerabilidad_fisica + amenaza
+INM-0447,29,medio,282,29,INC-01,LaChinita,Norte,incendio,2,0,0,0,0.65,0.692,0.406,0.8,vulnerabilidad_fisica + amenaza
+INM-0115,27,bajo,283,29,INU-03,LaChinita,Suroriente,inundación,6,1,0,0,0.58,0.618,0.554,0.8,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0052,27,bajo,284,29,DES-03,San Roque,Ribera,deslizamiento,5,0,0,1,0.93,0.81,0.311,0.5,amenaza + vulnerabilidad_fisica
+INM-0087,27,bajo,285,29,INU-03,La Magdalena,Suroccidente,inundación,4,1,0,0,0.63,0.348,0.534,1.0,exposicion + vulnerabilidad_social
+INM-0440,27,bajo,286,29,INU-06,San Roque,Suroriente,inundación,4,0,0,1,0.6,0.517,0.632,0.8,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0075,27,bajo,287,29,INU-05,LaChinita,Suroccidente,inundación,3,0,1,0,0.98,0.348,0.335,0.8,amenaza
+INM-0349,27,bajo,288,29,INC-01,Rebolo,Ribera,incendio,3,1,0,0,0.85,0.489,0.794,0.5,amenaza + vulnerabilidad_social
+INM-0412,27,bajo,289,29,INU-06,LaChinita,Ribera,inundación,3,0,0,1,0.93,0.489,0.69,0.5,amenaza + vulnerabilidad_social
+INM-0766,27,bajo,290,29,DES-03,Rebolo,Ribera,deslizamiento,2,0,1,0,0.46,0.551,0.943,0.8,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0790,25,bajo,291,29,INU-06,LaChinita,Centro,inundación,5,1,1,0,0.6,0.264,0.855,0.8,vulnerabilidad_social
+INM-0109,23,bajo,292,29,DES-04,simón bolívar,Suroriente,deslizamiento,7,2,1,0,0.7,0.827,0.47,0.5,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0288,28,medio,293,28,DES-01,Siape,Ribera,deslizamiento,10,0,0,0,0.68,0.534,0.276,1.0,exposicion + vulnerabilidad_fisica
+INM-0641,28,medio,294,28,DES-04,Siape,Ribera,deslizamiento,10,0,0,0,0.88,0.393,0.4,0.8,amenaza
+INM-0157,28,medio,295,28,INU-03,Siape,Centro,inundación,6,0,0,0,0.65,0.377,0.505,1.0,exposicion
+INM-0530,28,medio,296,28,DES-05,simón bolívar,Suroccidente,deslizamiento,5,0,0,0,1.0,0.551,0.102,0.8,amenaza + vulnerabilidad_fisica
+INM-0086,28,medio,297,28,INU-02,Siape,Suroriente,inundación,4,0,0,0,0.53,0.506,0.575,1.0,exposicion + vulnerabilidad_social
+INM-0556,28,medio,298,28,DES-03,LaChinita,Suroccidente,deslizamiento,4,0,0,0,0.85,0.416,0.222,1.0,amenaza + exposicion
+INM-0589,28,medio,299,28,INU-01,Siape,Ribera,inundación,3,0,0,0,0.6,0.686,0.215,1.0,vulnerabilidad_fisica + exposicion
+INM-0864,28,medio,300,28,DES-03,los andes,Ribera,deslizamiento,1,0,0,0,0.93,0.438,0.287,0.8,amenaza
+INM-0859,26,bajo,301,28,INU-05,La Magdalena,Centro,inundación,11,0,1,0,0.68,0.506,0.228,1.0,exposicion + vulnerabilidad_fisica
+INM-0534,26,bajo,302,28,INU-02,los andes,Suroccidente,inundación,8,1,0,0,0.6,0.399,0.487,1.0,exposicion
+INM-0362,26,bajo,303,28,DES-05,simón bolívar,Norte,deslizamiento,6,0,0,1,0.51,0.573,0.443,1.0,exposicion + vulnerabilidad_fisica
+INM-0707,26,bajo,304,28,INU-07,los andes,Ribera,inundación,6,0,1,0,0.8,0.506,0.293,0.8,amenaza + vulnerabilidad_fisica
+INM-0048,26,bajo,305,28,INU-06,Siape,Suroccidente,inundación,5,0,1,0,0.6,0.512,0.597,0.8,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0054,26,bajo,306,28,DES-05,LasNieves,Norte,deslizamiento,5,1,0,0,0.93,0.472,0.645,0.5,amenaza + vulnerabilidad_social
+INM-0446,26,bajo,307,28,DES-05,Siape,Suroccidente,deslizamiento,5,1,0,0,0.46,0.675,0.765,0.8,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0582,26,bajo,308,28,DES-01,Villa del Carmen,Suroriente,deslizamiento,4,0,0,1,0.53,0.405,0.581,1.0,exposicion + vulnerabilidad_social
+INM-0887,26,bajo,309,28,INU-05,Rebolo,Ribera,inundación,4,0,1,0,0.93,0.129,0.466,1.0,amenaza + exposicion
+INM-0146,26,bajo,310,28,INU-06,La Magdalena,Suroccidente,inundación,3,1,0,0,0.6,0.203,0.714,1.0,exposicion + vulnerabilidad_social
+INM-0238,26,bajo,311,28,INC-02,San Roque,Ribera,incendio,3,0,0,1,0.55,0.602,0.311,1.0,exposicion + vulnerabilidad_fisica
+INM-0368,26,bajo,312,28,INU-04,simón bolívar,Suroccidente,inundación,3,1,0,0,0.98,0.36,0.746,0.5,vulnerabilidad_social + amenaza
+INM-0478,26,bajo,313,28,INU-02,Rebolo,Suroccidente,inundación,3,1,0,0,0.46,0.843,0.52,0.8,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0655,26,bajo,314,28,DES-04,los andes,Centro,deslizamiento,3,1,0,0,0.88,0.517,0.682,0.5,amenaza + vulnerabilidad_social
+INM-0684,26,bajo,315,28,DES-05,LaChinita,Centro,deslizamiento,3,1,0,0,0.46,0.798,0.57,0.8,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0003,26,bajo,316,28,INU-03,Rebolo,Norte,inundación,2,0,1,0,0.73,0.686,0.757,0.5,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0049,26,bajo,317,28,INU-07,Villa del Carmen,Ribera,inundación,2,0,0,1,0.33,0.81,0.742,1.0,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0225,26,bajo,318,28,INU-01,Villa del Carmen,Centro,inundación,2,0,0,1,0.85,0.731,0.452,0.5,amenaza + vulnerabilidad_fisica
+INM-0720,26,bajo,319,28,INU-06,LasNieves,Centro,inundación,2,0,1,0,0.6,0.81,0.911,0.5,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0890,24,bajo,320,28,DES-01,los andes,Norte,deslizamiento,7,2,0,0,1.0,0.473,0.483,0.5,amenaza + vulnerabilidad_fisica
+INM-0108,24,bajo,321,28,DES-03,los andes,Norte,deslizamiento,6,1,1,0,0.46,0.517,0.545,1.0,exposicion + vulnerabilidad_social
+INM-0520,24,bajo,322,28,INU-02,El Prado,Norte,inundación,5,0,1,1,0.38,0.653,0.597,1.0,exposicion + vulnerabilidad_fisica
+INM-0597,24,bajo,323,28,DES-02,simón bolívar,Norte,deslizamiento,5,1,1,0,0.68,0.731,0.695,0.5,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0796,24,bajo,324,28,DES-05,simón bolívar,Suroriente,deslizamiento,5,1,1,0,1.0,0.422,0.545,0.5,amenaza + vulnerabilidad_social
+INM-0172,24,bajo,325,28,INU-04,los andes,Norte,inundación,4,1,1,0,1.0,0.422,0.572,0.5,amenaza + vulnerabilidad_social
+INM-0904,24,bajo,326,28,DES-01,los andes,Suroriente,deslizamiento,4,1,1,0,0.53,0.416,0.724,0.8,vulnerabilidad_social
+INM-0218,27,bajo,327,27,DES-01,los andes,Ribera,deslizamiento,10,0,0,0,0.75,0.36,0.363,1.0,exposicion + amenaza
+INM-0307,27,bajo,328,27,INC-01,San Roque,Suroriente,incendio,6,0,0,0,0.85,0.517,0.251,0.8,amenaza + vulnerabilidad_fisica
+INM-0804,27,bajo,329,27,INU-06,los andes,Suroccidente,inundación,6,0,0,0,0.53,0.788,0.459,0.8,vulnerabilidad_fisica
+INM-0042,27,bajo,330,27,INC-02,Siape,Suroriente,incendio,5,0,0,0,0.8,0.197,0.505,1.0,amenaza + exposicion
+INM-0881,27,bajo,331,27,INC-01,LasNieves,Norte,incendio,3,0,0,0,0.6,0.438,0.481,1.0,exposicion + vulnerabilidad_social
+INM-0292,27,bajo,332,27,DES-05,Rebolo,Norte,deslizamiento,1,0,0,0,0.68,0.473,0.513,0.8,vulnerabilidad_social
+INM-0346,27,bajo,333,27,DES-03,LaChinita,Suroriente,deslizamiento,1,0,0,0,0.68,0.686,0.265,0.8,vulnerabilidad_fisica
+INM-0600,27,bajo,334,27,DES-05,La Magdalena,Ribera,deslizamiento,1,0,0,0,0.6,0.827,0.222,0.8,vulnerabilidad_fisica
+INM-0618,25,bajo,335,27,INU-02,LasNieves,Suroccidente,inundación,7,0,1,0,0.53,0.714,0.438,0.8,vulnerabilidad_fisica
+INM-0158,25,bajo,336,27,INU-04,LasNieves,Suroriente,inundación,6,1,0,0,0.98,0.197,0.456,0.8,amenaza
+INM-0372,25,bajo,337,27,DES-01,San Roque,Suroccidente,deslizamiento,5,0,1,0,0.93,0.81,0.217,0.5,vulnerabilidad_fisica + amenaza
+INM-0637,25,bajo,338,27,INU-07,LaChinita,Centro,inundación,3,1,0,0,0.8,0.438,0.335,0.8,amenaza
+INM-0555,25,bajo,339,27,DES-02,simón bolívar,Centro,deslizamiento,2,0,1,0,0.63,0.219,0.855,0.8,vulnerabilidad_social
+INM-0465,25,bajo,340,27,INU-03,La Magdalena,Suroriente,inundación,1,0,0,1,1.0,0.393,0.647,0.5,amenaza + vulnerabilidad_social
+INM-0178,23,bajo,341,27,DES-03,El Prado,Suroccidente,deslizamiento,16,0,2,0,0.68,0.422,0.42,0.8,
+INM-0430,23,bajo,342,27,DES-03,simón bolívar,Suroccidente,deslizamiento,5,1,1,0,0.73,0.506,0.755,0.5,vulnerabilidad_social + amenaza
+INM-0493,19,bajo,343,27,INU-03,LaChinita,Suroccidente,inundación,14,1,2,1,0.51,0.219,0.568,1.0,exposicion + vulnerabilidad_social
+INM-0363,26,bajo,344,26,INC-01,La Magdalena,Centro,incendio,5,0,0,0,0.6,0.377,0.513,1.0,exposicion + vulnerabilidad_social
+INM-0728,26,bajo,345,26,INC-02,LasNieves,Ribera,incendio,5,0,0,0,0.8,0.18,0.505,1.0,amenaza + exposicion
+INM-0023,26,bajo,346,26,DES-02,simón bolívar,Norte,deslizamiento,4,0,0,0,0.53,0.438,0.561,1.0,exposicion + vulnerabilidad_social
+INM-0259,26,bajo,347,26,INU-07,simón bolívar,Suroriente,inundación,4,0,0,0,0.95,0.708,0.359,0.5,amenaza + vulnerabilidad_fisica
+INM-0127,26,bajo,348,26,INU-01,los andes,Centro,inundación,3,0,0,0,0.85,0.506,0.219,0.8,amenaza + vulnerabilidad_fisica
+INM-0526,26,bajo,349,26,DES-01,los andes,Suroriente,deslizamiento,3,0,0,0,0.68,0.54,0.176,1.0,exposicion + vulnerabilidad_fisica
+INM-0549,26,bajo,350,26,INU-03,San Roque,Suroriente,inundación,3,0,0,0,0.9,0.438,0.265,0.8,amenaza
+INM-0510,26,bajo,351,26,INU-06,Rebolo,Centro,inundación,2,0,0,0,0.75,0.551,0.287,0.8,amenaza + vulnerabilidad_fisica
+INM-0319,26,bajo,352,26,DES-04,Rebolo,Centro,deslizamiento,1,0,0,0,0.95,0.146,0.438,1.0,amenaza + exposicion
+INM-0738,26,bajo,353,26,DES-03,La Magdalena,Norte,deslizamiento,1,0,0,0,0.46,0.827,0.575,0.8,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0668,24,bajo,354,26,DES-03,El Prado,Suroccidente,deslizamiento,7,0,1,0,0.53,0.782,0.315,0.8,vulnerabilidad_fisica
+INM-0414,24,bajo,355,26,DES-01,Rebolo,Suroriente,deslizamiento,5,1,0,0,0.68,0.213,0.715,0.8,vulnerabilidad_social
+INM-0575,24,bajo,356,26,INU-01,Siape,Centro,inundación,5,0,0,1,0.85,0.518,0.625,0.5,amenaza + vulnerabilidad_social
+INM-0378,24,bajo,357,26,INC-02,La Magdalena,Suroccidente,incendio,4,0,1,0,0.8,0.81,0.351,0.5,amenaza + vulnerabilidad_fisica
+INM-0544,24,bajo,358,26,DES-05,simón bolívar,Centro,deslizamiento,4,0,1,0,0.53,0.36,0.55,1.0,exposicion + vulnerabilidad_social
+INM-0689,24,bajo,359,26,INU-03,LasNieves,Suroriente,inundación,3,1,0,0,1.0,0.383,0.578,0.5,amenaza + vulnerabilidad_social
+INM-0777,24,bajo,360,26,INU-07,Villa del Carmen,Norte,inundación,2,0,1,0,0.63,0.405,0.575,0.8,vulnerabilidad_social + amenaza
+INM-0196,24,bajo,361,26,INC-02,Rebolo,Suroriente,incendio,1,0,1,0,0.8,0.405,0.831,0.5,amenaza + vulnerabilidad_social
+INM-0831,22,bajo,362,26,INU-05,Rebolo,Ribera,inundación,8,0,1,1,0.53,0.472,0.594,0.8,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0435,22,bajo,363,26,INU-01,El Prado,Centro,inundación,6,1,0,1,0.43,0.472,0.572,1.0,exposicion + vulnerabilidad_social
+INM-0678,22,bajo,364,26,INU-06,La Magdalena,Ribera,inundación,2,0,1,1,0.6,0.068,0.724,1.0,vulnerabilidad_social + exposicion
+INM-0076,20,bajo,365,26,INU-06,LasNieves,Norte,inundación,6,1,1,1,0.85,0.281,0.678,0.5,amenaza + vulnerabilidad_social
+INM-0384,25,bajo,366,25,INU-06,El Prado,Norte,inundación,9,0,0,0,0.6,0.686,0.299,0.8,vulnerabilidad_fisica
+INM-0774,25,bajo,367,25,INU-04,San Roque,Suroriente,inundación,8,0,0,0,0.8,0.81,0.424,0.5,vulnerabilidad_fisica + amenaza
+INM-0152,25,bajo,368,25,DES-05,simón bolívar,Centro,deslizamiento,6,0,0,0,1.0,0.129,0.391,1.0,amenaza + exposicion
+INM-0176,25,bajo,369,25,DES-01,simón bolívar,Centro,deslizamiento,5,0,0,0,0.93,0.782,0.225,0.5,vulnerabilidad_fisica + amenaza
+INM-0407,25,bajo,370,25,INU-01,simón bolívar,Ribera,inundación,3,0,0,0,0.85,0.506,0.215,0.8,amenaza + vulnerabilidad_fisica
+INM-0508,25,bajo,371,25,INU-04,Villa del Carmen,Norte,inundación,3,0,0,0,0.85,0.714,0.455,0.5,vulnerabilidad_fisica + amenaza
+INM-0191,25,bajo,372,25,DES-02,LaChinita,Norte,deslizamiento,2,0,0,0,0.95,0.416,0.222,0.8,amenaza
+INM-0527,25,bajo,373,25,DES-02,LasNieves,Suroccidente,deslizamiento,2,0,0,0,0.63,0.438,0.359,1.0,exposicion
+INM-0586,25,bajo,374,25,DES-05,los andes,Norte,deslizamiento,2,0,0,0,0.68,0.473,0.457,0.8,
+INM-0626,25,bajo,375,25,DES-03,los andes,Centro,deslizamiento,2,0,0,0,0.93,0.692,0.344,0.5,amenaza + vulnerabilidad_fisica
+INM-0634,25,bajo,376,25,INU-04,San Roque,Centro,inundación,2,0,0,0,0.95,0.708,0.287,0.5,vulnerabilidad_fisica + amenaza
+INM-0050,23,bajo,377,25,DES-01,simón bolívar,Suroriente,deslizamiento,12,0,1,0,0.68,0.473,0.357,0.8,vulnerabilidad_fisica
+INM-0437,23,bajo,378,25,INU-03,La Magdalena,Centro,inundación,5,1,0,0,0.43,0.506,0.549,1.0,exposicion + vulnerabilidad_fisica
+INM-0047,23,bajo,379,25,INU-05,LasNieves,Ribera,inundación,4,1,0,0,1.0,0.377,0.584,0.5,amenaza + vulnerabilidad_social
+INM-0393,23,bajo,380,25,INU-01,Villa del Carmen,Suroriente,inundación,3,1,0,0,0.6,0.348,0.626,0.8,vulnerabilidad_social
+INM-0523,23,bajo,381,25,INU-05,Rebolo,Centro,inundación,3,0,1,0,0.38,0.422,0.808,1.0,vulnerabilidad_social + exposicion
+INM-0792,23,bajo,382,25,DES-01,Siape,Ribera,deslizamiento,3,0,1,0,0.93,0.332,0.676,0.5,amenaza + vulnerabilidad_social
+INM-0037,23,bajo,383,25,DES-02,Rebolo,Norte,deslizamiento,2,0,1,0,0.95,0.416,0.575,0.5,amenaza + vulnerabilidad_social
+INM-0129,23,bajo,384,25,INU-03,los andes,Suroriente,inundación,2,0,1,0,0.43,0.804,0.526,0.8,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0377,23,bajo,385,25,INC-01,La Magdalena,Suroriente,incendio,2,0,1,0,0.38,0.843,0.667,0.8,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0810,23,bajo,386,25,DES-05,La Magdalena,Centro,deslizamiento,1,0,1,0,0.68,0.782,0.575,0.5,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0469,21,bajo,387,25,INU-07,LasNieves,Centro,inundación,10,1,0,1,0.7,0.422,0.31,0.8,amenaza
+INM-0578,21,bajo,388,25,INU-04,los andes,Suroccidente,inundación,5,1,1,0,0.9,0.393,0.567,0.5,amenaza + vulnerabilidad_social
+INM-0513,21,bajo,389,25,DES-02,El Prado,Norte,deslizamiento,3,1,1,0,0.41,0.557,0.709,0.8,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0009,24,bajo,390,24,DES-02,Siape,Centro,deslizamiento,6,0,0,0,0.85,0.393,0.289,0.8,amenaza
+INM-0658,24,bajo,391,24,INC-02,Siape,Suroriente,incendio,6,0,0,0,0.55,0.827,0.215,0.8,vulnerabilidad_fisica
+INM-0150,24,bajo,392,24,DES-03,San Roque,Norte,deslizamiento,5,0,0,0,0.53,0.653,0.457,0.8,vulnerabilidad_fisica
+INM-0690,24,bajo,393,24,INU-04,los andes,Suroriente,inundación,5,0,0,0,0.9,0.393,0.269,0.8,amenaza
+INM-0404,24,bajo,394,24,DES-05,San Roque,Ribera,deslizamiento,3,0,0,0,0.93,0.788,0.176,0.5,amenaza + vulnerabilidad_fisica
+INM-0696,24,bajo,395,24,DES-03,Siape,Suroccidente,deslizamiento,3,0,0,0,0.75,0.393,0.239,1.0,exposicion + amenaza
+INM-0758,24,bajo,396,24,INU-02,los andes,Norte,inundación,3,0,0,0,1.0,0.551,0.409,0.5,amenaza + vulnerabilidad_fisica
+INM-0824,24,bajo,397,24,DES-05,LaChinita,Suroccidente,deslizamiento,3,0,0,0,0.93,0.708,0.269,0.5,amenaza + vulnerabilidad_fisica
+INM-0257,24,bajo,398,24,INU-05,Siape,Centro,inundación,2,0,0,0,0.38,0.81,0.407,1.0,vulnerabilidad_fisica + exposicion
+INM-0329,24,bajo,399,24,INU-07,Siape,Norte,inundación,2,0,0,0,0.88,0.669,0.373,0.5,amenaza + vulnerabilidad_fisica
+INM-0359,24,bajo,400,24,DES-02,LasNieves,Ribera,deslizamiento,1,0,0,0,0.63,0.512,0.449,0.8,vulnerabilidad_fisica
+INM-0507,24,bajo,401,24,INU-03,Villa del Carmen,Suroccidente,inundación,1,0,0,0,0.9,0.281,0.407,0.8,amenaza
+INM-0197,22,bajo,402,24,INU-01,La Magdalena,Ribera,inundación,17,1,0,0,0.38,0.692,0.438,1.0,vulnerabilidad_fisica + exposicion
+INM-0074,22,bajo,403,24,INU-04,Siape,Suroccidente,inundación,12,1,0,0,0.51,0.731,0.286,0.8,vulnerabilidad_fisica
+INM-0762,22,bajo,404,24,INU-06,LasNieves,Ribera,inundación,12,1,0,0,0.53,0.528,0.293,1.0,exposicion + vulnerabilidad_fisica
+INM-0008,22,bajo,405,24,DES-01,Villa del Carmen,Suroriente,deslizamiento,11,1,0,0,0.85,0.528,0.529,0.5,amenaza + vulnerabilidad_fisica
+INM-0506,22,bajo,406,24,INU-02,El Prado,Suroccidente,inundación,10,0,1,0,1.0,0.18,0.28,1.0,amenaza + exposicion
+INM-0021,22,bajo,407,24,INU-07,los andes,Suroriente,inundación,5,1,0,0,0.8,0.495,0.597,0.5,amenaza + vulnerabilidad_social
+INM-0276,22,bajo,408,24,DES-03,los andes,Centro,deslizamiento,5,0,0,1,0.53,0.422,0.631,0.8,vulnerabilidad_social
+INM-0006,22,bajo,409,24,INU-06,LasNieves,Norte,inundación,4,0,1,0,0.38,0.495,0.703,1.0,exposicion + vulnerabilidad_social
+INM-0204,22,bajo,410,24,DES-01,Siape,Suroriente,deslizamiento,4,1,0,0,0.93,0.405,0.548,0.5,amenaza + vulnerabilidad_social
+INM-0558,22,bajo,411,24,DES-05,Siape,Centro,deslizamiento,3,1,0,0,0.6,0.393,0.335,1.0,exposicion
+INM-0593,22,bajo,412,24,INU-05,Rebolo,Norte,inundación,3,1,0,0,0.68,0.203,0.458,1.0,exposicion + amenaza
+INM-0870,22,bajo,413,24,INU-02,simón bolívar,Ribera,inundación,2,0,1,0,0.6,0.843,0.565,0.5,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0476,20,bajo,414,24,INC-02,La Magdalena,Suroriente,incendio,10,0,1,1,0.33,0.804,0.351,1.0,vulnerabilidad_fisica + exposicion
+INM-0713,20,bajo,415,24,INC-01,El Prado,Centro,incendio,5,0,1,1,0.38,0.472,0.577,1.0,exposicion + vulnerabilidad_social
+INM-0730,18,bajo,416,24,INU-02,Villa del Carmen,Norte,inundación,10,0,2,1,0.53,0.821,0.524,0.5,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0317,23,bajo,417,23,DES-02,LaChinita,Ribera,deslizamiento,7,0,0,0,0.7,0.399,0.409,0.8,amenaza
+INM-0640,23,bajo,418,23,DES-03,simón bolívar,Ribera,deslizamiento,6,0,0,0,1.0,0.585,0.289,0.5,amenaza + vulnerabilidad_fisica
+INM-0883,23,bajo,419,23,INU-01,La Magdalena,Norte,inundación,6,0,0,0,1.0,0.405,0.15,0.8,amenaza
+INM-0192,23,bajo,420,23,DES-03,LasNieves,Centro,deslizamiento,5,0,0,0,0.93,0.438,0.543,0.5,amenaza + vulnerabilidad_social
+INM-0413,23,bajo,421,23,INU-07,El Prado,Centro,inundación,5,0,0,0,0.8,0.197,0.409,1.0,amenaza + exposicion
+INM-0472,23,bajo,422,23,DES-03,Rebolo,Ribera,deslizamiento,5,0,0,0,0.46,0.804,0.15,1.0,vulnerabilidad_fisica + exposicion
+INM-0900,23,bajo,423,23,INU-04,simón bolívar,Suroriente,inundación,5,0,0,0,0.65,0.416,0.481,0.8,
+INM-0096,23,bajo,424,23,DES-05,Rebolo,Ribera,deslizamiento,4,0,0,0,0.6,0.551,0.176,1.0,exposicion + vulnerabilidad_fisica
+INM-0162,23,bajo,425,23,DES-01,San Roque,Norte,deslizamiento,4,0,0,0,0.73,0.438,0.176,1.0,exposicion + amenaza
+INM-0692,23,bajo,426,23,INU-06,Rebolo,Norte,inundación,4,0,0,0,0.6,0.551,0.176,1.0,exposicion + vulnerabilidad_fisica
+INM-0057,23,bajo,427,23,INU-01,Rebolo,Norte,inundación,3,0,0,0,0.6,0.264,0.513,1.0,exposicion + vulnerabilidad_social
+INM-0089,23,bajo,428,23,INU-05,simón bolívar,Centro,inundación,3,0,0,0,0.98,0.36,0.215,0.8,amenaza
+INM-0785,23,bajo,429,23,INU-01,San Roque,Norte,inundación,3,0,0,0,0.53,0.528,0.337,1.0,exposicion + vulnerabilidad_fisica
+INM-0866,23,bajo,430,23,DES-05,La Magdalena,Centro,deslizamiento,3,0,0,0,0.68,0.54,0.269,0.8,vulnerabilidad_fisica
+INM-0320,23,bajo,431,23,DES-05,LasNieves,Centro,deslizamiento,2,0,0,0,0.68,0.573,0.222,0.8,vulnerabilidad_fisica
+INM-0498,23,bajo,432,23,DES-01,simón bolívar,Norte,deslizamiento,2,0,0,0,0.46,0.557,0.407,1.0,exposicion + vulnerabilidad_fisica
+INM-0791,23,bajo,433,23,INU-07,Villa del Carmen,Suroccidente,inundación,2,0,0,0,0.55,0.393,0.449,1.0,exposicion
+INM-0836,23,bajo,434,23,DES-03,Siape,Suroriente,deslizamiento,2,0,0,0,0.58,0.653,0.297,0.8,vulnerabilidad_fisica
+INM-0149,23,bajo,435,23,DES-02,LasNieves,Suroccidente,deslizamiento,1,0,0,0,1.0,0.197,0.392,0.8,amenaza
+INM-0170,23,bajo,436,23,INU-02,los andes,Suroccidente,inundación,1,0,0,0,0.85,0.197,0.511,0.8,amenaza
+INM-0345,21,bajo,437,23,DES-02,LaChinita,Suroccidente,deslizamiento,9,1,0,0,0.63,0.438,0.379,0.8,
+INM-0818,21,bajo,438,23,INU-06,los andes,Suroriente,inundación,8,0,1,0,0.43,0.54,0.404,1.0,exposicion + vulnerabilidad_fisica
+INM-0875,21,bajo,439,23,INU-07,San Roque,Norte,inundación,5,0,1,0,0.75,0.377,0.765,0.5,vulnerabilidad_social + amenaza
+INM-0373,21,bajo,440,23,DES-02,San Roque,Suroriente,deslizamiento,4,1,0,0,0.63,0.101,0.632,1.0,exposicion + vulnerabilidad_social
+INM-0672,21,bajo,441,23,INC-02,Rebolo,Suroccidente,incendio,4,0,1,0,0.55,0.708,0.8,0.5,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0708,21,bajo,442,23,DES-01,Siape,Ribera,deslizamiento,4,1,0,0,1.0,0.528,0.276,0.5,amenaza + vulnerabilidad_fisica
+INM-0743,21,bajo,443,23,INU-01,LasNieves,Suroriente,inundación,4,0,1,0,0.43,0.534,0.686,0.8,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0272,21,bajo,444,23,INU-06,Villa del Carmen,Suroriente,inundación,3,1,0,0,0.38,0.675,0.41,1.0,exposicion + vulnerabilidad_fisica
+INM-0554,21,bajo,445,23,DES-01,Villa del Carmen,Centro,deslizamiento,3,1,0,0,0.46,0.405,0.498,1.0,exposicion
+INM-0394,21,bajo,446,23,INU-02,San Roque,Centro,inundación,2,0,0,1,0.65,0.405,0.911,0.5,vulnerabilidad_social + amenaza
+INM-0612,19,bajo,447,23,DES-03,San Roque,Suroriente,deslizamiento,11,1,0,1,0.46,0.495,0.567,0.8,vulnerabilidad_social
+INM-0164,19,bajo,448,23,DES-03,LaChinita,Centro,deslizamiento,7,1,1,0,0.38,0.551,0.461,1.0,exposicion + vulnerabilidad_fisica
+INM-0834,19,bajo,449,23,DES-01,El Prado,Centro,deslizamiento,6,0,1,1,0.46,0.438,0.632,0.8,vulnerabilidad_social
+INM-0858,19,bajo,450,23,INU-04,LasNieves,Suroccidente,inundación,3,1,1,0,0.98,0.264,0.526,0.5,amenaza + vulnerabilidad_social
+INM-0121,22,bajo,451,22,DES-02,los andes,Norte,deslizamiento,6,0,0,0,0.48,0.416,0.512,1.0,exposicion + vulnerabilidad_social
+INM-0647,22,bajo,452,22,INU-03,LaChinita,Suroriente,inundación,6,0,0,0,0.65,0.315,0.359,1.0,exposicion
+INM-0486,22,bajo,453,22,DES-03,Siape,Norte,deslizamiento,5,0,0,0,0.93,0.422,0.15,0.8,amenaza
+INM-0305,22,bajo,454,22,DES-04,La Magdalena,Suroriente,deslizamiento,4,0,0,0,0.55,0.383,0.409,1.0,exposicion
+INM-0531,22,bajo,455,22,INC-01,simón bolívar,Norte,incendio,4,0,0,0,0.85,0.332,0.176,1.0,amenaza + exposicion
+INM-0649,22,bajo,456,22,INU-05,San Roque,Norte,inundación,3,0,0,0,0.53,0.573,0.215,1.0,exposicion + vulnerabilidad_fisica
+INM-0772,22,bajo,457,22,INU-02,los andes,Suroriente,inundación,3,0,0,0,0.65,0.506,0.317,0.8,amenaza
+INM-0239,22,bajo,458,22,INU-01,LaChinita,Centro,inundación,2,0,0,0,0.6,0.383,0.543,0.8,vulnerabilidad_social
+INM-0386,22,bajo,459,22,DES-01,Villa del Carmen,Suroccidente,deslizamiento,2,0,0,0,0.53,0.534,0.289,1.0,exposicion + vulnerabilidad_fisica
+INM-0409,22,bajo,460,22,INU-03,Villa del Carmen,Centro,inundación,2,0,0,0,0.43,0.731,0.222,1.0,vulnerabilidad_fisica + exposicion
+INM-0656,22,bajo,461,22,DES-05,Siape,Norte,deslizamiento,2,0,0,0,0.68,0.393,0.406,0.8,
+INM-0750,22,bajo,462,22,DES-01,LaChinita,Suroccidente,deslizamiento,2,0,0,0,0.75,0.798,0.317,0.5,vulnerabilidad_fisica + amenaza
+INM-0754,22,bajo,463,22,DES-05,La Magdalena,Centro,deslizamiento,2,0,0,0,0.68,0.528,0.269,0.8,vulnerabilidad_fisica
+INM-0795,22,bajo,464,22,DES-04,La Magdalena,Centro,deslizamiento,2,0,0,0,0.88,0.405,0.215,0.8,amenaza
+INM-0855,20,bajo,465,22,INU-01,San Roque,Suroccidente,inundación,9,0,1,0,0.6,0.247,0.446,1.0,exposicion
+INM-0813,20,bajo,466,22,INU-01,Villa del Carmen,Norte,inundación,8,0,1,0,0.6,0.517,0.271,0.8,vulnerabilidad_fisica
+INM-0604,20,bajo,467,22,INU-02,LasNieves,Ribera,inundación,7,1,0,0,0.6,0.782,0.537,0.5,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0216,20,bajo,468,22,INU-06,LaChinita,Ribera,inundación,5,0,0,1,0.38,0.489,0.579,1.0,exposicion + vulnerabilidad_social
+INM-0907,20,bajo,469,22,DES-04,LaChinita,Ribera,deslizamiento,5,0,0,1,0.55,0.698,0.733,0.5,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0432,20,bajo,470,22,DES-05,Rebolo,Norte,deslizamiento,4,1,0,0,0.53,0.36,0.4,1.0,exposicion
+INM-0455,20,bajo,471,22,INU-07,LasNieves,Centro,inundación,4,0,0,1,0.8,0.399,0.623,0.5,amenaza + vulnerabilidad_social
+INM-0371,20,bajo,472,22,INU-07,Rebolo,Centro,inundación,3,0,0,1,0.33,0.557,0.688,1.0,exposicion + vulnerabilidad_social
+INM-0579,20,bajo,473,22,INU-05,El Prado,Ribera,inundación,3,0,1,0,0.85,0.068,0.578,0.8,amenaza + vulnerabilidad_social
+INM-0819,20,bajo,474,22,INU-07,Siape,Centro,inundación,2,0,1,0,0.63,0.573,0.742,0.5,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0691,18,bajo,475,22,INU-05,Rebolo,Suroriente,inundación,10,1,0,1,0.85,0.393,0.486,0.5,amenaza
+INM-0343,18,bajo,476,22,INU-07,San Roque,Suroriente,inundación,4,1,1,0,0.55,0.113,0.759,0.8,vulnerabilidad_social
+INM-0433,21,bajo,477,21,INC-01,Rebolo,Suroriente,incendio,7,0,0,0,0.6,0.405,0.268,1.0,exposicion
+INM-0167,21,bajo,478,21,INC-01,San Roque,Suroriente,incendio,4,0,0,0,0.6,0.377,0.511,0.8,vulnerabilidad_social
+INM-0193,21,bajo,479,21,DES-04,los andes,Suroccidente,deslizamiento,4,0,0,0,0.41,0.669,0.317,1.0,vulnerabilidad_fisica + exposicion
+INM-0195,21,bajo,480,21,INC-01,Siape,Centro,incendio,4,0,0,0,0.6,0.827,0.575,0.5,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0124,21,bajo,481,21,DES-05,LaChinita,Suroccidente,deslizamiento,3,0,0,0,1.0,0.247,0.289,0.8,amenaza
+INM-0417,21,bajo,482,21,DES-04,simón bolívar,Ribera,deslizamiento,3,0,0,0,0.63,0.473,0.176,1.0,exposicion
+INM-0438,21,bajo,483,21,INU-04,los andes,Ribera,inundación,3,0,0,0,0.9,0.473,0.455,0.5,amenaza
+INM-0816,21,bajo,484,21,INU-04,La Magdalena,Suroriente,inundación,3,0,0,0,0.9,0.18,0.289,1.0,exposicion + amenaza
+INM-0355,21,bajo,485,21,INU-05,LasNieves,Ribera,inundación,2,0,0,0,0.85,0.197,0.455,0.8,amenaza
+INM-0499,21,bajo,486,21,DES-02,simón bolívar,Suroriente,deslizamiento,2,0,0,0,0.53,0.422,0.561,0.8,vulnerabilidad_social
+INM-0503,21,bajo,487,21,INC-01,Siape,Norte,incendio,2,0,0,0,0.65,0.405,0.392,0.8,amenaza
+INM-0573,21,bajo,488,21,INC-01,LaChinita,Ribera,incendio,1,0,0,0,0.6,0.416,0.449,0.8,
+INM-0103,19,bajo,489,21,INU-05,simón bolívar,Suroriente,inundación,9,0,1,0,0.46,0.422,0.618,0.8,vulnerabilidad_social
+INM-0122,19,bajo,490,21,DES-03,El Prado,Ribera,deslizamiento,9,0,0,1,0.68,0.129,0.454,1.0,exposicion
+INM-0278,19,bajo,491,21,DES-05,Siape,Norte,deslizamiento,5,1,0,0,0.93,0.203,0.653,0.5,amenaza + vulnerabilidad_social
+INM-0234,19,bajo,492,21,DES-03,Villa del Carmen,Suroriente,deslizamiento,4,0,1,0,0.53,0.36,0.581,0.8,vulnerabilidad_social
+INM-0481,19,bajo,493,21,INU-05,LasNieves,Norte,inundación,4,0,0,1,0.6,0.36,0.44,0.8,
+INM-0487,19,bajo,494,21,DES-04,los andes,Suroccidente,deslizamiento,4,1,0,0,0.48,0.438,0.325,1.0,exposicion
+INM-0724,19,bajo,495,21,DES-03,El Prado,Centro,deslizamiento,4,1,0,0,0.46,0.236,0.613,1.0,exposicion + vulnerabilidad_social
+INM-0045,19,bajo,496,21,INU-03,Siape,Norte,inundación,3,1,0,0,0.43,0.383,0.503,1.0,exposicion
+INM-0460,19,bajo,497,21,DES-05,LaChinita,Suroriente,deslizamiento,3,0,1,0,1.0,0.146,0.671,0.5,amenaza + vulnerabilidad_social
+INM-0644,19,bajo,498,21,INC-02,Rebolo,Ribera,incendio,3,0,0,1,0.33,0.495,0.69,1.0,exposicion + vulnerabilidad_social
+INM-0892,19,bajo,499,21,DES-03,El Prado,Suroccidente,deslizamiento,2,0,1,0,0.75,0.534,0.452,0.5,amenaza + vulnerabilidad_fisica
+INM-0910,19,bajo,500,21,INC-02,San Roque,Norte,incendio,2,0,0,1,0.33,0.534,0.639,1.0,exposicion + vulnerabilidad_social
+INM-0068,19,bajo,501,21,DES-05,LaChinita,Suroriente,deslizamiento,1,0,1,0,0.58,0.146,0.756,0.8,vulnerabilidad_social
+INM-0387,19,bajo,502,21,DES-02,Rebolo,Suroriente,deslizamiento,1,0,1,0,0.7,0.416,0.694,0.5,vulnerabilidad_social + amenaza
+INM-0715,19,bajo,503,21,INU-01,Rebolo,Suroriente,inundación,1,0,1,0,0.38,0.517,0.452,1.0,exposicion + vulnerabilidad_fisica
+INM-0580,17,bajo,504,21,INU-06,La Magdalena,Ribera,inundación,8,2,0,0,0.93,0.146,0.628,0.5,amenaza + vulnerabilidad_social
+INM-0596,17,bajo,505,21,DES-01,Villa del Carmen,Suroriente,deslizamiento,8,1,1,0,0.38,0.422,0.466,1.0,exposicion
+INM-0287,17,bajo,506,21,INU-07,La Magdalena,Centro,inundación,7,0,2,0,0.55,0.557,0.692,0.5,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0318,20,bajo,507,20,DES-03,San Roque,Ribera,deslizamiento,11,0,0,0,0.93,0.383,0.49,0.5,amenaza + vulnerabilidad_social
+INM-0342,20,bajo,508,20,INU-06,LasNieves,Centro,inundación,7,0,0,0,0.68,0.472,0.236,0.8,amenaza
+INM-0005,20,bajo,509,20,INU-05,San Roque,Suroriente,inundación,5,0,0,0,0.6,0.489,0.346,0.8,vulnerabilidad_fisica
+INM-0894,20,bajo,510,20,DES-05,San Roque,Suroccidente,deslizamiento,5,0,0,0,1.0,0.517,0.265,0.5,amenaza + vulnerabilidad_fisica
+INM-0182,20,bajo,511,20,INC-02,La Magdalena,Suroriente,incendio,4,0,0,0,0.8,0.438,0.575,0.5,amenaza + vulnerabilidad_social
+INM-0246,20,bajo,512,20,DES-01,los andes,Ribera,deslizamiento,4,0,0,0,0.93,0.416,0.455,0.5,amenaza
+INM-0280,20,bajo,513,20,INC-02,Villa del Carmen,Suroriente,incendio,4,0,0,0,0.8,0.489,0.511,0.5,amenaza
+INM-0130,20,bajo,514,20,INU-04,Siape,Ribera,inundación,3,0,0,0,0.65,0.084,0.575,1.0,exposicion + vulnerabilidad_social
+INM-0473,20,bajo,515,20,DES-04,Rebolo,Suroccidente,deslizamiento,3,0,0,0,0.95,0.551,0.269,0.5,amenaza + vulnerabilidad_fisica
+INM-0505,20,bajo,516,20,INU-01,Siape,Centro,inundación,3,0,0,0,0.6,0.827,0.481,0.5,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0053,20,bajo,517,20,DES-04,San Roque,Suroccidente,deslizamiento,2,0,0,0,0.6,0.585,0.225,0.8,vulnerabilidad_fisica
+INM-0064,20,bajo,518,20,DES-01,LasNieves,Suroriente,deslizamiento,2,0,0,0,1.0,0.618,0.153,0.5,amenaza + vulnerabilidad_fisica
+INM-0326,20,bajo,519,20,INU-04,San Roque,Suroriente,inundación,1,0,0,0,0.65,0.348,0.449,0.8,
+INM-0420,20,bajo,520,20,INC-02,los andes,Suroccidente,incendio,1,0,0,0,0.55,0.528,0.359,0.8,
+INM-0511,20,bajo,521,20,INU-07,simón bolívar,Centro,inundación,1,0,0,0,0.55,0.393,0.344,1.0,exposicion
+INM-0140,18,bajo,522,20,INC-02,Rebolo,Norte,incendio,5,0,1,0,0.8,0.517,0.379,0.5,amenaza
+INM-0380,18,bajo,523,20,INU-02,simón bolívar,Suroriente,inundación,5,1,0,0,0.6,0.489,0.733,0.5,vulnerabilidad_social
+INM-0452,18,bajo,524,20,INU-04,Villa del Carmen,Suroriente,inundación,5,1,0,0,0.51,0.804,0.57,0.5,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0595,18,bajo,525,20,INU-07,Rebolo,Suroccidente,inundación,5,0,1,0,0.41,0.653,0.419,0.8,vulnerabilidad_fisica
+INM-0635,18,bajo,526,20,INU-05,simón bolívar,Suroriente,inundación,5,1,0,0,0.68,0.573,0.495,0.5,vulnerabilidad_fisica + amenaza
+INM-0084,18,bajo,527,20,INC-02,LaChinita,Centro,incendio,4,1,0,0,0.33,0.788,0.567,0.8,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0168,18,bajo,528,20,INC-02,LasNieves,Centro,incendio,4,1,0,0,0.33,0.534,0.567,1.0,exposicion + vulnerabilidad_social
+INM-0268,18,bajo,529,20,INU-02,Siape,Suroccidente,inundación,4,1,0,0,0.38,0.692,0.472,0.8,vulnerabilidad_fisica
+INM-0471,18,bajo,530,20,DES-02,LasNieves,Norte,deslizamiento,4,1,0,0,0.7,0.203,0.472,0.8,amenaza
+INM-0860,18,bajo,531,20,INU-06,LasNieves,Norte,inundación,4,1,0,0,0.6,0.675,0.534,0.5,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0007,18,bajo,532,20,INU-07,los andes,Suroccidente,inundación,3,0,1,0,0.41,0.557,0.311,1.0,exposicion + vulnerabilidad_fisica
+INM-0017,18,bajo,533,20,INU-03,Villa del Carmen,Suroriente,inundación,3,1,0,0,0.65,0.698,0.383,0.5,vulnerabilidad_fisica
+INM-0092,18,bajo,534,20,DES-01,LasNieves,Suroccidente,deslizamiento,2,0,1,0,0.73,0.213,0.807,0.5,vulnerabilidad_social + amenaza
+INM-0660,18,bajo,535,20,INU-02,San Roque,Norte,inundación,2,0,1,0,0.38,0.393,0.805,0.8,vulnerabilidad_social
+INM-0470,18,bajo,536,20,DES-01,La Magdalena,Suroccidente,deslizamiento,1,0,0,1,0.68,0.393,0.694,0.5,vulnerabilidad_social
+INM-0539,18,bajo,537,20,INU-07,Rebolo,Ribera,inundación,1,0,0,1,0.41,0.506,0.615,0.8,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0040,16,bajo,538,20,DES-05,LasNieves,Suroriente,deslizamiento,9,1,1,0,0.68,0.489,0.435,0.5,
+INM-0351,16,bajo,539,20,INU-01,los andes,Norte,inundación,6,1,1,0,0.6,0.675,0.335,0.5,vulnerabilidad_fisica
+INM-0599,16,bajo,540,20,DES-04,Siape,Norte,deslizamiento,5,1,1,0,0.63,0.438,0.597,0.5,vulnerabilidad_social
+INM-0731,14,bajo,541,20,INU-03,Siape,Suroccidente,inundación,4,1,1,1,0.65,0.377,0.526,0.5,vulnerabilidad_social
+INM-0126,12,bajo,542,20,INC-02,LaChinita,Centro,incendio,11,2,1,1,0.33,0.405,0.543,0.8,
+INM-0480,19,bajo,543,19,INU-04,Rebolo,Centro,inundación,12,0,0,0,0.65,0.36,0.369,0.8,
+INM-0025,19,bajo,544,19,DES-04,La Magdalena,Ribera,deslizamiento,10,0,0,0,0.88,0.534,0.288,0.5,amenaza + vulnerabilidad_fisica
+INM-0179,19,bajo,545,19,DES-04,San Roque,Norte,deslizamiento,9,0,0,0,0.63,0.788,0.397,0.5,vulnerabilidad_fisica
+INM-0300,19,bajo,546,19,INU-06,Siape,Suroriente,inundación,9,0,0,0,0.6,0.264,0.384,1.0,exposicion
+INM-0265,19,bajo,547,19,INC-01,San Roque,Centro,incendio,7,0,0,0,0.6,0.405,0.407,0.8,
+INM-0543,19,bajo,548,19,DES-04,El Prado,Suroriente,deslizamiento,5,0,0,0,0.95,0.18,0.223,1.0,amenaza + exposicion
+INM-0606,19,bajo,549,19,INU-04,simón bolívar,Ribera,inundación,5,0,0,0,0.58,0.54,0.269,0.8,vulnerabilidad_fisica
+INM-0161,19,bajo,550,19,INU-07,El Prado,Centro,inundación,4,0,0,0,0.55,0.332,0.344,1.0,exposicion
+INM-0304,19,bajo,551,19,DES-03,Siape,Ribera,deslizamiento,4,0,0,0,0.46,0.692,0.317,0.8,vulnerabilidad_fisica
+INM-0524,19,bajo,552,19,INU-06,Villa del Carmen,Ribera,inundación,4,0,0,0,0.53,0.247,0.505,1.0,exposicion + vulnerabilidad_social
+INM-0290,19,bajo,553,19,DES-03,Villa del Carmen,Ribera,deslizamiento,3,0,0,0,0.38,0.585,0.407,1.0,exposicion + vulnerabilidad_fisica
+INM-0757,19,bajo,554,19,INU-01,El Prado,Suroriente,inundación,3,0,0,0,0.85,0.393,0.15,0.8,amenaza
+INM-0335,19,bajo,555,19,INC-01,San Roque,Suroccidente,incendio,2,0,0,0,0.38,0.669,0.297,1.0,vulnerabilidad_fisica + exposicion
+INM-0464,19,bajo,556,19,INU-02,La Magdalena,Centro,inundación,2,0,0,0,0.85,0.534,0.359,0.5,amenaza
+INM-0542,19,bajo,557,19,DES-03,LaChinita,Centro,deslizamiento,2,0,0,0,0.46,0.518,0.543,0.8,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0719,19,bajo,558,19,INU-05,los andes,Ribera,inundación,2,0,0,0,0.93,0.377,0.438,0.5,amenaza
+INM-0888,19,bajo,559,19,INU-06,simón bolívar,Ribera,inundación,2,0,0,0,0.93,0.54,0.239,0.5,amenaza + vulnerabilidad_fisica
+INM-0737,19,bajo,560,19,DES-02,LaChinita,Suroccidente,deslizamiento,1,0,0,0,0.41,0.669,0.222,1.0,vulnerabilidad_fisica + exposicion
+INM-0374,17,bajo,561,19,DES-03,LaChinita,Suroccidente,deslizamiento,11,1,0,0,0.46,0.36,0.6,0.8,vulnerabilidad_social
+INM-0117,17,bajo,562,19,INU-05,La Magdalena,Suroccidente,inundación,7,1,0,0,0.85,0.213,0.653,0.5,amenaza + vulnerabilidad_social
+INM-0727,17,bajo,563,19,INC-01,LasNieves,Centro,incendio,7,1,0,0,0.38,0.675,0.437,0.8,vulnerabilidad_fisica
+INM-0749,17,bajo,564,19,INU-07,La Magdalena,Centro,inundación,6,0,1,0,0.63,0.686,0.348,0.5,vulnerabilidad_fisica + amenaza
+INM-0245,17,bajo,565,19,INU-07,Rebolo,Suroccidente,inundación,5,1,0,0,0.55,0.203,0.597,0.8,vulnerabilidad_social
+INM-0352,17,bajo,566,19,INU-02,Siape,Norte,inundación,5,0,1,0,0.38,0.528,0.362,1.0,exposicion
+INM-0767,17,bajo,567,19,DES-04,Siape,Centro,deslizamiento,5,1,0,0,0.48,0.495,0.362,0.8,vulnerabilidad_fisica
+INM-0039,17,bajo,568,19,DES-04,simón bolívar,Norte,deslizamiento,4,0,1,0,0.41,0.383,0.655,0.8,vulnerabilidad_social
+INM-0254,17,bajo,569,19,INU-02,La Magdalena,Ribera,inundación,4,1,0,0,0.6,0.506,0.63,0.5,vulnerabilidad_social
+INM-0353,17,bajo,570,19,INU-03,LasNieves,Ribera,inundación,4,0,1,0,0.58,0.383,0.325,0.8,
+INM-0339,17,bajo,571,19,INU-03,LaChinita,Centro,inundación,3,1,0,0,0.65,0.203,0.472,0.8,
+INM-0533,17,bajo,572,19,INU-01,LaChinita,Suroccidente,inundación,3,0,0,1,0.6,0.393,0.794,0.5,vulnerabilidad_social
+INM-0677,17,bajo,573,19,INU-05,los andes,Ribera,inundación,3,1,0,0,0.38,0.782,0.311,0.8,vulnerabilidad_fisica
+INM-0694,17,bajo,574,19,DES-01,La Magdalena,Centro,deslizamiento,3,1,0,0,0.75,0.113,0.503,0.8,amenaza
+INM-0897,17,bajo,575,19,INU-01,simón bolívar,Norte,inundación,3,1,0,0,0.38,0.36,0.578,1.0,exposicion + vulnerabilidad_social
+INM-0425,17,bajo,576,19,INU-05,Siape,Centro,inundación,2,0,0,1,0.38,0.489,0.647,0.8,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0512,17,bajo,577,19,DES-01,San Roque,Centro,deslizamiento,2,0,0,1,0.53,0.788,0.427,0.5,vulnerabilidad_fisica
+INM-0364,17,bajo,578,19,INC-02,Villa del Carmen,Ribera,incendio,1,0,1,0,0.8,0.068,0.861,0.5,amenaza + vulnerabilidad_social
+INM-0338,15,bajo,579,19,INU-02,La Magdalena,Suroriente,inundación,5,0,1,1,0.46,0.247,0.612,0.8,vulnerabilidad_social
+INM-0590,13,bajo,580,19,INU-02,San Roque,Ribera,inundación,4,1,2,0,0.38,0.54,0.834,0.5,vulnerabilidad_social
+INM-0030,18,bajo,581,18,INU-02,simón bolívar,Ribera,inundación,7,0,0,0,0.85,0.101,0.341,1.0,amenaza + exposicion
+INM-0379,18,bajo,582,18,INU-01,San Roque,Suroriente,inundación,7,0,0,0,0.85,0.602,0.215,0.5,amenaza + vulnerabilidad_fisica
+INM-0886,18,bajo,583,18,INU-04,Villa del Carmen,Suroriente,inundación,7,0,0,0,0.9,0.54,0.218,0.5,amenaza + vulnerabilidad_fisica
+INM-0203,18,bajo,584,18,INU-07,La Magdalena,Norte,inundación,6,0,0,0,0.46,0.731,0.218,0.8,vulnerabilidad_fisica
+INM-0702,18,bajo,585,18,INU-02,El Prado,Centro,inundación,6,0,0,0,0.53,0.528,0.289,0.8,
+INM-0069,18,bajo,586,18,INC-01,San Roque,Suroccidente,incendio,4,0,0,0,0.85,0.264,0.153,1.0,amenaza + exposicion
+INM-0418,18,bajo,587,18,DES-05,LaChinita,Suroriente,deslizamiento,4,0,0,0,0.75,0.422,0.15,0.8,amenaza
+INM-0454,18,bajo,588,18,INU-06,La Magdalena,Centro,inundación,4,0,0,0,0.9,0.197,0.215,1.0,amenaza + exposicion
+INM-0565,18,bajo,589,18,INU-05,La Magdalena,Suroccidente,inundación,4,0,0,0,0.85,0.422,0.407,0.5,amenaza
+INM-0601,18,bajo,590,18,INC-01,simón bolívar,Norte,incendio,4,0,0,0,0.85,0.101,0.481,0.8,amenaza + vulnerabilidad_social
+INM-0624,18,bajo,591,18,DES-01,San Roque,Norte,deslizamiento,4,0,0,0,0.38,0.54,0.392,1.0,exposicion + vulnerabilidad_fisica
+INM-0842,18,bajo,592,18,INU-02,simón bolívar,Suroccidente,inundación,3,0,0,0,0.38,0.585,0.593,0.8,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0139,18,bajo,593,18,INC-01,La Magdalena,Suroccidente,incendio,2,0,0,0,0.85,0.18,0.359,0.8,amenaza
+INM-0156,18,bajo,594,18,INU-02,San Roque,Ribera,inundación,2,0,0,0,0.6,0.405,0.176,1.0,exposicion
+INM-0659,18,bajo,595,18,INU-01,San Roque,Suroriente,inundación,2,0,0,0,0.93,0.315,0.15,0.8,amenaza
+INM-0457,18,bajo,596,18,DES-02,El Prado,Ribera,deslizamiento,1,0,0,0,0.63,0.81,0.265,0.5,vulnerabilidad_fisica
+INM-0231,16,bajo,597,18,INU-07,los andes,Suroriente,inundación,10,0,1,0,0.55,0.197,0.418,1.0,exposicion
+INM-0504,16,bajo,598,18,INC-02,Villa del Carmen,Norte,incendio,7,0,0,1,0.33,0.585,0.395,1.0,exposicion + vulnerabilidad_fisica
+INM-0619,16,bajo,599,18,INU-03,San Roque,Centro,inundación,7,1,0,0,0.98,0.36,0.276,0.5,amenaza
+INM-0625,16,bajo,600,18,DES-02,San Roque,Suroriente,deslizamiento,7,0,1,0,0.48,0.821,0.484,0.5,vulnerabilidad_fisica
+INM-0687,16,bajo,601,18,INU-01,San Roque,Norte,inundación,6,1,0,0,0.38,0.315,0.554,1.0,exposicion + vulnerabilidad_social
+INM-0332,16,bajo,602,18,DES-03,San Roque,Norte,deslizamiento,5,1,0,0,0.68,0.101,0.549,0.8,vulnerabilidad_social
+INM-0662,16,bajo,603,18,INU-04,El Prado,Centro,inundación,5,1,0,0,0.65,0.495,0.484,0.5,vulnerabilidad_social
+INM-0852,16,bajo,604,18,DES-05,La Magdalena,Norte,deslizamiento,4,1,0,0,0.68,0.264,0.718,0.5,vulnerabilidad_social
+INM-0078,16,bajo,605,18,DES-01,Rebolo,Ribera,deslizamiento,3,0,1,0,0.68,0.332,0.626,0.5,vulnerabilidad_social
+INM-0097,16,bajo,606,18,INC-01,LasNieves,Suroriente,incendio,3,1,0,0,0.6,0.281,0.386,0.8,
+INM-0163,16,bajo,607,18,DES-02,Villa del Carmen,Suroriente,deslizamiento,3,1,0,0,0.46,0.213,0.714,0.8,vulnerabilidad_social
+INM-0283,16,bajo,608,18,INU-03,Villa del Carmen,Norte,inundación,2,0,1,0,0.65,0.393,0.611,0.5,vulnerabilidad_social
+INM-0344,16,bajo,609,18,DES-01,simón bolívar,Norte,deslizamiento,1,0,1,0,0.46,0.315,0.575,0.8,vulnerabilidad_social
+INM-0205,14,bajo,610,18,DES-02,Siape,Centro,deslizamiento,8,1,1,0,0.48,0.377,0.338,0.8,
+INM-0540,14,bajo,611,18,DES-01,LasNieves,Suroriente,deslizamiento,7,1,0,1,0.46,0.247,0.539,0.8,vulnerabilidad_social
+INM-0682,14,bajo,612,18,DES-03,Siape,Norte,deslizamiento,6,1,1,0,0.53,0.54,0.475,0.5,vulnerabilidad_fisica
+INM-0496,14,bajo,613,18,INU-06,LasNieves,Suroccidente,inundación,5,1,1,0,0.38,0.219,0.57,1.0,exposicion + vulnerabilidad_social
+INM-0116,14,bajo,614,18,INU-04,Villa del Carmen,Ribera,inundación,4,1,0,1,0.63,0.101,0.499,0.8,vulnerabilidad_social
+INM-0551,12,bajo,615,18,INU-05,Villa del Carmen,Centro,inundación,8,0,1,2,0.68,0.101,0.663,0.5,vulnerabilidad_social + amenaza
+INM-0535,12,bajo,616,18,INU-03,LasNieves,Suroriente,inundación,6,1,1,1,0.43,0.602,0.499,0.5,vulnerabilidad_fisica
+INM-0361,17,bajo,617,17,DES-04,Villa del Carmen,Suroriente,deslizamiento,8,0,0,0,0.68,0.377,0.254,0.8,
+INM-0735,17,bajo,618,17,INU-07,San Roque,Ribera,inundación,7,0,0,0,0.8,0.489,0.338,0.5,amenaza + vulnerabilidad_fisica
+INM-0251,17,bajo,619,17,INC-01,Siape,Suroccidente,incendio,6,0,0,0,0.38,0.557,0.561,0.8,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0616,17,bajo,620,17,INC-02,los andes,Centro,incendio,6,0,0,0,0.55,0.495,0.247,0.8,
+INM-0872,17,bajo,621,17,INU-04,los andes,Ribera,inundación,6,0,0,0,0.51,0.422,0.385,0.8,
+INM-0718,17,bajo,622,17,INU-04,LasNieves,Ribera,inundación,5,0,0,0,0.78,0.213,0.332,0.8,
+INM-0825,17,bajo,623,17,INC-01,LasNieves,Norte,incendio,5,0,0,0,0.38,0.512,0.344,1.0,exposicion + vulnerabilidad_fisica
+INM-0388,17,bajo,624,17,DES-03,LaChinita,Suroccidente,deslizamiento,4,0,0,0,0.93,0.36,0.392,0.5,amenaza
+INM-0566,17,bajo,625,17,INU-06,La Magdalena,Centro,inundación,4,0,0,0,0.43,0.669,0.078,1.0,exposicion + vulnerabilidad_fisica
+INM-0698,17,bajo,626,17,DES-05,los andes,Norte,deslizamiento,3,0,0,0,0.93,0.393,0.344,0.5,amenaza
+INM-0502,17,bajo,627,17,DES-05,LasNieves,Suroriente,deslizamiento,2,0,0,0,1.0,0.197,0.225,0.8,amenaza
+INM-0734,17,bajo,628,17,INU-06,El Prado,Ribera,inundación,2,0,0,0,0.93,0.473,0.239,0.5,amenaza
+INM-0044,17,bajo,629,17,INU-02,La Magdalena,Suroriente,inundación,1,0,0,0,0.6,0.405,0.15,1.0,exposicion
+INM-0639,17,bajo,630,17,DES-02,Siape,Norte,deslizamiento,1,0,0,0,0.48,0.213,0.543,1.0,exposicion + vulnerabilidad_social
+INM-0844,17,bajo,631,17,INU-04,LasNieves,Norte,inundación,1,0,0,0,0.65,0.472,0.15,0.8,
+INM-0867,17,bajo,632,17,INC-01,San Roque,Suroccidente,incendio,1,0,0,0,0.38,0.653,0.457,0.8,vulnerabilidad_fisica
+INM-0088,15,bajo,633,17,INU-04,Villa del Carmen,Centro,inundación,5,0,0,1,0.7,0.405,0.441,0.5,
+INM-0356,15,bajo,634,17,INU-06,simón bolívar,Suroccidente,inundación,5,0,0,1,0.38,0.843,0.693,0.5,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0571,15,bajo,635,17,DES-04,LaChinita,Centro,deslizamiento,5,1,0,0,0.63,0.377,0.589,0.5,vulnerabilidad_social
+INM-0789,15,bajo,636,17,INU-05,Siape,Suroriente,inundación,4,0,1,0,0.85,0.197,0.534,0.5,amenaza + vulnerabilidad_social
+INM-0821,15,bajo,637,17,DES-02,Villa del Carmen,Norte,deslizamiento,4,1,0,0,0.63,0.383,0.582,0.5,vulnerabilidad_social
+INM-0846,15,bajo,638,17,INU-06,La Magdalena,Norte,inundación,4,0,1,0,0.68,0.348,0.546,0.5,amenaza + vulnerabilidad_social
+INM-0744,15,bajo,639,17,INU-02,LasNieves,Suroriente,inundación,3,0,0,1,0.51,0.653,0.498,0.5,vulnerabilidad_fisica
+INM-0546,15,bajo,640,17,INC-02,La Magdalena,Suroriente,incendio,1,0,0,1,0.33,0.489,0.687,0.8,vulnerabilidad_social
+INM-0135,13,bajo,641,17,DES-02,los andes,Centro,deslizamiento,3,0,2,0,0.63,0.219,0.635,0.5,vulnerabilidad_social
+INM-0849,11,bajo,642,17,DES-02,Villa del Carmen,Suroccidente,deslizamiento,13,1,2,0,0.41,0.101,0.606,0.8,vulnerabilidad_social
+INM-0633,11,bajo,643,17,INU-03,simón bolívar,Suroccidente,inundación,8,2,1,0,0.43,0.438,0.622,0.5,vulnerabilidad_social
+INM-0099,16,bajo,644,16,INU-01,LaChinita,Suroriente,inundación,8,0,0,0,0.43,0.348,0.391,1.0,exposicion
+INM-0311,16,bajo,645,16,INU-03,los andes,Norte,inundación,7,0,0,0,0.98,0.101,0.344,0.8,amenaza
+INM-0036,16,bajo,646,16,DES-01,San Roque,Suroccidente,deslizamiento,5,0,0,0,0.85,0.534,0.187,0.5,amenaza + vulnerabilidad_fisica
+INM-0235,16,bajo,647,16,DES-04,El Prado,Suroccidente,deslizamiento,5,0,0,0,0.55,0.472,0.078,1.0,exposicion
+INM-0747,16,bajo,648,16,INU-05,Villa del Carmen,Suroriente,inundación,5,0,0,0,0.6,0.219,0.481,0.8,
+INM-0333,16,bajo,649,16,DES-04,El Prado,Centro,deslizamiento,4,0,0,0,0.95,0.332,0.363,0.5,amenaza
+INM-0029,16,bajo,650,16,INU-01,La Magdalena,Centro,inundación,3,0,0,0,0.85,0.101,0.387,0.8,amenaza
+INM-0207,16,bajo,651,16,DES-04,Rebolo,Norte,deslizamiento,3,0,0,0,0.8,0.18,0.344,0.8,amenaza
+INM-0222,16,bajo,652,16,DES-05,El Prado,Ribera,deslizamiento,3,0,0,0,0.75,0.438,0.392,0.5,amenaza
+INM-0670,16,bajo,653,16,DES-05,La Magdalena,Ribera,deslizamiento,3,0,0,0,0.46,0.843,0.513,0.5,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0808,16,bajo,654,16,DES-03,LasNieves,Norte,deslizamiento,3,0,0,0,0.98,0.422,0.215,0.5,amenaza
+INM-0004,16,bajo,655,16,INU-04,simón bolívar,Centro,inundación,2,0,0,0,0.73,0.36,0.505,0.5,vulnerabilidad_social
+INM-0411,16,bajo,656,16,INU-05,LaChinita,Ribera,inundación,2,0,0,0,0.46,0.534,0.317,0.8,vulnerabilidad_fisica
+INM-0475,16,bajo,657,16,INC-01,simón bolívar,Ribera,incendio,2,0,0,0,0.6,0.422,0.225,0.8,
+INM-0592,16,bajo,658,16,INU-04,El Prado,Suroccidente,inundación,2,0,0,0,0.9,0.528,0.153,0.5,amenaza + vulnerabilidad_fisica
+INM-0793,16,bajo,659,16,DES-02,LaChinita,Norte,deslizamiento,2,0,0,0,0.48,0.473,0.359,0.8,vulnerabilidad_fisica
+INM-0366,16,bajo,660,16,INU-02,simón bolívar,Suroriente,inundación,1,0,0,0,0.6,0.714,0.287,0.5,vulnerabilidad_fisica
+INM-0688,16,bajo,661,16,INU-02,Siape,Norte,inundación,1,0,0,0,0.85,0.422,0.317,0.5,amenaza
+INM-0748,16,bajo,662,16,INU-06,simón bolívar,Suroccidente,inundación,1,0,0,0,0.85,0.332,0.455,0.5,amenaza
+INM-0250,14,bajo,663,16,DES-05,Villa del Carmen,Suroccidente,deslizamiento,11,1,0,0,0.46,0.551,0.657,0.5,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0183,14,bajo,664,16,INU-01,los andes,Suroccidente,inundación,8,0,1,0,0.38,0.348,0.39,1.0,exposicion
+INM-0652,14,bajo,665,16,DES-01,Villa del Carmen,Suroccidente,deslizamiento,8,1,0,0,0.73,0.219,0.599,0.5,vulnerabilidad_social + amenaza
+INM-0674,14,bajo,666,16,INU-02,San Roque,Suroccidente,inundación,8,0,1,0,0.38,0.534,0.392,0.8,
+INM-0112,14,bajo,667,16,INC-02,San Roque,Centro,incendio,4,0,1,0,0.8,0.416,0.253,0.5,amenaza
+INM-0144,14,bajo,668,16,INU-04,Siape,Suroriente,inundación,4,1,0,0,0.43,0.653,0.63,0.5,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0175,14,bajo,669,16,INU-07,Rebolo,Norte,inundación,4,0,1,0,0.33,0.512,0.567,0.8,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0459,14,bajo,670,16,DES-04,simón bolívar,Ribera,deslizamiento,4,0,1,0,0.55,0.686,0.328,0.5,vulnerabilidad_fisica
+INM-0340,14,bajo,671,16,INU-04,El Prado,Suroccidente,inundación,3,1,0,0,0.65,0.146,0.808,0.5,vulnerabilidad_social
+INM-0665,14,bajo,672,16,INU-07,San Roque,Ribera,inundación,1,0,0,1,0.48,0.686,0.502,0.5,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0341,12,bajo,673,16,INU-05,La Magdalena,Norte,inundación,11,1,1,0,0.38,0.219,0.426,1.0,exposicion
+INM-0905,10,bajo,674,16,DES-02,Siape,Norte,deslizamiento,5,1,1,1,0.41,0.315,0.742,0.5,vulnerabilidad_social
+INM-0444,15,bajo,675,15,DES-03,El Prado,Norte,deslizamiento,6,0,0,0,0.46,0.534,0.225,0.8,vulnerabilidad_fisica
+INM-0226,15,bajo,676,15,INU-02,La Magdalena,Ribera,inundación,5,0,0,0,0.38,0.675,0.24,0.8,vulnerabilidad_fisica
+INM-0613,15,bajo,677,15,DES-04,El Prado,Centro,deslizamiento,4,0,0,0,0.63,0.377,0.078,1.0,exposicion
+INM-0120,15,bajo,678,15,DES-01,El Prado,Suroccidente,deslizamiento,3,0,0,0,1.0,0.146,0.248,0.8,amenaza
+INM-0189,15,bajo,679,15,INU-07,Villa del Carmen,Norte,inundación,3,0,0,0,0.48,0.264,0.385,1.0,exposicion
+INM-0474,15,bajo,680,15,DES-05,LasNieves,Centro,deslizamiento,3,0,0,0,0.73,0.281,0.561,0.5,vulnerabilidad_social + amenaza
+INM-0781,15,bajo,681,15,DES-04,los andes,Norte,deslizamiento,3,0,0,0,0.7,0.473,0.406,0.5,amenaza
+INM-0798,15,bajo,682,15,INC-02,simón bolívar,Norte,incendio,3,0,0,0,0.8,0.534,0.198,0.5,amenaza
+INM-0019,15,bajo,683,15,INU-05,Villa del Carmen,Centro,inundación,2,0,0,0,0.38,0.653,0.269,0.8,vulnerabilidad_fisica
+INM-0083,15,bajo,684,15,INC-01,los andes,Centro,incendio,2,0,0,0,0.38,0.518,0.269,1.0,exposicion + vulnerabilidad_fisica
+INM-0516,15,bajo,685,15,DES-05,El Prado,Suroriente,deslizamiento,2,0,0,0,0.68,0.213,0.344,0.8,
+INM-0426,15,bajo,686,15,INU-06,simón bolívar,Norte,inundación,1,0,0,0,0.68,0.54,0.297,0.5,amenaza + vulnerabilidad_fisica
+INM-0877,15,bajo,687,15,DES-02,los andes,Norte,deslizamiento,1,0,0,0,0.88,0.36,0.317,0.5,amenaza
+INM-0410,13,bajo,688,15,INU-04,El Prado,Norte,inundación,12,0,1,0,0.9,0.219,0.394,0.5,amenaza
+INM-0118,13,bajo,689,15,INU-06,simón bolívar,Ribera,inundación,7,1,0,0,0.53,0.489,0.483,0.5,
+INM-0615,13,bajo,690,15,INC-01,Villa del Carmen,Suroccidente,incendio,6,0,0,1,0.38,0.765,0.569,0.5,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0646,13,bajo,691,15,INU-02,LasNieves,Centro,inundación,6,1,0,0,0.38,0.36,0.492,0.8,
+INM-0814,13,bajo,692,15,INU-02,La Magdalena,Norte,inundación,5,0,0,1,0.6,0.438,0.405,0.5,
+INM-0093,13,bajo,693,15,DES-02,Siape,Norte,deslizamiento,4,0,0,1,0.88,0.084,0.542,0.5,amenaza + vulnerabilidad_social
+INM-0113,13,bajo,694,15,INU-01,simón bolívar,Suroriente,inundación,4,0,0,1,0.6,0.101,0.492,0.8,vulnerabilidad_social
+INM-0768,11,bajo,695,15,DES-05,LaChinita,Suroccidente,deslizamiento,12,2,0,0,0.68,0.101,0.337,0.8,
+INM-0323,11,bajo,696,15,INU-01,LaChinita,Norte,inundación,3,1,0,1,0.38,0.422,0.742,0.5,vulnerabilidad_social
+INM-0784,11,bajo,697,15,INC-02,Siape,Suroriente,incendio,3,1,1,0,0.55,0.264,0.589,0.5,vulnerabilidad_social
+INM-0490,14,bajo,698,14,INC-02,El Prado,Suroriente,incendio,7,0,0,0,0.8,0.348,0.376,0.5,amenaza
+INM-0209,14,bajo,699,14,INC-01,El Prado,Centro,incendio,6,0,0,0,0.38,0.585,0.344,0.8,vulnerabilidad_fisica
+INM-0357,14,bajo,700,14,INU-07,Villa del Carmen,Centro,inundación,6,0,0,0,0.8,0.551,0.078,0.5,amenaza + vulnerabilidad_fisica
+INM-0436,14,bajo,701,14,INU-02,Rebolo,Suroccidente,inundación,6,0,0,0,0.93,0.197,0.432,0.5,amenaza
+INM-0783,14,bajo,702,14,INC-01,Villa del Carmen,Norte,incendio,6,0,0,0,0.85,0.416,0.208,0.5,amenaza
+INM-0779,14,bajo,703,14,DES-02,LaChinita,Suroccidente,deslizamiento,5,0,0,0,0.48,0.489,0.215,0.8,vulnerabilidad_fisica
+INM-0350,14,bajo,704,14,INC-02,Rebolo,Suroccidente,incendio,4,0,0,0,0.33,0.698,0.354,0.8,vulnerabilidad_fisica
+INM-0358,14,bajo,705,14,DES-01,San Roque,Suroccidente,deslizamiento,4,0,0,0,0.53,0.315,0.373,0.8,
+INM-0489,14,bajo,706,14,INC-01,los andes,Centro,incendio,4,0,0,0,0.43,0.489,0.289,0.8,vulnerabilidad_fisica
+INM-0608,14,bajo,707,14,INU-06,Siape,Suroriente,inundación,4,0,0,0,0.85,0.247,0.409,0.5,amenaza
+INM-0651,14,bajo,708,14,INU-07,El Prado,Suroccidente,inundación,4,0,0,0,0.63,0.416,0.511,0.5,vulnerabilidad_social + amenaza
+INM-0034,14,bajo,709,14,INU-06,Siape,Centro,inundación,3,0,0,0,0.85,0.129,0.561,0.5,amenaza + vulnerabilidad_social
+INM-0213,14,bajo,710,14,INU-03,San Roque,Centro,inundación,3,0,0,0,0.58,0.708,0.222,0.5,vulnerabilidad_fisica
+INM-0441,14,bajo,711,14,INU-07,LasNieves,Centro,inundación,3,0,0,0,0.8,0.348,0.373,0.5,amenaza
+INM-0448,14,bajo,712,14,INC-02,LasNieves,Suroriente,incendio,3,0,0,0,0.55,0.438,0.561,0.5,vulnerabilidad_social
+INM-0709,14,bajo,713,14,DES-02,La Magdalena,Centro,deslizamiento,3,0,0,0,0.41,0.804,0.505,0.5,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0782,14,bajo,714,14,DES-05,Villa del Carmen,Norte,deslizamiento,3,0,0,0,0.65,0.405,0.481,0.5,vulnerabilidad_social
+INM-0056,14,bajo,715,14,INC-02,San Roque,Ribera,incendio,2,0,0,0,0.33,0.473,0.561,0.8,vulnerabilidad_social
+INM-0428,14,bajo,716,14,DES-01,LaChinita,Ribera,deslizamiento,2,0,0,0,0.6,0.557,0.359,0.5,vulnerabilidad_fisica
+INM-0676,14,bajo,717,14,INU-04,los andes,Centro,inundación,2,0,0,0,0.43,0.602,0.153,0.8,vulnerabilidad_fisica
+INM-0725,14,bajo,718,14,DES-04,Rebolo,Suroccidente,deslizamiento,2,0,0,0,0.41,0.422,0.406,0.8,
+INM-0537,14,bajo,719,14,INU-05,los andes,Suroccidente,inundación,1,0,0,0,0.6,0.236,0.215,1.0,exposicion
+INM-0854,12,bajo,720,14,INC-02,La Magdalena,Norte,incendio,8,1,0,0,0.33,0.348,0.589,0.8,vulnerabilidad_social
+INM-0755,12,bajo,721,14,INC-01,LasNieves,Suroccidente,incendio,7,1,0,0,0.38,0.405,0.369,0.8,
+INM-0337,12,bajo,722,14,INU-01,LaChinita,Suroccidente,inundación,5,0,1,0,0.38,0.383,0.4,0.8,
+INM-0391,12,bajo,723,14,INC-01,El Prado,Norte,incendio,5,0,1,0,0.6,0.393,0.421,0.5,
+INM-0636,12,bajo,724,14,INU-06,La Magdalena,Norte,inundación,5,1,0,0,0.38,0.113,0.549,1.0,exposicion + vulnerabilidad_social
+INM-0077,12,bajo,725,14,INU-07,simón bolívar,Ribera,inundación,4,0,1,0,0.6,0.393,0.444,0.5,
+INM-0643,12,bajo,726,14,INC-01,los andes,Norte,incendio,4,0,0,1,0.65,0.129,0.68,0.5,vulnerabilidad_social + amenaza
+INM-0753,12,bajo,727,14,DES-04,Siape,Ribera,deslizamiento,4,1,0,0,0.7,0.281,0.414,0.5,amenaza
+INM-0876,12,bajo,728,14,DES-01,Rebolo,Norte,deslizamiento,4,1,0,0,0.46,0.36,0.75,0.5,vulnerabilidad_social
+INM-0190,12,bajo,729,14,DES-01,LasNieves,Suroriente,deslizamiento,1,0,1,0,0.46,0.383,0.647,0.5,vulnerabilidad_social
+INM-0509,10,bajo,730,14,INU-05,LaChinita,Suroriente,inundación,8,1,0,1,0.38,0.512,0.492,0.5,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0462,10,bajo,731,14,INC-02,Rebolo,Suroccidente,incendio,7,1,1,0,0.33,0.573,0.588,0.5,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0260,10,bajo,732,14,DES-01,LaChinita,Suroriente,deslizamiento,5,1,1,0,0.53,0.332,0.429,0.5,
+INM-0402,10,bajo,733,14,DES-03,La Magdalena,Suroccidente,deslizamiento,3,0,0,2,0.46,0.247,0.682,0.5,vulnerabilidad_social
+INM-0569,8,bajo,734,14,DES-02,La Magdalena,Centro,deslizamiento,9,1,2,0,0.48,0.068,0.686,0.5,vulnerabilidad_social
+INM-0548,13,bajo,735,13,INU-02,Rebolo,Ribera,inundación,7,0,0,0,0.38,0.821,0.505,0.5,vulnerabilidad_fisica
+INM-0838,13,bajo,736,13,DES-05,LasNieves,Centro,deslizamiento,7,0,0,0,0.8,0.197,0.218,0.8,amenaza
+INM-0065,13,bajo,737,13,DES-02,Siape,Suroccidente,deslizamiento,6,0,0,0,0.7,0.236,0.222,0.8,amenaza
+INM-0293,13,bajo,738,13,INC-01,LasNieves,Suroccidente,incendio,6,0,0,0,0.6,0.101,0.481,0.8,vulnerabilidad_social
+INM-0485,13,bajo,739,13,DES-02,El Prado,Ribera,deslizamiento,6,0,0,0,0.88,0.405,0.153,0.5,amenaza
+INM-0740,13,bajo,740,13,DES-05,los andes,Suroccidente,deslizamiento,5,0,0,0,0.68,0.068,0.438,0.8,
+INM-0079,13,bajo,741,13,DES-02,El Prado,Centro,deslizamiento,4,0,0,0,0.48,0.213,0.359,1.0,exposicion
+INM-0102,13,bajo,742,13,INU-04,LasNieves,Centro,inundación,4,0,0,0,0.43,0.557,0.176,0.8,vulnerabilidad_fisica
+INM-0521,13,bajo,743,13,INU-03,La Magdalena,Centro,inundación,4,0,0,0,0.9,0.348,0.239,0.5,amenaza
+INM-0780,13,bajo,744,13,DES-03,Rebolo,Centro,deslizamiento,4,0,0,0,0.6,0.512,0.373,0.5,
+INM-0119,13,bajo,745,13,INU-07,San Roque,Ribera,inundación,3,0,0,0,0.8,0.383,0.269,0.5,amenaza
+INM-0165,13,bajo,746,13,DES-04,los andes,Norte,deslizamiento,3,0,0,0,0.7,0.489,0.222,0.5,amenaza
+INM-0187,13,bajo,747,13,INU-05,LaChinita,Centro,inundación,3,0,0,0,0.65,0.393,0.409,0.5,
+INM-0369,13,bajo,748,13,INU-05,simón bolívar,Norte,inundación,3,0,0,0,0.6,0.506,0.317,0.5,vulnerabilidad_fisica
+INM-0742,13,bajo,749,13,INC-02,los andes,Centro,incendio,3,0,0,0,0.33,0.618,0.369,0.8,vulnerabilidad_fisica
+INM-0016,13,bajo,750,13,INU-02,Rebolo,Suroriente,inundación,2,0,0,0,0.68,0.399,0.337,0.5,amenaza
+INM-0062,13,bajo,751,13,INU-06,Siape,Suroriente,inundación,2,0,0,0,0.6,0.315,0.102,1.0,exposicion
+INM-0483,13,bajo,752,13,INU-07,Rebolo,Norte,inundación,2,0,0,0,0.41,0.315,0.481,0.8,vulnerabilidad_social
+INM-0315,11,bajo,753,13,INU-07,los andes,Norte,inundación,12,1,0,0,0.33,0.393,0.405,0.8,
+INM-0568,11,bajo,754,13,DES-01,Rebolo,Suroriente,deslizamiento,9,0,1,0,0.46,0.506,0.485,0.5,vulnerabilidad_fisica
+INM-0811,11,bajo,755,13,INC-01,Rebolo,Suroriente,incendio,7,0,0,1,0.43,0.472,0.541,0.5,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0884,11,bajo,756,13,INU-02,Rebolo,Ribera,inundación,7,1,0,0,0.38,0.146,0.652,0.8,vulnerabilidad_social
+INM-0229,11,bajo,757,13,INU-05,El Prado,Suroccidente,inundación,4,0,1,0,0.38,0.528,0.621,0.5,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0671,11,bajo,758,13,INC-01,Siape,Suroccidente,incendio,4,0,0,1,0.43,0.422,0.598,0.5,vulnerabilidad_social
+INM-0717,11,bajo,759,13,INU-03,los andes,Ribera,inundación,4,0,0,1,0.58,0.113,0.396,0.8,
+INM-0594,11,bajo,760,13,INU-06,LaChinita,Norte,inundación,2,0,0,1,0.38,0.518,0.639,0.5,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0294,11,bajo,761,13,INC-02,LasNieves,Suroriente,incendio,1,0,1,0,0.33,0.213,0.639,0.8,vulnerabilidad_social
+INM-0517,9,bajo,762,13,INC-01,LasNieves,Ribera,incendio,7,1,1,0,0.6,0.219,0.421,0.5,
+INM-0027,9,bajo,763,13,INC-01,La Magdalena,Suroriente,incendio,6,2,0,0,0.6,0.129,0.494,0.5,vulnerabilidad_social
+INM-0180,9,bajo,764,13,DES-05,LaChinita,Suroriente,deslizamiento,6,1,1,0,0.46,0.247,0.522,0.5,vulnerabilidad_social
+INM-0072,12,bajo,765,12,INU-02,El Prado,Centro,inundación,6,0,0,0,0.6,0.332,0.484,0.5,
+INM-0090,12,bajo,766,12,INU-06,El Prado,Suroccidente,inundación,5,0,0,0,0.53,0.36,0.215,0.8,
+INM-0273,12,bajo,767,12,INU-07,Rebolo,Centro,inundación,5,0,0,0,0.63,0.399,0.369,0.5,amenaza
+INM-0553,12,bajo,768,12,INU-07,San Roque,Suroccidente,inundación,5,0,0,0,0.55,0.438,0.455,0.5,
+INM-0321,12,bajo,769,12,INC-01,El Prado,Centro,incendio,4,0,0,0,0.38,0.438,0.176,1.0,exposicion
+INM-0324,12,bajo,770,12,INU-02,simón bolívar,Ribera,inundación,4,0,0,0,0.53,0.36,0.196,0.8,
+INM-0001,12,bajo,771,12,INU-01,La Magdalena,Suroccidente,inundación,3,0,0,0,0.6,0.383,0.453,0.5,
+INM-0066,12,bajo,772,12,DES-03,Villa del Carmen,Suroccidente,deslizamiento,3,0,0,0,0.75,0.377,0.239,0.5,amenaza
+INM-0365,12,bajo,773,12,INU-01,San Roque,Norte,inundación,3,0,0,0,0.6,0.416,0.359,0.5,
+INM-0622,12,bajo,774,12,INU-06,El Prado,Suroccidente,inundación,3,0,0,0,0.46,0.213,0.317,1.0,exposicion
+INM-0769,12,bajo,775,12,INC-01,Rebolo,Norte,incendio,3,0,0,0,0.38,0.551,0.222,0.8,vulnerabilidad_fisica
+INM-0028,12,bajo,776,12,INC-02,LaChinita,Ribera,incendio,2,0,0,0,0.33,0.708,0.176,0.8,vulnerabilidad_fisica
+INM-0137,12,bajo,777,12,DES-04,Rebolo,Suroccidente,deslizamiento,2,0,0,0,0.68,0.236,0.102,1.0,exposicion
+INM-0279,12,bajo,778,12,INC-01,San Roque,Norte,incendio,2,0,0,0,0.6,0.383,0.102,0.8,
+INM-0085,12,bajo,779,12,INU-01,los andes,Ribera,inundación,1,0,0,0,0.53,0.422,0.481,0.5,vulnerabilidad_social
+INM-0347,12,bajo,780,12,DES-04,simón bolívar,Suroriente,deslizamiento,1,0,0,0,0.88,0.113,0.176,1.0,amenaza + exposicion
+INM-0617,10,bajo,781,12,INU-01,Siape,Ribera,inundación,7,1,0,0,0.85,0.219,0.249,0.5,amenaza
+INM-0043,10,bajo,782,12,INU-01,El Prado,Centro,inundación,5,0,1,0,0.85,0.197,0.292,0.5,amenaza
+INM-0233,10,bajo,783,12,DES-02,Rebolo,Suroriente,deslizamiento,5,0,1,0,0.48,0.18,0.701,0.5,vulnerabilidad_social
+INM-0775,10,bajo,784,12,INU-05,LasNieves,Centro,inundación,5,1,0,0,0.68,0.197,0.431,0.5,amenaza
+INM-0443,10,bajo,785,12,DES-02,LaChinita,Centro,deslizamiento,3,1,0,0,0.33,0.219,0.386,1.0,exposicion
+INM-0295,8,bajo,786,12,INU-01,Villa del Carmen,Centro,inundación,6,1,0,1,0.38,0.203,0.64,0.5,vulnerabilidad_social
+INM-0760,8,bajo,787,12,INU-04,Rebolo,Suroriente,inundación,4,0,1,1,0.51,0.146,0.499,0.5,vulnerabilidad_social
+INM-0630,8,bajo,788,12,INC-02,Rebolo,Ribera,incendio,3,0,1,1,0.33,0.197,0.787,0.5,vulnerabilidad_social
+INM-0416,11,bajo,789,11,DES-03,Villa del Carmen,Norte,deslizamiento,9,0,0,0,0.75,0.113,0.49,0.5,amenaza + vulnerabilidad_social
+INM-0419,11,bajo,790,11,INC-01,Siape,Centro,incendio,9,0,0,0,0.6,0.399,0.312,0.5,
+INM-0680,11,bajo,791,11,DES-01,San Roque,Suroccidente,deslizamiento,9,0,0,0,0.38,0.472,0.257,0.8,vulnerabilidad_fisica
+INM-0389,11,bajo,792,11,DES-04,LaChinita,Ribera,deslizamiento,7,0,0,0,0.48,0.675,0.15,0.5,vulnerabilidad_fisica
+INM-0518,11,bajo,793,11,INC-02,San Roque,Ribera,incendio,7,0,0,0,0.55,0.219,0.593,0.5,vulnerabilidad_social
+INM-0500,11,bajo,794,11,DES-03,los andes,Ribera,deslizamiento,6,0,0,0,0.6,0.551,0.176,0.5,vulnerabilidad_fisica
+INM-0607,11,bajo,795,11,INU-05,Siape,Suroriente,inundación,5,0,0,0,0.43,0.473,0.593,0.5,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0889,11,bajo,796,11,INU-07,San Roque,Ribera,inundación,5,0,0,0,0.63,0.203,0.15,1.0,exposicion + amenaza
+INM-0570,11,bajo,797,11,DES-03,LasNieves,Suroccidente,deslizamiento,4,0,0,0,0.46,0.534,0.449,0.5,vulnerabilidad_fisica
+INM-0450,11,bajo,798,11,INU-02,simón bolívar,Centro,inundación,3,0,0,0,0.85,0.197,0.337,0.5,amenaza
+INM-0466,11,bajo,799,11,INU-04,Siape,Suroccidente,inundación,3,0,0,0,0.65,0.422,0.223,0.5,
+INM-0331,11,bajo,800,11,DES-02,San Roque,Ribera,deslizamiento,2,0,0,0,0.7,0.247,0.406,0.5,amenaza
+INM-0427,11,bajo,801,11,INU-07,El Prado,Ribera,inundación,2,0,0,0,0.7,0.36,0.289,0.5,amenaza
+INM-0629,11,bajo,802,11,INC-01,LaChinita,Ribera,incendio,2,0,0,0,0.6,0.213,0.561,0.5,vulnerabilidad_social
+INM-0653,11,bajo,803,11,DES-02,San Roque,Centro,deslizamiento,2,0,0,0,0.41,0.422,0.239,0.8,
+INM-0857,11,bajo,804,11,INU-03,La Magdalena,Suroriente,inundación,2,0,0,0,0.65,0.219,0.102,1.0,exposicion
+INM-0327,11,bajo,805,11,INU-05,LasNieves,Suroriente,inundación,1,0,0,0,0.38,0.405,0.337,0.8,
+INM-0522,11,bajo,806,11,INU-04,Villa del Carmen,Norte,inundación,1,0,0,0,0.65,0.101,0.625,0.5,vulnerabilidad_social
+INM-0868,9,bajo,807,11,INC-02,LaChinita,Centro,incendio,11,0,0,1,0.33,0.315,0.394,0.8,
+INM-0228,9,bajo,808,11,INU-04,LaChinita,Ribera,inundación,8,1,0,0,0.48,0.281,0.518,0.5,vulnerabilidad_social
+INM-0567,9,bajo,809,11,INU-07,los andes,Centro,inundación,7,1,0,0,0.33,0.36,0.339,0.8,
+INM-0132,9,bajo,810,11,INU-06,Villa del Carmen,Centro,inundación,6,1,0,0,0.85,0.101,0.341,0.5,amenaza
+INM-0262,9,bajo,811,11,DES-03,Villa del Carmen,Suroriente,deslizamiento,6,0,0,1,0.53,0.084,0.622,0.5,vulnerabilidad_social
+INM-0620,9,bajo,812,11,INU-04,La Magdalena,Centro,inundación,6,0,1,0,0.65,0.129,0.489,0.5,vulnerabilidad_social
+INM-0240,9,bajo,813,11,INU-02,La Magdalena,Centro,inundación,5,0,0,1,0.38,0.084,0.576,0.8,vulnerabilidad_social
+INM-0685,9,bajo,814,11,INC-01,El Prado,Norte,incendio,5,0,1,0,0.6,0.332,0.292,0.5,
+INM-0703,9,bajo,815,11,INU-03,los andes,Ribera,inundación,3,0,1,0,0.43,0.472,0.386,0.5,vulnerabilidad_fisica
+INM-0461,7,bajo,816,11,INC-01,los andes,Suroccidente,incendio,5,1,1,0,0.38,0.197,0.577,0.5,vulnerabilidad_social
+INM-0060,10,bajo,817,10,INU-04,Siape,Centro,inundación,7,0,0,0,0.51,0.506,0.239,0.5,
+INM-0299,10,bajo,818,10,INU-05,Rebolo,Suroriente,inundación,7,0,0,0,0.53,0.393,0.317,0.5,
+INM-0423,10,bajo,819,10,INU-03,los andes,Suroriente,inundación,7,0,0,0,0.65,0.405,0.222,0.5,
+INM-0577,10,bajo,820,10,INU-03,Siape,Suroccidente,inundación,6,0,0,0,0.43,0.495,0.387,0.5,vulnerabilidad_fisica
+INM-0253,10,bajo,821,10,INU-01,San Roque,Norte,inundación,5,0,0,0,0.46,0.512,0.344,0.5,vulnerabilidad_fisica
+INM-0296,10,bajo,822,10,INU-02,Rebolo,Suroccidente,inundación,5,0,0,0,0.6,0.264,0.449,0.5,
+INM-0070,10,bajo,823,10,INC-02,San Roque,Suroccidente,incendio,4,0,0,0,0.33,0.573,0.593,0.5,vulnerabilidad_fisica + vulnerabilidad_social
+INM-0399,10,bajo,824,10,INU-07,El Prado,Suroccidente,inundación,4,0,0,0,0.33,0.203,0.575,0.8,vulnerabilidad_social
+INM-0786,10,bajo,825,10,INU-02,La Magdalena,Suroriente,inundación,4,0,0,0,0.38,0.315,0.354,0.8,
+INM-0277,10,bajo,826,10,DES-04,San Roque,Ribera,deslizamiento,3,0,0,0,0.41,0.405,0.593,0.5,vulnerabilidad_social
+INM-0328,10,bajo,827,10,INU-06,Rebolo,Ribera,inundación,3,0,0,0,0.85,0.113,0.409,0.5,amenaza
+INM-0111,10,bajo,828,10,INC-01,LasNieves,Centro,incendio,2,0,0,0,0.38,0.698,0.297,0.5,vulnerabilidad_fisica
+INM-0385,10,bajo,829,10,INU-07,Rebolo,Suroccidente,inundación,2,0,0,0,0.55,0.197,0.561,0.5,vulnerabilidad_social
+INM-0552,10,bajo,830,10,INU-06,Villa del Carmen,Suroriente,inundación,2,0,0,0,0.38,0.18,0.511,0.8,vulnerabilidad_social
+INM-0739,10,bajo,831,10,DES-04,Villa del Carmen,Norte,deslizamiento,2,0,0,0,0.75,0.146,0.407,0.5,amenaza
+INM-0105,10,bajo,832,10,INU-07,San Roque,Suroccidente,inundación,1,0,0,0,0.55,0.551,0.153,0.5,vulnerabilidad_fisica
+INM-0107,10,bajo,833,10,DES-02,los andes,Ribera,deslizamiento,1,0,0,0,0.68,0.36,0.215,0.5,amenaza
+INM-0271,8,bajo,834,10,INU-05,los andes,Centro,inundación,10,0,1,0,0.43,0.197,0.306,0.8,
+INM-0011,8,bajo,835,10,DES-04,San Roque,Norte,deslizamiento,8,0,1,0,0.33,0.236,0.357,0.8,
+INM-0815,8,bajo,836,10,INU-03,La Magdalena,Ribera,inundación,8,0,1,0,0.48,0.219,0.444,0.5,
+INM-0263,8,bajo,837,10,DES-04,Rebolo,Centro,deslizamiento,7,1,0,0,0.41,0.495,0.284,0.5,vulnerabilidad_fisica
+INM-0587,8,bajo,838,10,INC-01,LaChinita,Suroccidente,incendio,7,1,0,0,0.65,0.219,0.253,0.5,amenaza
+INM-0598,8,bajo,839,10,DES-03,LasNieves,Suroccidente,deslizamiento,7,0,1,0,0.68,0.213,0.287,0.5,
+INM-0261,8,bajo,840,10,DES-02,simón bolívar,Suroriente,deslizamiento,6,1,0,0,0.41,0.383,0.397,0.5,
+INM-0439,8,bajo,841,10,INU-05,El Prado,Suroriente,inundación,6,1,0,0,0.38,0.422,0.476,0.5,
+INM-0632,8,bajo,842,10,INU-02,El Prado,Ribera,inundación,4,1,0,0,0.38,0.377,0.472,0.5,
+INM-0301,8,bajo,843,10,INU-07,simón bolívar,Suroriente,inundación,2,0,1,0,0.33,0.405,0.639,0.5,vulnerabilidad_social
+INM-0451,9,bajo,844,9,INU-03,Villa del Carmen,Centro,inundación,8,0,0,0,0.51,0.213,0.483,0.5,
+INM-0851,9,bajo,845,9,DES-04,los andes,Norte,deslizamiento,6,0,0,0,0.48,0.219,0.593,0.5,vulnerabilidad_social
+INM-0550,9,bajo,846,9,INU-04,La Magdalena,Suroriente,inundación,5,0,0,0,0.65,0.247,0.337,0.5,
+INM-0714,9,bajo,847,9,INC-02,los andes,Norte,incendio,4,0,0,0,0.55,0.534,0.078,0.5,
+INM-0862,9,bajo,848,9,DES-01,La Magdalena,Centro,deslizamiento,4,0,0,0,0.68,0.236,0.289,0.5,
+INM-0198,9,bajo,849,9,INU-02,LasNieves,Centro,inundación,3,0,0,0,0.38,0.804,0.102,0.5,vulnerabilidad_fisica
+INM-0202,9,bajo,850,9,INU-06,LaChinita,Suroccidente,inundación,3,0,0,0,0.38,0.489,0.407,0.5,
+INM-0406,9,bajo,851,9,INC-02,Rebolo,Suroriente,incendio,3,0,0,0,0.33,0.405,0.289,0.8,
+INM-0100,9,bajo,852,9,INU-02,San Roque,Ribera,inundación,2,0,0,0,0.46,0.405,0.344,0.5,
+INM-0110,9,bajo,853,9,DES-05,Siape,Norte,deslizamiento,2,0,0,0,0.46,0.264,0.102,1.0,exposicion
+INM-0128,9,bajo,854,9,INU-02,Rebolo,Norte,inundación,2,0,0,0,0.6,0.377,0.176,0.5,
+INM-0147,9,bajo,855,9,INU-07,los andes,Norte,inundación,2,0,0,0,0.55,0.551,0.078,0.5,vulnerabilidad_fisica
+INM-0763,9,bajo,856,9,INU-07,San Roque,Centro,inundación,2,0,0,0,0.41,0.438,0.455,0.5,
+INM-0833,9,bajo,857,9,INU-07,simón bolívar,Norte,inundación,2,0,0,0,0.33,0.489,0.575,0.5,vulnerabilidad_social + vulnerabilidad_fisica
+INM-0908,9,bajo,858,9,DES-05,San Roque,Suroriente,deslizamiento,2,0,0,0,0.53,0.213,0.222,0.8,
+INM-0173,9,bajo,859,9,INU-05,simón bolívar,Centro,inundación,1,0,0,0,0.46,0.113,0.297,1.0,exposicion
+INM-0360,9,bajo,860,9,DES-03,LasNieves,Suroccidente,deslizamiento,1,0,0,0,0.38,0.348,0.222,0.8,
+INM-0710,9,bajo,861,9,DES-03,LaChinita,Suroccidente,deslizamiento,1,0,0,0,1.0,0.264,0.078,0.5,amenaza
+INM-0154,7,bajo,862,9,INC-02,Siape,Norte,incendio,7,1,0,0,0.33,0.084,0.391,1.0,exposicion
+INM-0681,7,bajo,863,9,DES-02,Siape,Suroriente,deslizamiento,7,0,0,1,0.33,0.197,0.383,0.8,
+INM-0807,7,bajo,864,9,DES-02,El Prado,Ribera,deslizamiento,7,0,1,0,0.38,0.129,0.611,0.5,vulnerabilidad_social
+INM-0308,7,bajo,865,9,INC-02,Villa del Carmen,Norte,incendio,5,1,0,0,0.33,0.203,0.683,0.5,vulnerabilidad_social
+INM-0155,7,bajo,866,9,INU-01,San Roque,Norte,inundación,3,0,0,1,0.53,0.236,0.311,0.5,
+INM-0434,7,bajo,867,9,INC-02,Villa del Carmen,Norte,incendio,3,1,0,0,0.33,0.377,0.522,0.5,
+INM-0081,8,bajo,868,8,DES-04,San Roque,Ribera,deslizamiento,5,0,0,0,0.33,0.708,0.279,0.5,vulnerabilidad_fisica
+INM-0581,8,bajo,869,8,INU-07,Rebolo,Suroccidente,inundación,5,0,0,0,0.33,0.247,0.373,0.8,
+INM-0583,8,bajo,870,8,DES-02,San Roque,Suroriente,deslizamiento,4,0,0,0,0.48,0.281,0.359,0.5,
+INM-0861,8,bajo,871,8,INU-07,LaChinita,Suroriente,inundación,4,0,0,0,0.38,0.113,0.319,1.0,exposicion
+INM-0094,8,bajo,872,8,DES-03,Rebolo,Suroccidente,deslizamiento,3,0,0,0,0.46,0.18,0.593,0.5,vulnerabilidad_social
+INM-0805,8,bajo,873,8,INU-07,Siape,Suroriente,inundación,3,0,0,0,0.33,0.54,0.359,0.5,vulnerabilidad_fisica
+INM-0098,8,bajo,874,8,INC-02,San Roque,Norte,incendio,2,0,0,0,0.33,0.698,0.176,0.5,vulnerabilidad_fisica
+INM-0765,8,bajo,875,8,DES-02,San Roque,Ribera,deslizamiento,2,0,0,0,0.33,0.573,0.344,0.5,vulnerabilidad_fisica
+INM-0899,8,bajo,876,8,INU-03,Siape,Centro,inundación,2,0,0,0,0.43,0.377,0.337,0.5,
+INM-0012,8,bajo,877,8,DES-05,El Prado,Centro,deslizamiento,1,0,0,0,0.38,0.084,0.513,0.8,vulnerabilidad_social
+INM-0562,8,bajo,878,8,INU-02,LasNieves,Ribera,inundación,1,0,0,0,0.38,0.557,0.287,0.5,vulnerabilidad_fisica
+INM-0733,8,bajo,879,8,INU-05,LaChinita,Suroccidente,inundación,1,0,0,0,0.68,0.203,0.289,0.5,amenaza
+INM-0850,8,bajo,880,8,DES-03,Villa del Carmen,Norte,deslizamiento,1,0,0,0,0.68,0.213,0.239,0.5,
+INM-0055,6,bajo,881,8,INC-01,Villa del Carmen,Suroccidente,incendio,7,0,1,0,0.6,0.113,0.322,0.5,
+INM-0201,6,bajo,882,8,INU-05,LaChinita,Centro,inundación,5,0,1,0,0.38,0.146,0.545,0.5,vulnerabilidad_social
+INM-0256,6,bajo,883,8,INU-04,San Roque,Suroccidente,inundación,3,1,0,0,0.43,0.084,0.311,0.8,
+INM-0559,6,bajo,884,8,INC-01,La Magdalena,Norte,incendio,3,1,0,0,0.38,0.213,0.472,0.5,vulnerabilidad_social
+INM-0392,7,bajo,885,7,INC-02,La Magdalena,Norte,incendio,6,0,0,0,0.8,0.084,0.269,0.5,amenaza
+INM-0114,7,bajo,886,7,INU-02,simón bolívar,Suroccidente,inundación,5,0,0,0,0.46,0.247,0.338,0.5,
+INM-0863,7,bajo,887,7,DES-02,LasNieves,Norte,deslizamiento,4,0,0,0,0.46,0.383,0.176,0.5,
+INM-0215,7,bajo,888,7,INU-05,Rebolo,Suroccidente,inundación,3,0,0,0,0.46,0.129,0.561,0.5,vulnerabilidad_social
+INM-0560,7,bajo,889,7,INC-02,los andes,Norte,incendio,3,0,0,0,0.33,0.551,0.265,0.5,
+INM-0621,7,bajo,890,7,INU-05,los andes,Ribera,inundación,3,0,0,0,0.85,0.129,0.078,0.8,amenaza
+INM-0467,7,bajo,891,7,INU-05,LaChinita,Suroccidente,inundación,2,0,0,0,0.38,0.512,0.215,0.5,vulnerabilidad_fisica
+INM-0893,5,bajo,892,7,DES-04,Siape,Suroriente,deslizamiento,5,1,0,0,0.41,0.084,0.217,0.8,
+INM-0330,5,bajo,893,7,DES-01,Rebolo,Centro,deslizamiento,3,1,0,0,0.53,0.113,0.311,0.5,
+INM-0151,6,bajo,894,6,DES-04,La Magdalena,Suroriente,deslizamiento,5,0,0,0,0.41,0.399,0.215,0.5,
+INM-0729,6,bajo,895,6,INU-01,simón bolívar,Ribera,inundación,5,0,0,0,0.46,0.084,0.287,0.8,
+INM-0453,6,bajo,896,6,INU-05,simón bolívar,Norte,inundación,4,0,0,0,0.38,0.36,0.261,0.5,
+INM-0237,6,bajo,897,6,INC-01,Rebolo,Norte,incendio,3,0,0,0,0.38,0.197,0.215,0.8,
+INM-0449,6,bajo,898,6,INU-01,San Roque,Norte,inundación,3,0,0,0,0.38,0.219,0.102,1.0,exposicion
+INM-0588,6,bajo,899,6,INC-02,los andes,Centro,incendio,3,0,0,0,0.33,0.36,0.102,0.8,
+INM-0169,6,bajo,900,6,INU-01,Rebolo,Ribera,inundación,2,0,0,0,0.38,0.203,0.513,0.5,vulnerabilidad_social
+INM-0244,6,bajo,901,6,INU-06,El Prado,Suroccidente,inundación,2,0,0,0,0.68,0.129,0.225,0.5,amenaza
+INM-0334,5,bajo,902,5,DES-05,LaChinita,Norte,deslizamiento,7,0,0,0,0.38,0.247,0.28,0.5,
+INM-0405,5,bajo,903,5,INC-01,San Roque,Suroriente,incendio,6,0,0,0,0.65,0.219,0.102,0.5,amenaza
+INM-0711,5,bajo,904,5,DES-04,simón bolívar,Centro,deslizamiento,5,0,0,0,0.48,0.084,0.373,0.5,
+INM-0101,5,bajo,905,5,INU-03,LasNieves,Suroccidente,inundación,3,0,0,0,0.65,0.113,0.222,0.5,
+INM-0275,5,bajo,906,5,DES-02,LaChinita,Ribera,deslizamiento,2,0,0,0,0.48,0.068,0.406,0.5,
+INM-0398,4,bajo,907,4,INU-06,El Prado,Ribera,inundación,5,0,0,0,0.38,0.197,0.239,0.5,
+INM-0903,4,bajo,908,4,INU-07,LasNieves,Centro,inundación,5,0,0,0,0.55,0.146,0.184,0.5,
+INM-0381,4,bajo,909,4,INU-03,LaChinita,Ribera,inundación,4,0,0,0,0.43,0.129,0.078,0.8,
+INM-0756,4,bajo,910,4,INC-02,Siape,Centro,incendio,2,0,0,0,0.55,0.084,0.102,0.8,

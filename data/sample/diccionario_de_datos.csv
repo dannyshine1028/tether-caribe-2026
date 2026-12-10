@@ -1,0 +1,8 @@
+archivo,campo,descripcion
+inmuebles.csv,id_inmueble,Identificador del inmueble
+inmuebles.csv,nivel_amenaza,Amenaza del sitio (NO es el riesgo)
+inmuebles.csv,latitud/longitud,Coordenadas WGS84
+hogares.csv,id_inmueble,FK a inmuebles.id_inmueble
+hogares.csv,acepta_notificaciones,Solo enviar mensajes si es True
+zonas_amenaza.geojson,zona_id,Une con inmuebles.zona_id
+eventos_historicos.csv,zona_id,Historial de emergencias por zona

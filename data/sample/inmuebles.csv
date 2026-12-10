@@ -1,0 +1,916 @@
+id_inmueble,direccion,barrio,localidad,zona_id,tipo_amenaza,nivel_amenaza,latitud,longitud,distancia_cauce_m,pendiente_grados,material,estado_estructural,num_pisos,ocupacion,eventos_previos,personas,hogares
+INM-0001,Calle 51 # 51-52,la magdalena,Suroccidente,INU-01,inundación,media,10.96224,-74.777355,225,0,madera,bueno,1,temporal,0,3,2
+INM-0002,Calle 73 # 20-69,El Prado,Ribera,INU-02,inundación,baja,10.971737,-74.766634,33,1,madera,ruinoso,1,mixta,0,4,1
+INM-0003,Calle 15 # 63-60,REBOLO,Norte,INU-03,inundación,media,10.995134,-74.760769,63,2,bahareque,malo,3,temporal,0,2,1
+INM-0004,Calle 68 # 47-19,Simón Bolívar,Centro,INU-04,inundación,media,10.974698,-74.795631,66,4,concreto,malo,1,temporal,1,2,1
+INM-0005,Calle 82 # 29-79,San Roque,Suroriente,INU-05,inundación,media,10.989509,-74.806555,136,3,concreto,ruinoso,2,mixta,0,5,2
+INM-0006,Calle 25 # 89-78,las nieves,Norte,INU-06,inundación,baja,10.992579,-74.842795,198,5,bahareque,regular,1,permanente,0,4,2
+INM-0007,Calle 1 # 62-84,los andes,Suroccidente,INU-07,inundación,baja,10.964559,-74.817202,81,6,zinc,regular,2,permanente,0,3,1
+INM-0008,Calle 60 # 52-96,Villa del Carmen,Suroriente,DES-01,deslizamiento,alta,10.961087,-74.846133,,14,bahareque,regular,3,temporal,1,11,2
+INM-0009,Calle 85 # 45-20,SIAPE,Centro,DES-02,deslizamiento,alta,10.936994,-74.855388,,10,bahareque,bueno,3,mixta,2,6,1
+INM-0010,Calle 4 # 33-28,simón bolívar,Centro,DES-03,deslizamiento,alta,10.948916,-74.808067,,34,concreto,malo,2,mixta,0,1,1
+INM-0011,Calle 59 # 85-75,SanRoque,Norte,DES-04,deslizamiento,baja,10.927801,-74.805246,,14,concreto,regular,3,mixta,0,8,2
+INM-0012,Calle 20 # 23-19,ElPrado,Centro,DES-05,deslizamiento,baja,10.914187,-74.788683,,13,concreto,bueno,2,mixta,0,1,1
+INM-0013,Calle 72 # 8-32,rebolo,Ribera,INC-01,incendio,alta,10.949889,-74.785373,,1,concreto,ruinoso,3,permanente,1,3,1
+INM-0014,Calle 65 # 78-66,Los Andes,Ribera,INC-02,incendio,media,10.950283,-74.762727,,8,concreto,ruinoso,3,permanente,0,2,1
+INM-0015,Calle 72 # 26-58,Las Nieves,Norte,INU-01,inundación,alta,10.963012,-74.776678,220,190,bloque,bueno,3,permanente,0,7,3
+INM-0016,Calle 20 # 92-83,Rebolo ,Suroriente,INU-02,inundación,media,-74.764132,10.970718,90,7,madera,bueno,2,temporal,0,2,1
+INM-0017,Calle 66 # 52-44,villa del carmen,Suroriente,INU-03,inundación,media,10.997698,-74.762174,183,1,zinc,malo,1,temporal,0,3,1
+INM-0018,Calle 67 # 80-38,SanRoque,Suroccidente,INU-04,inundación,alta,10.972685,-74.800614,137,1,bahareque,malo,2,permanente,2,3,1
+INM-0019,Calle 87 # 34-52,Villa del Carmen,Centro,INU-05,inundación,baja,10.9867,-74.806788,273,5,bahareque,malo,1,mixta,0,2,1
+INM-0020,Calle 82 # 12-34,El Prado,Centro,INU-06,inundación,alta,10.999517,-74.8429,54,4,bahareque,ruinoso,1,temporal,3,2,1
+INM-0021,Calle 17 # 6-68,LosAndes,Suroriente,INU-07,inundación,alta,10.9652,-74.812874,102,4,bahareque,regular,1,temporal,0,5,1
+INM-0022,Calle 65 # 87-23,siape,Ribera,DES-01,deslizamiento,alta,10.960249,-74.844941,,18,bahareque,bueno,1,mixta,0,8,2
+INM-0023,Calle 58 # 14-85,Simon Bolívar,Norte,DES-02,deslizamiento,baja,10.943649,-74.858511,,36,ladrillo,malo,3,permanente,3,4,1
+INM-0024,Calle 52 # 45-7,La Chinita,Suroccidente,DES-03,deslizamiento,alta,10.948187,-74.808461,,30,zinc,malo,2,permanente,0,4,1
+INM-0025,Calle 86 # 37-77,La Magdalena,Ribera,DES-04,deslizamiento,alta,10.932074,-74.810537,,24,madera,regular,2,temporal,0,10,2
+INM-0026,Calle 42 # 32-5,la magdalena,Suroriente,DES-05,deslizamiento,media,10.913579,-74.787225,,15,bahareque,malo,2,permanente,0,1,1
+INM-0027,Calle 1 # 12-34,La Magdalena,Suroriente,INC-01,incendio,media,10.949467,-74.791206,,0,ladrillo,bueno,2,temporal,0,6,2
+INM-0028,Calle 85 # 92-77,la chinita,Ribera,INC-02,incendio,baja,10.943659,-74.757583,,7,madera,malo,3,mixta,0,2,1
+INM-0029,Calle 81 # 55-94,LaMagdalena,Centro,INU-01,inundación,alta,10.95635,-74.777747,288,8,concreto,bueno,3,mixta,1,3,2
+INM-0030,Calle 11 # 4-6,Simon Bolivar,Ribera,INU-02,inundación,alta,10.974706,-74.757599,212,7,concreto,bueno,3,permanente,0,7,2
+INM-0031,Calle 59 # 9-96,El Prado ,Centro,INU-03,inundación,alta,10.9978,-74.759518,289,1,zinc,ruinoso,2,permanente,1,9,2
+INM-0032,Calle 95 # 84-59,Simon Bolívar,Norte,INU-04,inundación,alta,10.97104,-74.79323,265,4,bahareque,regular,1,mixta,0,2,1
+INM-0033,Calle 80 # 73-18,Las Nieves,Norte,INU-05,inundación,alta,10.987279,-74.806914,268,4,zinc,bueno,3,permanente,0,9,2
+INM-0034,Calle 60 # 60-99,Siape,Centro,INU-06,inundación,alta,10.994682,-74.840424,179,1,ladrillo,bueno,2,temporal,0,3,1
+INM-0035,Calle 50 # 27-27,Las Nieves,Centro,INU-07,inundación,alta,10.96591,-74.812082,92,8,bloque,malo,1,mixta,1,4,1
+INM-0036,Calle 30 # 64-63,san roque,Suroccidente,DES-01,deslizamiento,alta,10.96007,-74.838131,,10,ladrillo,ruinoso,2,temporal,1,5,2
+INM-0037,Calle 43 # 1-42,Rebolo ,Norte,DES-02,deslizamiento,alta,10.939154,-74.859892,,40,madera,bueno,3,temporal,0,2,1
+INM-0038,Calle 10 # 47-55,los andes,Suroccidente,DES-03,deslizamiento,media,10.945965,-74.812882,,13,bahareque,malo,3,permanente,0,4,1
+INM-0039,Calle 99 # 48-55,Simón Bolívar,Norte,DES-04,deslizamiento,baja,10.928878,-74.809236,,27,madera,bueno,1,mixta,0,4,1
+INM-0040,Calle 63 # 7-71,Las Nieves,Suroriente,DES-05,deslizamiento,media,10.915585,-74.789128,,23,bloque,malo,2,temporal,1,9,4
+INM-0041,Calle 39 # 62-72,Simon Bolívar,Suroccidente,INC-01,incendio,alta,10.953256,-74.790614,,2,bahareque,regular,3,temporal,0,11,3
+INM-0042,Calle 55 # 18-71,Siape,Suroriente,INC-02,incendio,alta,10.946607,-74.763831,,2,bloque,bueno,2,permanente,0,5,1
+INM-0043,Calle 96 # 53-50,ElPrado,Centro,INU-01,inundación,alta,10.962475,-74.784079,212,4,bloque,bueno,2,temporal,0,5,1
+INM-0044,Calle 81 # 28-12,la magdalena,Suroriente,INU-02,inundación,media,10.971898,-74.760292,224,7,ladrillo,malo,1,permanente,0,1,1
+INM-0045,Calle 76 # 63-1,Siape,Norte,INU-03,inundación,baja,10.998031,-74.755454,259,7,madera,bueno,1,permanente,0,3,1
+INM-0046,Calle 11 # 71-6,Siape,Suroriente,INU-04,inundación,alta,10.976937,-74.799705,39,4,madera,malo,3,mixta,0,5,2
+INM-0047,Calle 68 # 75-25,las nieves,Ribera,INU-05,inundación,alta,10.991359,-74.813351,20,0,concreto,malo,2,temporal,2,4,1
+INM-0048,Calle 68 # 31-71,Siape,Suroccidente,INU-06,inundación,media,10.997512,-74.836751,177,0,bahareque,regular,2,mixta,0,5,1
+INM-0049,Calle 48 # 30-64,Villa del Carmen,Ribera,INU-07,inundación,baja,10.962506,-74.81975,235,5,zinc,ruinoso,1,permanente,1,2,1
+INM-0050,Calle 64 # 26-40,Simon Bolivar,Suroriente,DES-01,deslizamiento,media,10.961913,-74.841951,,17,bloque,malo,1,mixta,0,12,3
+INM-0051,Calle 86 # 8-77,Villa del Carmen,Norte,DES-02,deslizamiento,alta,10.937323,-74.86142,,16,bahareque,regular,2,permanente,1,4,1
+INM-0052,Calle 94 # 15-11,San Roque,Ribera,DES-03,deslizamiento,alta,10.946918,-74.812288,,15,zinc,ruinoso,1,temporal,0,5,2
+INM-0053,Calle 57 # 22-14,San Roque,Suroccidente,DES-04,deslizamiento,media,10.929781,-74.810607,,12,bloque,ruinoso,1,mixta,2,2,1
+INM-0054,Calle 56 # 12-7,LasNieves,Norte,DES-05,deslizamiento,alta,10.912325,-74.786948,,21,concreto,ruinoso,1,temporal,0,5,1
+INM-0055,Calle 32 # 81-99,villa del carmen,Suroccidente,INC-01,incendio,media,10.952621,-74.792913,,0,ladrillo,bueno,1,temporal,0,7,1
+INM-0056,Calle 35 # 43-79,San Roque,Ribera,INC-02,incendio,baja,10.943486,-74.761103,,5,bloque,malo,1,mixta,1,2,1
+INM-0057,Calle 4 # 30-14,REBOLO,Norte,INU-01,inundación,media,10.963332,-74.77976,148,6,ladrillo,regular,2,permanente,0,3,1
+INM-0058,Calle 78 # 31-42,la chinita,Norte,INU-02,inundación,media,10.976465,-74.764126,60,8,madera,ruinoso,1,permanente,0,6,2
+INM-0059,Calle 42 # 21-55,La Magdalena,Suroccidente,INU-03,inundación,media,10.997552,-74.759594,63,3,bahareque,ruinoso,2,mixta,2,3,1
+INM-0060,Calle 80 # 87-31,SIAPE,Centro,INU-04,inundación,baja,10.970547,-74.799465,82,4,bloque,malo,3,temporal,0,7,1
+INM-0061,Calle 24 # 32-31,Simon Bolivar,Ribera,INU-05,inundación,baja,10.991152,-74.812354,116,5,bahareque,ruinoso,2,permanente,0,3,1
+INM-0062,Calle 5 # 14-1,siape,Suroriente,INU-06,inundación,media,10.994206,-74.837505,211,0,bloque,regular,1,permanente,0,2,1
+INM-0063,Calle 48 # 66-23,REBOLO,Centro,INU-07,inundación,media,10.969641,-74.816196,23,1,zinc,malo,1,permanente,0,5,3
+INM-0064,Calle 5 # 77-94,LasNieves,Suroriente,DES-01,deslizamiento,alta,10.957131,-74.84496,,36,bloque,ruinoso,3,temporal,0,2,1
+INM-0065,Calle 71 # 62-9,siape,Suroccidente,DES-02,deslizamiento,media,10.938322,-74.861619,,31,concreto,regular,3,mixta,0,6,1
+INM-0066,Calle 37 # 86-40,villa del carmen,Suroccidente,DES-03,deslizamiento,media,10.946755,-74.80983,,33,concreto,malo,2,temporal,0,3,1
+INM-0067,Calle 51 # 94-52,Simon Bolivar,Suroccidente,DES-04,deslizamiento,media,10.932885,-74.806324,,38,madera,ruinoso,1,permanente,0,5,2
+INM-0068,Calle 17 # 2-7,LaChinita,Suroriente,DES-05,deslizamiento,baja,10.917729,-74.785905,,35,ladrillo,bueno,3,mixta,2,1,1
+INM-0069,Calle 37 # 21-67,San Roque,Suroccidente,INC-01,incendio,alta,10.951343,-74.791499,,6,ladrillo,regular,2,permanente,1,4,1
+INM-0070,Calle 7 # 78-82,san roque,Suroccidente,INC-02,incendio,baja,10.943331,-74.758031,,2,zinc,regular,3,temporal,0,4,1
+INM-0071,Calle 28 # 6-52,LosAndes,Suroriente,INU-01,inundación,media,10.957569,-74.78137,203,1,madera,regular,3,permanente,0,3,1
+INM-0072,Calle 86 # 42-16,ElPrado,Centro,INU-02,inundación,media,10.973515,-74.759585,176,6,bloque,regular,2,temporal,0,6,2
+INM-0073,Calle 1 # 80-63,ElPrado,Suroriente,INU-03,inundación,media,10.995929,-74.760027,254,2,ladrillo,ruinoso,1,permanente,0,4,1
+INM-0074,Calle 65 # 66-85,Siape,Suroccidente,INU-04,inundación,baja,10.972606,-74.799877,86,1,zinc,malo,3,mixta,0,12,3
+INM-0075,Calle 4 # 9-79,LaChinita,Suroccidente,INU-05,inundación,alta,10.991264,-74.805397,87,7,bloque,regular,3,mixta,2,3,1
+INM-0076,Calle 21 # 42-79,las nieves,Norte,INU-06,inundación,alta,10.992879,-74.84208,150,8,ladrillo,regular,3,temporal,0,6,2
+INM-0077,Calle 24 # 52-21,simón bolívar,Ribera,INU-07,inundación,media,10.963757,-74.818306,106,4,bahareque,bueno,3,temporal,2,4,1
+INM-0078,Calle 33 # 69-81,REBOLO,Ribera,DES-01,deslizamiento,media,10.959624,-74.841785,,22,bloque,regular,2,temporal,1,3,1
+INM-0079,Calle 38 # 67-33,EL PRADO,Centro,DES-02,deslizamiento,baja,10.939363,-74.861886,,38,bloque,bueno,3,permanente,0,4,1
+INM-0080,Calle 66 # 47-7,Villa del Carmen,Norte,DES-03,deslizamiento,alta,10.947773,-74.810528,,29,zinc,bueno,1,permanente,0,1,1
+INM-0081,Calle 69 # 29-53,SanRoque,Ribera,DES-04,deslizamiento,baja,10.929592,-74.813282,,14,madera,malo,3,temporal,0,5,2
+INM-0082,Calle 58 # 13-9,LaChinita,Suroriente,DES-05,deslizamiento,baja,10.910779,-74.782499,,35,bloque,ruinoso,2,permanente,0,5,1
+INM-0083,Calle 83 # 75-57,LosAndes,Centro,INC-01,incendio,baja,10.952012,-74.784289,,7,madera,regular,1,permanente,0,2,1
+INM-0084,Calle 8 # 14-2,LaChinita,Centro,INC-02,incendio,baja,10.943185,-74.765303,,3,madera,ruinoso,1,mixta,0,4,1
+INM-0085,Calle 23 # 66-40,Los Andes,Ribera,INU-01,inundación,baja,10.960056,-74.779684,44,7,zinc,bueno,2,temporal,1,1,1
+INM-0086,Calle 23 # 29-14,siape,Suroriente,INU-02,inundación,baja,10.972739,-74.759742,39,1,bloque,malo,3,permanente,0,4,1
+INM-0087,Calle 34 # 38-83,La Magdalena,Suroccidente,INU-03,inundación,baja,10.996785,-74.76005,27,2,bloque,regular,3,permanente,2,4,1
+INM-0088,Calle 43 # 77-31,villa del carmen,Centro,INU-04,inundación,media,10.975131,-74.797526,261,8,zinc,bueno,1,temporal,2,5,2
+INM-0089,Calle 51 # 80-75,Simón Bolívar,Centro,INU-05,inundación,alta,10.987118,-74.805498,94,0,bahareque,bueno,1,mixta,2,3,1
+INM-0090,Calle 4 # 6-18,El Prado,Suroccidente,INU-06,inundación,baja,10.995114,-74.844171,43,1,concreto,malo,1,mixta,1,5,1
+INM-0091,Calle 14 # 32-27,Villa del Carmen,Suroccidente,INU-07,inundación,alta,10.962385,-74.81335,37,1,zinc,malo,2,permanente,0,4,1
+INM-0092,Calle 41 # 44-55,las nieves,Suroccidente,DES-01,deslizamiento,media,10.962336,-74.840537,,18,bloque,bueno,3,temporal,2,2,1
+INM-0093,Calle 37 # 80-96,Siape,Norte,DES-02,deslizamiento,alta,10.941978,-74.857633,,23,concreto,bueno,2,temporal,1,4,2
+INM-0094,Calle 74 # 37-22,REBOLO,Suroccidente,DES-03,deslizamiento,baja,10.949748,-74.814618,,16,bloque,bueno,1,temporal,0,3,1
+INM-0095,Calle 64 # 76-45,LaChinita,Ribera,DES-04,deslizamiento,baja,10.930684,-74.806378,,40,madera,malo,1,mixta,0,15,3
+INM-0096,Calle 63 # 90-72,Rebolo,Ribera,DES-05,deslizamiento,media,10.911992,-74.781127,,13,ladrillo,ruinoso,3,permanente,0,4,1
+INM-0097,Calle 34 # 55-70,LasNieves,Suroriente,INC-01,incendio,media,10.950612,-74.789497,,3,ladrillo,regular,3,mixta,1,3,1
+INM-0098,Calle 75 # 42-67,San Roque,Norte,INC-02,incendio,baja,10.949007,-74.760696,,8,zinc,malo,1,temporal,0,2,1
+INM-0099,Calle 43 # 60-83,LaChinita,Suroriente,INU-01,inundación,baja,10.962187,-74.780308,118,4,bloque,regular,3,permanente,2,8,2
+INM-0100,Calle 21 # 31-42,San Roque,Ribera,INU-02,inundación,baja,10.974802,-74.76113,72,2,zinc,bueno,1,temporal,0,2,1
+INM-0101,Calle 56 # 36-26,Las Nieves,Suroccidente,INU-03,inundación,media,10.993542,-74.76139,125,6,ladrillo,bueno,1,temporal,1,3,1
+INM-0102,Calle 60 # 3-19,las nieves,Centro,INU-04,inundación,baja,10.972654,-74.79857,227,0,zinc,regular,2,mixta,0,4,1
+INM-0103,Calle 86 # 93-84,Simon Bolivar,Suroriente,INU-05,inundación,baja,10.991241,-74.810134,83,7,ladrillo,malo,2,mixta,1,9,2
+INM-0104,Calle 92 # 92-81,Villa del Carmen,Ribera,INU-06,inundación,media,10.999513,-74.843165,267,7,bahareque,ruinoso,3,mixta,0,4,1
+INM-0105,Calle 2 # 50-63,San Roque,Suroccidente,INU-07,inundación,media,10.968841,-74.813083,298,3,madera,regular,3,temporal,0,1,1
+INM-0106,Calle 66 # 3-82,siape,Centro,DES-01,deslizamiento,media,10.960596,-74.84159,,23,zinc,ruinoso,1,mixta,0,6,1
+INM-0107,Calle 46 # 82-8,los andes,Ribera,DES-02,deslizamiento,media,10.939935,-74.854326,,22,bahareque,bueno,1,temporal,2,1,1
+INM-0108,Calle 34 # 14-29,los andes,Norte,DES-03,deslizamiento,baja,10.950474,-74.810035,,17,ladrillo,ruinoso,1,permanente,0,6,2
+INM-0109,Calle 61 # 83-72,Simon Bolivar,Suroriente,DES-04,deslizamiento,media,10.932965,-74.80625,,31,zinc,ruinoso,2,temporal,1,7,2
+INM-0110,Calle 46 # 30-35,SIAPE,Norte,DES-05,deslizamiento,baja,10.915863,-74.782715,,18,ladrillo,regular,2,permanente,1,2,1
+INM-0111,Calle 42 # 62-63,las nieves,Centro,INC-01,incendio,baja,10.951837,-74.789636,,1,zinc,malo,1,temporal,1,2,1
+INM-0112,Calle 18 # 68-45,SanRoque,Centro,INC-02,incendio,alta,10.94344,-74.75888,,0,madera,bueno,3,temporal,0,4,1
+INM-0113,Calle 24 # 58-45,Simon Bolivar,Suroriente,INU-01,inundación,media,10.956812,-74.784673,293,2,concreto,bueno,3,mixta,1,4,1
+INM-0114,Calle 68 # 11-95,Simon Bolívar,Suroccidente,INU-02,inundación,baja,10.975727,-74.765186,80,4,ladrillo,regular,1,temporal,0,5,2
+INM-0115,Calle 90 # 63-32,la chinita,Suroriente,INU-03,inundación,baja,10.992823,-74.75974,23,2,bloque,ruinoso,3,mixta,0,6,1
+INM-0116,Calle 54 # 87-10,Villa del Carmen,Ribera,INU-04,inundación,baja,10.971536,-74.796137,34,0,concreto,bueno,3,mixta,2,4,1
+INM-0117,Calle 62 # 63-97,La Magdalena,Suroccidente,INU-05,inundación,alta,10.987891,-74.804529,232,2,bloque,bueno,3,temporal,0,7,2
+INM-0118,Calle 37 # 56-44,Simon Bolívar,Ribera,INU-06,inundación,baja,10.998583,-74.840048,46,4,bloque,malo,2,temporal,0,7,2
+INM-0119,Calle 27 # 84-64,San Roque,Ribera,INU-07,inundación,alta,10.969732,-74.813299,182,4,madera,bueno,1,temporal,1,3,1
+INM-0120,Calle 52 # 39-14,El Prado,Suroccidente,DES-01,deslizamiento,alta,10.963085,-74.841546,,36,ladrillo,bueno,3,mixta,0,3,2
+INM-0121,Calle 88 # 11-28,Los Andes,Norte,DES-02,deslizamiento,baja,10.940758,-74.857385,,34,madera,bueno,3,permanente,1,6,2
+INM-0122,Calle 48 # 18-40,El Prado ,Ribera,DES-03,deslizamiento,media,10.948818,-74.815778,,15,ladrillo,bueno,2,permanente,0,9,2
+INM-0123,Calle 64 # 73-67,El Prado,Suroccidente,DES-04,deslizamiento,media,10.931886,-74.805007,,28,zinc,ruinoso,2,permanente,0,4,1
+INM-0124,Calle 61 # 99-53,LaChinita,Suroccidente,DES-05,deslizamiento,alta,10.913763,-74.784594,,30,ladrillo,regular,1,mixta,0,3,1
+INM-0125,Calle 12 # 28-16,rebolo,Norte,INC-01,incendio,alta,10.945484,-74.786378,,4,zinc,regular,2,mixta,1,2,1
+INM-0126,Calle 94 # 98-11,la chinita,Centro,INC-02,incendio,baja,10.950366,-74.763501,,7,ladrillo,malo,1,mixta,0,11,2
+INM-0127,Calle 11 # 50-40,los andes,Centro,INU-01,inundación,alta,10.956484,-74.777267,269,0,bloque,malo,3,mixta,0,3,2
+INM-0128,Calle 47 # 83-21,REBOLO,Norte,INU-02,inundación,media,10.974432,-74.76571,251,4,concreto,malo,2,temporal,0,2,1
+INM-0129,Calle 43 # 78-93,Los Andes,Suroriente,INU-03,inundación,baja,11.000147,-74.757378,178,6,madera,ruinoso,2,mixta,0,2,1
+INM-0130,Calle 37 # 89-1,siape,Ribera,INU-04,inundación,media,10.975333,-74.798451,236,2,concreto,bueno,2,permanente,1,3,1
+INM-0131,Calle 71 # 88-64,las nieves,Centro,INU-05,inundación,alta,10.992185,-74.808627,296,8,ladrillo,ruinoso,1,mixta,2,3,1
+INM-0132,Calle 60 # 91-27,villa del carmen,Centro,INU-06,inundación,alta,10.994227,-74.83952,217,190,concreto,bueno,3,temporal,1,6,1
+INM-0133,Calle 67 # 42-62,LasNieves,Centro,INU-07,inundación,alta,10.96372,-74.816232,116,3,madera,bueno,1,mixta,0,3,2
+INM-0134,Calle 20 # 32-6,la magdalena,Ribera,DES-01,deslizamiento,alta,10.960623,-74.843411,,21,zinc,ruinoso,1,permanente,0,1,1
+INM-0135,Calle 3 # 13-5,Los Andes,Centro,DES-02,deslizamiento,media,10.936067,-74.860848,,28,concreto,regular,2,temporal,0,3,2
+INM-0136,Calle 17 # 33-5,los andes,Suroriente,DES-03,deslizamiento,alta,10.953017,-74.809111,,22,bahareque,bueno,1,permanente,0,4,1
+INM-0137,Calle 77 # 82-51,Rebolo,Suroccidente,DES-04,deslizamiento,media,10.933717,-74.809763,,20,concreto,regular,3,permanente,2,2,1
+INM-0138,Calle 21 # 48-31,SIAPE,Suroriente,DES-05,deslizamiento,alta,10.916024,-74.786583,,11,bloque,malo,1,mixta,2,4,1
+INM-0139,Calle 91 # 95-83,la magdalena,Suroccidente,INC-01,incendio,alta,10.952143,-74.792746,,2,bloque,bueno,1,mixta,1,2,1
+INM-0140,Calle 61 # 42-48,Rebolo ,Norte,INC-02,incendio,alta,10.947702,-74.762747,,5,ladrillo,ruinoso,1,temporal,0,5,1
+INM-0141,Calle 60 # 92-25,El Prado,Suroriente,INU-01,inundación,alta,10.957145,-74.779324,59,5,zinc,regular,2,permanente,2,3,2
+INM-0142,Calle 58 # 44-42,rebolo,Norte,INU-02,inundación,alta,10.972097,-74.766942,207,2,bloque,regular,3,permanente,0,12,3
+INM-0143,Calle 20 # 35-54,siape,Suroriente,INU-03,inundación,alta,10.995966,-74.755518,33,4,concreto,malo,2,permanente,0,4,1
+INM-0144,Calle 15 # 20-66,Siape,Suroriente,INU-04,inundación,baja,10.970035,-74.796233,264,4,bahareque,malo,1,temporal,0,4,2
+INM-0145,Calle 13 # 50-38,Simon Bolívar,Suroriente,INU-05,inundación,alta,10.98734,-74.811959,170,2,zinc,bueno,2,mixta,0,10,2
+INM-0146,Calle 37 # 24-47,la magdalena,Suroccidente,INU-06,inundación,media,10.993476,-74.84557,131,4,concreto,regular,1,permanente,0,3,1
+INM-0147,Calle 11 # 12-78,LosAndes,Norte,INU-07,inundación,media,10.963701,-74.820272,109,3,madera,regular,3,temporal,0,2,1
+INM-0148,Calle 93 # 8-67,villa del carmen,Ribera,DES-01,deslizamiento,media,10.956526,-74.839673,,36,zinc,ruinoso,1,permanente,0,2,1
+INM-0149,Calle 32 # 24-73,las nieves,Suroccidente,DES-02,deslizamiento,alta,10.941928,-74.86232,,32,bloque,bueno,2,mixta,2,1,1
+INM-0150,Calle 92 # 32-42,SanRoque,Norte,DES-03,deslizamiento,baja,10.953195,-74.816071,,34,bahareque,malo,1,mixta,0,5,1
+INM-0151,Calle 18 # 3-32,La Magdalena,Suroriente,DES-04,deslizamiento,baja,10.930859,-74.809041,,15,madera,bueno,2,temporal,0,5,1
+INM-0152,Calle 34 # 3-77,Simon Bolívar,Centro,DES-05,deslizamiento,alta,10.918309,-74.790319,,32,ladrillo,bueno,2,permanente,1,6,2
+INM-0153,Calle 75 # 65-98,siape,Suroccidente,INC-01,incendio,alta,10.945807,-74.791986,,1,ladrillo,regular,3,mixta,0,3,1
+INM-0154,Calle 96 # 51-22,Siape,Norte,INC-02,incendio,baja,10.9448,-74.760472,,6,concreto,bueno,2,permanente,1,7,2
+INM-0155,Calle 92 # 56-73,san roque,Norte,INU-01,inundación,baja,10.958708,-74.783696,47,5,concreto,regular,3,temporal,0,3,1
+INM-0156,Calle 14 # 68-24,San Roque,Ribera,INU-02,inundación,media,10.972394,-74.760832,122,8,zinc,bueno,1,permanente,0,2,1
+INM-0157,Calle 82 # 6-6,Siape,Centro,INU-03,inundación,media,10.995532,-74.754436,159,8,bahareque,bueno,2,permanente,0,6,1
+INM-0158,Calle 15 # 40-45,LasNieves,Suroriente,INU-04,inundación,alta,10.972631,-74.791286,50,8,bloque,bueno,2,mixta,0,6,2
+INM-0159,Calle 38 # 53-74,la chinita,Ribera,INU-05,inundación,alta,10.986435,-74.813107,64,8,bloque,ruinoso,3,mixta,0,3,1
+INM-0160,Calle 59 # 71-39,SanRoque,Norte,INU-06,inundación,media,10.997558,-74.843577,178,0,madera,malo,1,permanente,0,1,1
+INM-0161,Calle 46 # 21-31,EL PRADO,Centro,INU-07,inundación,media,10.964923,-74.816171,271,4,bloque,regular,2,permanente,1,4,1
+INM-0162,Calle 57 # 85-8,SanRoque,Norte,DES-01,deslizamiento,media,10.957269,-74.846332,,21,zinc,bueno,3,permanente,3,4,1
+INM-0163,Calle 44 # 86-46,Villa del Carmen,Suroriente,DES-02,deslizamiento,baja,10.941246,-74.854314,,29,bloque,bueno,3,mixta,2,3,1
+INM-0164,Calle 53 # 14-1,la chinita,Centro,DES-03,deslizamiento,baja,10.95341,-74.814097,,13,ladrillo,ruinoso,3,permanente,0,7,2
+INM-0165,Calle 15 # 49-58,LosAndes,Norte,DES-04,deslizamiento,media,10.933022,-74.805618,,33,bloque,malo,2,temporal,0,3,1
+INM-0166,Calle 96 # 64-49,ElPrado,Ribera,DES-05,deslizamiento,alta,10.915429,-74.784032,,27,bloque,regular,2,mixta,0,6,2
+INM-0167,Calle 42 # 78-32,san roque,Suroriente,INC-01,incendio,media,10.947301,-74.785,,0,bahareque,bueno,2,mixta,1,4,1
+INM-0168,Calle 69 # 80-56,LasNieves,Centro,INC-02,incendio,baja,10.945382,-74.761795,,6,ladrillo,ruinoso,2,permanente,0,4,1
+INM-0169,Calle 68 # 30-13,REBOLO,Ribera,INU-01,inundación,baja,10.958809,-74.776621,225,8,concreto,regular,1,temporal,0,2,1
+INM-0170,Calle 44 # 89-68,LosAndes,Suroccidente,INU-02,inundación,alta,10.972538,-74.760913,205,5,bloque,bueno,2,mixta,0,1,1
+INM-0171,Calle 66 # 54-81,San Roque,Centro,INU-03,inundación,media,10.997603,-74.761462,281,3,concreto,regular,2,permanente,0,2,1
+INM-0172,Calle 81 # 82-93,Los Andes,Norte,INU-04,inundación,alta,10.973681,-74.799728,21,4,zinc,bueno,2,temporal,1,4,1
+INM-0173,Calle 23 # 64-99,simón bolívar,Centro,INU-05,inundación,baja,10.989937,-74.807665,93,3,ladrillo,bueno,1,permanente,0,1,1
+INM-0174,Calle 22 # 67-63,REBOLO,Centro,INU-06,inundación,media,10.996431,-74.845299,51,0,zinc,malo,1,mixta,0,8,2
+INM-0175,Calle 75 # 9-45,rebolo,Norte,INU-07,inundación,baja,10.964061,-74.821699,217,0,bahareque,regular,2,mixta,1,4,1
+INM-0176,Calle 32 # 29-6,Simon Bolivar,Centro,DES-01,deslizamiento,alta,10.956351,-74.846454,,20,bahareque,ruinoso,2,temporal,0,5,1
+INM-0177,Calle 32 # 87-50,rebolo,Norte,DES-02,deslizamiento,media,10.943505,-74.858698,,22,zinc,ruinoso,1,permanente,0,2,1
+INM-0178,Calle 38 # 51-72,EL PRADO,Suroccidente,DES-03,deslizamiento,media,10.946805,-74.812994,,27,ladrillo,malo,2,mixta,0,16,3
+INM-0179,Calle 71 # 32-50,San Roque,Norte,DES-04,deslizamiento,media,-74.806088,10.927738,,21,madera,ruinoso,1,temporal,0,9,2
+INM-0180,Calle 12 # 26-35,LaChinita,Suroriente,DES-05,deslizamiento,baja,10.913397,-74.788955,,24,ladrillo,regular,1,temporal,0,6,1
+INM-0181,Calle 27 # 39-61,LosAndes,Suroriente,INC-01,incendio,alta,10.951225,-74.789447,,7,zinc,regular,3,temporal,0,6,2
+INM-0182,Calle 32 # 52-78,LaMagdalena,Suroriente,INC-02,incendio,alta,10.946506,-74.75726,,1,zinc,bueno,3,temporal,1,4,1
+INM-0183,Calle 19 # 40-2,los andes,Suroccidente,INU-01,inundación,baja,10.962119,-74.785813,110,3,bloque,regular,3,permanente,0,8,3
+INM-0184,Calle 25 # 9-92,las nieves,Suroccidente,INU-02,inundación,alta,10.976327,-74.759108,167,2,zinc,ruinoso,2,temporal,0,5,1
+INM-0185,Calle 36 # 23-4,la chinita,Ribera,INU-03,inundación,media,10.999627,-74.756661,32,7,madera,ruinoso,2,mixta,0,4,1
+INM-0186,Calle 94 # 29-92,LosAndes,Suroccidente,INU-04,inundación,media,10.971493,-74.798085,40,2,ladrillo,regular,2,permanente,0,5,2
+INM-0187,Calle 73 # 30-73,la chinita,Centro,INU-05,inundación,media,10.985562,-74.811237,242,5,bahareque,bueno,3,temporal,2,3,1
+INM-0188,Calle 32 # 88-15,El Prado,Ribera,INU-06,inundación,alta,10.999356,-74.839738,196,1,ladrillo,ruinoso,3,mixta,1,4,1
+INM-0189,Calle 57 # 44-89,Villa Del Carmen,Norte,INU-07,inundación,baja,10.964107,-74.821129,47,3,ladrillo,,2,permanente,0,3,2
+INM-0190,Calle 23 # 70-21,LasNieves,Suroriente,DES-01,deslizamiento,baja,10.961622,-74.838943,,18,madera,bueno,1,temporal,0,1,1
+INM-0191,Calle 18 # 88-91,la chinita,Norte,DES-02,deslizamiento,alta,10.936565,-74.857288,,32,madera,bueno,3,mixta,0,2,1
+INM-0192,Calle 18 # 91-19,LasNieves,Centro,DES-03,deslizamiento,alta,10.952932,-74.813269,,20,zinc,bueno,3,temporal,1,5,1
+INM-0193,Calle 60 # 99-52,Los Andes,Suroccidente,DES-04,deslizamiento,baja,10.928106,-74.807681,,19,bahareque,malo,2,permanente,0,4,1
+INM-0194,Calle 90 # 40-58,Rebolo,Suroriente,DES-05,deslizamiento,media,10.917832,-74.787475,,24,ladrillo,malo,2,permanente,0,3,1
+INM-0195,Calle 11 # 96-92,siape,Centro,INC-01,incendio,media,10.94581,-74.788531,,1,zinc,ruinoso,2,temporal,0,4,1
+INM-0196,Calle 83 # 37-81,Rebolo ,Suroriente,INC-02,incendio,alta,10.947328,-74.767076,,2,zinc,bueno,1,temporal,1,1,1
+INM-0197,Calle 88 # 22-14,LaMagdalena,Ribera,INU-01,inundación,baja,10.958371,-74.784243,187,6,madera,malo,2,permanente,0,17,3
+INM-0198,Calle 31 # 8-6,Las Nieves,Centro,INU-02,inundación,baja,10.973426,-74.763467,226,0,madera,ruinoso,2,temporal,1,3,1
+INM-0199,Calle 19 # 89-30,rebolo,Suroriente,INU-03,inundación,media,11.00032,-74.758385,225,1,bahareque,ruinoso,2,permanente,0,6,2
+INM-0200,Calle 66 # 55-19,los andes,Suroccidente,INU-04,inundación,baja,10.972141,-74.800474,48,8,zinc,ruinoso,2,permanente,0,1,1
+INM-0201,Calle 49 # 38-1,la chinita,Centro,INU-05,inundación,baja,10.990577,-74.806085,198,3,ladrillo,bueno,3,temporal,0,5,1
+INM-0202,Calle 52 # 78-80,La Chinita,Suroccidente,INU-06,inundación,baja,10.995782,-74.840242,189,4,concreto,ruinoso,2,temporal,0,3,1
+INM-0203,Calle 82 # 4-25,La Magdalena,Norte,INU-07,inundación,baja,10.962952,-74.813376,63,2,zinc,malo,3,mixta,2,6,2
+INM-0204,Calle 51 # 34-15,Siape,Suroriente,DES-01,deslizamiento,alta,10.95888,-74.844598,,27,zinc,bueno,1,temporal,0,4,1
+INM-0205,Calle 30 # 71-59,Siape,Centro,DES-02,deslizamiento,baja,10.937325,-74.856951,,32,bahareque,bueno,2,mixta,0,8,2
+INM-0206,Calle 65 # 92-97,La Magdalena,Centro,DES-03,deslizamiento,alta,10.948961,-74.808149,,24,zinc,ruinoso,3,permanente,2,1,1
+INM-0207,Calle 18 # 48-80,Rebolo,Norte,DES-04,deslizamiento,alta,10.928285,-74.809595,,11,bloque,bueno,1,mixta,0,3,1
+INM-0208,Calle 55 # 12-80,La Chinita,Centro,DES-05,deslizamiento,alta,10.912371,-74.787515,,39,zinc,malo,1,temporal,1,9,2
+INM-0209,Calle 33 # 16-31,EL PRADO,Centro,INC-01,incendio,baja,10.948176,-74.78558,,8,bloque,ruinoso,1,mixta,0,6,1
+INM-0210,Calle 15 # 5-87,Los Andes,Ribera,INC-02,incendio,media,10.945829,-74.763886,,3,zinc,ruinoso,1,mixta,0,7,2
+INM-0211,Calle 34 # 24-20,Rebolo ,Norte,INU-01,inundación,alta,10.962329,-74.78122,,8,zinc,malo,2,permanente,0,3,1
+INM-0212,Calle 5 # 5-10,Siape,Centro,INU-02,inundación,baja,10.976972,-74.762288,220,7,madera,ruinoso,2,permanente,1,5,2
+INM-0213,Calle 68 # 28-40,San Roque,Centro,INU-03,inundación,baja,10.997242,-74.763652,42,3,madera,malo,3,temporal,0,3,1
+INM-0214,Calle 1 # 43-75,san roque,Ribera,INU-04,inundación,alta,10.972909,-74.79142,30,3,ladrillo,bueno,3,permanente,1,7,1
+INM-0215,Calle 65 # 34-46,rebolo,Suroccidente,INU-05,inundación,baja,10.986397,-74.810502,68,3,ladrillo,bueno,2,temporal,1,3,1
+INM-0216,Calle 88 # 10-39,la chinita,Ribera,INU-06,inundación,baja,10.994259,-74.837622,145,5,concreto,ruinoso,2,permanente,1,5,2
+INM-0217,Calle 65 # 48-32,Siape,Ribera,INU-07,inundación,alta,10.967231,-74.813192,89,3,bahareque,ruinoso,2,temporal,0,6,1
+INM-0218,Calle 9 # 19-39,LosAndes,Ribera,DES-01,deslizamiento,media,10.962179,-74.837705,,33,concreto,malo,1,permanente,0,10,3
+INM-0219,Calle 46 # 60-46,LosAndes,Norte,DES-02,deslizamiento,baja,10.936465,-74.861866,,37,bahareque,ruinoso,2,permanente,0,5,2
+INM-0220,Calle 81 # 35-31,LaChinita,Suroccidente,DES-03,deslizamiento,alta,10.947506,-74.816553,,11,ladrillo,ruinoso,1,mixta,0,10,2
+INM-0221,Calle 94 # 8-17,Simón Bolívar,Suroccidente,DES-04,deslizamiento,alta,10.930767,-74.81335,,35,concreto,malo,3,permanente,0,2,1
+INM-0222,Calle 82 # 42-4,el prado,Ribera,DES-05,deslizamiento,media,10.912831,-74.784089,,37,zinc,bueno,3,temporal,0,3,1
+INM-0223,Calle 54 # 6-12,El Prado ,Ribera,INC-01,incendio,media,10.950877,-74.789838,,6,bloque,ruinoso,1,permanente,2,5,1
+INM-0224,Calle 54 # 79-91,EL PRADO,Suroriente,INC-02,incendio,alta,10.947497,-74.757284,,0,madera,regular,1,mixta,1,4,1
+INM-0225,Calle 45 # 69-88,Villa Del Carmen,Centro,INU-01,inundación,alta,10.956719,-74.77796,189,3,zinc,malo,3,temporal,1,2,1
+INM-0226,Calle 91 # 59-72,la magdalena,Ribera,INU-02,inundación,baja,10.975224,-74.764067,291,4,madera,malo,1,mixta,0,5,2
+INM-0227,Calle 20 # 81-30,san roque,Suroccidente,INU-03,inundación,alta,10.997598,-74.756669,88,1,bahareque,regular,3,permanente,0,1,1
+INM-0228,Calle 95 # 21-68,La Chinita,Ribera,INU-04,inundación,baja,10.97401,-74.793418,144,7,ladrillo,regular,3,temporal,2,8,2
+INM-0229,Calle 14 # 85-94,El Prado,Suroccidente,INU-05,inundación,baja,10.98836,-74.812225,225,5,bahareque,regular,3,temporal,0,4,2
+INM-0230,Calle 4 # 33-3,simón bolívar,Norte,INU-06,inundación,alta,10.999708,-74.83614,138,5,madera,malo,2,mixta,0,6,2
+INM-0231,Calle 21 # 62-99,los andes,Suroriente,INU-07,inundación,media,10.968893,-74.817042,164,1,bloque,bueno,2,permanente,0,10,2
+INM-0232,Calle 28 # 75-7,Siape,Ribera,DES-01,deslizamiento,alta,10.961462,-74.841024,,34,ladrillo,regular,2,permanente,3,4,2
+INM-0233,Calle 20 # 2-18,Rebolo ,Suroriente,DES-02,deslizamiento,baja,10.938205,-74.863409,,33,bloque,bueno,1,temporal,0,5,1
+INM-0234,Calle 43 # 5-75,Villa del Carmen,Suroriente,DES-03,deslizamiento,baja,10.946167,-74.813389,,32,bahareque,bueno,1,mixta,0,4,1
+INM-0235,Calle 7 # 41-9,El Prado,Suroccidente,DES-04,deslizamiento,media,10.931351,-74.807362,,14,concreto,ruinoso,1,permanente,0,5,1
+INM-0236,Calle 65 # 15-68,la magdalena,Norte,DES-05,deslizamiento,alta,10.914989,-74.784182,,21,madera,regular,3,permanente,0,3,1
+INM-0237,Calle 6 # 26-66,Rebolo,Norte,INC-01,incendio,baja,10.946863,-74.79057,,5,bloque,bueno,2,mixta,0,3,1
+INM-0238,Calle 89 # 53-96,SanRoque,Ribera,INC-02,incendio,media,10.946613,-74.764338,,6,bloque,ruinoso,2,permanente,0,3,1
+INM-0239,Calle 82 # 1-31,LaChinita,Centro,INU-01,inundación,media,10.959083,-74.782,213,3,madera,bueno,1,mixta,1,2,1
+INM-0240,Calle 42 # 88-83,la magdalena,Centro,INU-02,inundación,baja,10.976285,-74.766664,181,7,concreto,bueno,2,mixta,0,5,2
+INM-0241,Calle 49 # 31-81,LaMagdalena,Norte,INU-03,inundación,media,10.99612,-74.760987,52,6,concreto,malo,3,mixta,0,1,1
+INM-0242,Calle 86 # 29-79,la magdalena,Ribera,INU-04,inundación,media,10.971739,-74.794505,198,8,concreto,ruinoso,3,permanente,3,5,2
+INM-0243,Calle 68 # 27-68,San Roque,Ribera,INU-05,inundación,alta,10.985775,-74.806773,108,2,zinc,ruinoso,1,mixta,2,4,1
+INM-0244,Calle 42 # 49-47,ElPrado,Suroccidente,INU-06,inundación,media,10.999202,-74.839068,98,4,ladrillo,bueno,2,temporal,0,2,1
+INM-0245,Calle 36 # 51-38,REBOLO,Suroccidente,INU-07,inundación,media,10.966038,-74.819004,264,2,concreto,regular,1,mixta,0,5,1
+INM-0246,Calle 48 # 67-44,los andes,Ribera,DES-01,deslizamiento,alta,10.95991,-74.840397,,27,madera,bueno,3,temporal,0,4,1
+INM-0247,Calle 42 # 33-31,las nieves,Norte,DES-02,deslizamiento,alta,10.937252,-74.856471,,26,zinc,ruinoso,1,permanente,0,2,1
+INM-0248,Calle 6 # 92-57,san roque,Ribera,DES-03,deslizamiento,alta,10.953112,-74.813879,,32,bloque,ruinoso,2,mixta,0,3,1
+INM-0249,Calle 17 # 80-25,LosAndes,Centro,DES-04,deslizamiento,media,10.928806,-74.81196,,12,zinc,regular,2,permanente,0,7,2
+INM-0250,Calle 64 # 83-97,Villa del Carmen,Suroccidente,DES-05,deslizamiento,baja,10.91423,-74.786581,,28,ladrillo,ruinoso,3,temporal,0,11,2
+INM-0251,Calle 51 # 63-18,SIAPE,Suroccidente,INC-01,incendio,baja,10.949234,-74.784313,,3,zinc,regular,2,mixta,0,6,1
+INM-0252,Calle 99 # 59-16,Villa del Carmen,Suroriente,INC-02,incendio,alta,10.948422,-74.761621,,0,bahareque,ruinoso,1,permanente,0,3,2
+INM-0253,Calle 62 # 8-71,SanRoque,Norte,INU-01,inundación,baja,10.95644,-74.77929,91,6,bahareque,regular,2,temporal,0,5,1
+INM-0254,Calle 36 # 67-34,La Magdalena,Ribera,INU-02,inundación,media,10.976874,-74.765298,150,4,concreto,ruinoso,3,temporal,0,4,1
+INM-0255,Calle 56 # 70-33,villa del carmen,Suroriente,INU-03,inundación,alta,10.99481,-74.761926,46,3,concreto,malo,2,mixta,0,1,1
+INM-0256,Calle 26 # 59-91,SanRoque,Suroccidente,INU-04,inundación,baja,10.973832,-74.797137,180,0,concreto,bueno,2,mixta,1,3,1
+INM-0257,Calle 38 # 26-91,Siape,Centro,INU-05,inundación,baja,10.98553,-74.812149,252,6,zinc,ruinoso,1,permanente,0,2,1
+INM-0258,Calle 18 # 10-77,ElPrado,Suroriente,INU-06,inundación,alta,10.995825,-74.839196,,7,madera,malo,1,mixta,1,7,1
+INM-0259,Calle 67 # 13-60,Simón Bolívar,Suroriente,INU-07,inundación,alta,10.963024,-74.81285,45,6,madera,malo,3,temporal,0,4,1
+INM-0260,Calle 6 # 21-58,la chinita,Suroriente,DES-01,deslizamiento,baja,10.957239,-74.846433,,35,bloque,regular,2,temporal,0,5,1
+INM-0261,Calle 51 # 5-42,Simon Bolívar,Suroriente,DES-02,deslizamiento,baja,10.942555,-74.862134,,19,madera,bueno,1,temporal,0,6,2
+INM-0262,Calle 15 # 5-46,Villa del Carmen,Suroriente,DES-03,deslizamiento,baja,10.946917,-74.813452,,40,concreto,bueno,2,temporal,0,6,1
+INM-0263,Calle 26 # 63-36,Rebolo ,Centro,DES-04,deslizamiento,baja,10.932755,-74.80938,,27,bahareque,regular,1,temporal,0,7,2
+INM-0264,Calle 75 # 39-5,Simón Bolívar,Suroccidente,DES-05,deslizamiento,media,10.91781,-74.78206,,16,madera,malo,1,permanente,0,5,2
+INM-0265,Calle 23 # 15-39,San Roque,Centro,INC-01,incendio,media,10.949042,-74.790742,,1,zinc,bueno,1,mixta,0,7,1
+INM-0266,Calle 13 # 53-83,LosAndes,Suroriente,INC-02,incendio,media,10.943271,-74.766763,,5,bahareque,malo,3,mixta,1,3,1
+INM-0267,Calle 43 # 1-83,REBOLO,Ribera,INU-01,inundación,alta,10.958875,-74.779473,153,1,bahareque,regular,1,permanente,0,9,2
+INM-0268,Calle 32 # 21-73,SIAPE,Suroccidente,INU-02,inundación,baja,10.973304,-74.765983,151,5,madera,malo,2,mixta,0,4,1
+INM-0269,Calle 65 # 31-13,La Magdalena,Suroccidente,INU-03,inundación,alta,10.993372,-74.762012,270,3,zinc,regular,1,permanente,0,6,1
+INM-0270,Calle 80 # 67-15,villa del carmen,Centro,INU-04,inundación,alta,10.971275,-74.800485,63,3,madera,regular,3,mixta,1,3,1
+INM-0271,Calle 44 # 13-6,Los Andes,Centro,INU-05,inundación,baja,10.985745,-74.811888,109,4,bloque,bueno,2,mixta,2,10,2
+INM-0272,Calle 53 # 5-12,Villa del Carmen,Suroriente,INU-06,inundación,baja,10.992441,-74.836186,281,2,madera,malo,1,permanente,0,3,1
+INM-0273,Calle 1 # 62-5,REBOLO,Centro,INU-07,inundación,media,10.963615,-74.818718,55,1,madera,bueno,2,temporal,0,5,2
+INM-0274,Calle 64 # 87-99,LaChinita,Norte,DES-01,deslizamiento,alta,10.96174,-74.843508,,18,zinc,malo,1,mixta,0,2,1
+INM-0275,Calle 56 # 50-82,LaChinita,Ribera,DES-02,deslizamiento,baja,10.942132,-74.856852,,40,concreto,bueno,1,temporal,1,2,1
+INM-0276,Calle 59 # 72-31,los andes,Centro,DES-03,deslizamiento,baja,10.952225,-74.814383,,38,zinc,bueno,2,mixta,1,5,2
+INM-0277,Calle 49 # 52-12,San Roque,Ribera,DES-04,deslizamiento,baja,10.933101,-74.807517,,29,ladrillo,malo,1,temporal,0,3,1
+INM-0278,Calle 54 # 53-78,siape,Norte,DES-05,deslizamiento,alta,10.910797,-74.789408,,20,concreto,regular,1,temporal,0,5,1
+INM-0279,Calle 12 # 35-24,SanRoque,Norte,INC-01,incendio,media,10.949173,-74.79289,,,madera,bueno,1,mixta,0,2,1
+INM-0280,Calle 35 # 43-20,villa del carmen,Suroriente,INC-02,incendio,alta,10.945989,-74.758194,,5,concreto,ruinoso,2,temporal,0,4,1
+INM-0281,Calle 25 # 21-51,LosAndes,Suroccidente,INU-01,inundación,alta,10.96301,-74.778193,109,1,madera,ruinoso,3,mixta,0,2,1
+INM-0282,Calle 95 # 97-66,LaMagdalena,Norte,INU-02,inundación,alta,10.971835,-74.76615,149,6,bahareque,malo,2,temporal,2,2,1
+INM-0283,Calle 67 # 87-8,Villa Del Carmen,Norte,INU-03,inundación,media,10.99525,-74.757799,206,0,bahareque,bueno,3,temporal,0,2,2
+INM-0284,Calle 96 # 59-5,los andes,Norte,INU-04,inundación,alta,10.97517,-74.791883,23,4,madera,regular,3,mixta,0,4,1
+INM-0285,Calle 83 # 36-81,Los Andes,Ribera,INU-05,inundación,baja,10.993229,-74.81261,33,6,concreto,ruinoso,3,permanente,1,2,1
+INM-0286,Calle 89 # 36-42,San Roque,Centro,INU-06,inundación,media,10.997767,-74.841784,44,8,bloque,regular,1,mixta,1,3,1
+INM-0287,Calle 22 # 88-40,La Magdalena,Centro,INU-07,inundación,media,10.962351,-74.818948,216,5,zinc,regular,2,temporal,1,7,2
+INM-0288,Calle 52 # 14-88,siape,Ribera,DES-01,deslizamiento,media,10.959798,-74.840793,,20,ladrillo,ruinoso,2,permanente,0,10,2
+INM-0289,Calle 82 # 21-41,Villa del Carmen,Suroriente,DES-02,deslizamiento,media,10.943095,-74.859151,,34,concreto,ruinoso,3,mixta,1,5,2
+INM-0290,Calle 47 # 92-51,Villa Del Carmen,Ribera,DES-03,deslizamiento,baja,10.948739,-74.816019,,13,bloque,ruinoso,1,permanente,0,3,1
+INM-0291,Calle 47 # 34-32,Los Andes,Centro,DES-04,deslizamiento,alta,10.932337,-74.81129,,34,concreto,ruinoso,3,permanente,2,12,3
+INM-0292,Calle 52 # 51-96,Rebolo ,Norte,DES-05,deslizamiento,media,10.911993,-74.78875,,25,bloque,malo,1,mixta,1,1,1
+INM-0293,Calle 18 # 28-44,LasNieves,Suroccidente,INC-01,incendio,media,10.9497,-74.788004,,1,concreto,bueno,3,mixta,0,6,1
+INM-0294,Calle 87 # 17-20,Las Nieves,Suroriente,INC-02,incendio,baja,10.946444,-74.76502,,1,bloque,bueno,3,mixta,0,1,1
+INM-0295,Calle 79 # 36-92,Villa del Carmen,Centro,INU-01,inundación,baja,10.9583,-74.779625,280,4,concreto,regular,1,temporal,0,6,1
+INM-0296,Calle 47 # 3-90,Rebolo,Suroccidente,INU-02,inundación,media,10.974425,-74.757411,131,0,ladrillo,regular,2,temporal,0,5,1
+INM-0297,Calle 5 # 6-69,los andes,Suroccidente,INU-03,inundación,media,11.000173,-74.758508,134,4,zinc,malo,2,mixta,0,2,1
+INM-0298,Calle 37 # 74-69,Simón Bolívar,Suroriente,INU-04,inundación,alta,10.970904,-74.79286,34,8,bloque,ruinoso,2,permanente,2,2,1
+INM-0299,Calle 52 # 50-66,REBOLO,Suroriente,INU-05,inundación,baja,10.987438,-74.813451,48,5,concreto,malo,3,temporal,0,7,1
+INM-0300,Calle 88 # 91-80,siape,Suroriente,INU-06,inundación,media,10.996178,-74.844252,117,1,ladrillo,regular,2,permanente,0,9,2
+INM-0301,Calle 91 # 96-26,simón bolívar,Suroriente,INU-07,inundación,baja,10.969037,-74.821863,171,0,zinc,bueno,1,temporal,0,2,1
+INM-0302,Calle 34 # 72-46,LaMagdalena,Suroriente,DES-01,deslizamiento,baja,10.956104,-74.838364,,30,bloque,malo,2,permanente,0,2,1
+INM-0303,Calle 92 # 59-99,El Prado,Ribera,DES-02,deslizamiento,alta,10.937226,-74.8601,,37,madera,malo,2,temporal,3,3,1
+INM-0304,Calle 17 # 14-68,SIAPE,Ribera,DES-03,deslizamiento,baja,10.952739,-74.808836,,22,madera,malo,2,mixta,0,4,1
+INM-0305,Calle 56 # 94-93,la magdalena,Suroriente,DES-04,deslizamiento,media,10.934023,-74.807244,,14,madera,bueno,1,permanente,1,4,1
+INM-0306,Calle 60 # 6-27,Rebolo,Ribera,DES-05,deslizamiento,media,10.914916,-74.790238,,29,concreto,ruinoso,2,mixta,2,7,1
+INM-0307,Calle 49 # 14-13,SanRoque,Suroriente,INC-01,incendio,alta,10.945504,-74.791172,,7,ladrillo,ruinoso,1,mixta,1,6,2
+INM-0308,Calle 84 # 87-92,Villa del Carmen,Norte,INC-02,incendio,baja,10.943414,-74.762453,,7,concreto,regular,1,temporal,0,5,1
+INM-0309,Calle 1 # 51-73,Simon Bolivar,Suroccidente,INU-01,inundación,alta,10.956502,-74.783714,68,3,bahareque,bueno,2,permanente,0,12,3
+INM-0310,Calle 72 # 82-74,ElPrado,Ribera,INU-02,inundación,alta,10.976546,-74.757565,98,7,bahareque,ruinoso,1,mixta,0,4,1
+INM-0311,Calle 66 # 42-14,LosAndes,Norte,INU-03,inundación,alta,10.993501,-74.75912,56,0,concreto,bueno,3,mixta,0,7,3
+INM-0312,Calle 91 # 7-85,Rebolo ,Norte,INU-04,inundación,media,10.973918,-74.792799,23,8,zinc,regular,1,permanente,1,1,1
+INM-0313,Calle 91 # 84-95,rebolo,Norte,INU-05,inundación,alta,10.99174,-74.809766,64,8,concreto,malo,3,permanente,0,6,1
+INM-0314,Calle 12 # 48-36,Rebolo ,Ribera,INU-06,inundación,media,10.994267,-74.836776,95,7,concreto,malo,1,permanente,0,6,2
+INM-0315,Calle 28 # 67-50,los andes,Norte,INU-07,inundación,baja,10.962206,-74.8152,127,1,bahareque,bueno,3,mixta,0,12,3
+INM-0316,Calle 8 # 24-80,villa del carmen,Norte,DES-01,deslizamiento,media,10.961447,-74.8385,,32,madera,malo,2,temporal,0,2,1
+INM-0317,Calle 84 # 84-61,LaChinita,Ribera,DES-02,deslizamiento,media,10.938883,-74.862032,,35,madera,bueno,2,mixta,0,7,1
+INM-0318,Calle 1 # 99-99,San Roque,Ribera,DES-03,deslizamiento,alta,10.947292,-74.807921,,27,madera,bueno,1,temporal,0,11,2
+INM-0319,Calle 59 # 21-28,Rebolo,Centro,DES-04,deslizamiento,alta,10.929448,-74.813703,,40,ladrillo,bueno,3,permanente,0,1,1
+INM-0320,Calle 56 # 92-16,Las Nieves,Centro,DES-05,deslizamiento,media,10.916706,-74.781657,,29,zinc,regular,3,mixta,0,2,1
+INM-0321,Calle 12 # 89-27,EL PRADO,Centro,INC-01,incendio,baja,10.948573,-74.789799,,2,zinc,bueno,3,permanente,0,4,1
+INM-0322,Calle 69 # 2-10,Rebolo ,Suroccidente,INC-02,incendio,alta,10.945415,-74.76652,,8,bahareque,ruinoso,3,mixta,0,1,1
+INM-0323,Calle 13 # 33-39,la chinita,Norte,INU-01,inundación,baja,10.958188,-74.778406,108,7,zinc,bueno,2,temporal,0,3,1
+INM-0324,Calle 14 # 27-45,simón bolívar,Ribera,INU-02,inundación,baja,10.970665,-74.763279,25,3,bahareque,bueno,1,mixta,0,4,2
+INM-0325,Calle 19 # 62-13,El Prado,Norte,INU-03,inundación,media,10.994851,-74.76178,65,3,bahareque,bueno,2,permanente,0,6,2
+INM-0326,Calle 47 # 70-93,San Roque,Suroriente,INU-04,inundación,media,10.976607,-74.791434,148,5,bloque,regular,3,mixta,0,1,1
+INM-0327,Calle 98 # 49-98,Las Nieves,Suroriente,INU-05,inundación,baja,10.987234,-74.806386,119,3,ladrillo,malo,1,mixta,1,1,1
+INM-0328,Calle 85 # 49-48,rebolo,Ribera,INU-06,inundación,alta,10.994459,-74.845514,261,7,ladrillo,bueno,1,temporal,0,3,1
+INM-0329,Calle 62 # 23-30,siape,Norte,INU-07,inundación,alta,10.965795,-74.817981,80,3,bahareque,malo,2,temporal,0,2,1
+INM-0330,Calle 66 # 29-62,rebolo,Centro,DES-01,deslizamiento,baja,10.963493,-74.841452,,37,ladrillo,bueno,1,temporal,0,3,1
+INM-0331,Calle 28 # 13-11,san roque,Ribera,DES-02,deslizamiento,media,10.937742,-74.861947,,39,ladrillo,regular,1,temporal,0,2,1
+INM-0332,Calle 9 # 16-91,san roque,Norte,DES-03,deslizamiento,media,10.946229,-74.813978,,15,concreto,bueno,3,mixta,1,5,1
+INM-0333,Calle 69 # 83-30,ElPrado,Centro,DES-04,deslizamiento,alta,10.933973,-74.80791,,30,bloque,regular,2,temporal,1,4,2
+INM-0334,Calle 90 # 30-3,LaChinita,Norte,DES-05,deslizamiento,baja,10.917524,-74.786837,,12,ladrillo,regular,1,temporal,0,7,2
+INM-0335,Calle 75 # 26-9,san roque,Suroccidente,INC-01,incendio,baja,10.946569,-74.791301,,2,bahareque,malo,2,permanente,0,2,1
+INM-0336,Calle 87 # 28-80,Siape,Suroriente,INC-02,incendio,media,10.945973,-74.758627,,3,bloque,ruinoso,2,permanente,2,2,1
+INM-0337,Calle 44 # 53-86,LaChinita,Suroccidente,INU-01,inundación,baja,10.962046,-74.785782,211,2,madera,bueno,1,mixta,1,5,2
+INM-0338,Calle 92 # 50-18,la magdalena,Suroriente,INU-02,inundación,baja,10.97387,-74.762409,81,4,ladrillo,regular,1,mixta,0,5,2
+INM-0339,Calle 30 # 55-22,La Chinita,Centro,INU-03,inundación,media,10.994925,-74.756878,229,4,concreto,regular,1,mixta,0,3,1
+INM-0340,Calle 56 # 14-3,EL PRADO,Suroccidente,INU-04,inundación,media,-74.796717,10.976698,109,2,ladrillo,bueno,3,temporal,1,3,1
+INM-0341,Calle 75 # 15-58,La Magdalena,Norte,INU-05,inundación,baja,10.991704,-74.807812,291,5,concreto,regular,2,permanente,0,11,3
+INM-0342,Calle 83 # 31-53,las nieves,Centro,INU-06,inundación,media,10.994382,-74.841769,57,0,concreto,ruinoso,1,mixta,0,7,2
+INM-0343,Calle 87 # 98-91,SanRoque,Suroriente,INU-07,inundación,media,10.969218,-74.817579,186,3,ladrillo,bueno,1,mixta,0,4,1
+INM-0344,Calle 48 # 95-91,simón bolívar,Norte,DES-01,deslizamiento,baja,10.963693,-74.837999,,25,bloque,regular,1,mixta,0,1,1
+INM-0345,Calle 52 # 79-54,LaChinita,Suroccidente,DES-02,deslizamiento,media,10.937953,-74.863296,,28,ladrillo,malo,3,mixta,0,9,2
+INM-0346,Calle 62 # 89-3,LaChinita,Suroriente,DES-03,deslizamiento,media,10.951081,-74.812412,,21,bahareque,malo,3,mixta,0,1,1
+INM-0347,Calle 48 # 99-39,simón bolívar,Suroriente,DES-04,deslizamiento,alta,10.928741,-74.808424,,29,ladrillo,bueno,1,permanente,0,1,1
+INM-0348,Calle 9 # 1-23,El Prado,Suroriente,DES-05,deslizamiento,alta,10.913964,-74.784907,,15,madera,regular,2,mixta,1,2,1
+INM-0349,Calle 12 # 26-20,REBOLO,Ribera,INC-01,incendio,alta,10.947336,-74.792977,,8,bloque,malo,2,temporal,1,3,1
+INM-0350,Calle 34 # 21-34,Rebolo,Suroccidente,INC-02,incendio,baja,10.949982,-74.763829,,0,zinc,malo,1,mixta,0,4,2
+INM-0351,Calle 72 # 7-97,Los Andes,Norte,INU-01,inundación,media,10.960014,-74.784689,171,0,madera,malo,1,temporal,0,6,1
+INM-0352,Calle 60 # 30-80,Siape,Norte,INU-02,inundación,baja,10.973706,-74.765246,242,2,bahareque,regular,3,permanente,0,5,1
+INM-0353,Calle 65 # 55-67,LasNieves,Ribera,INU-03,inundación,baja,10.997427,-74.762002,49,0,madera,bueno,1,mixta,0,4,1
+INM-0354,Calle 25 # 24-27,los andes,Ribera,INU-04,inundación,alta,10.97428,-74.793882,100,0,madera,ruinoso,2,mixta,1,5,2
+INM-0355,Calle 51 # 41-67,LasNieves,Ribera,INU-05,inundación,alta,10.992918,-74.806402,181,1,bloque,bueno,2,mixta,0,2,1
+INM-0356,Calle 60 # 4-26,simón bolívar,Suroccidente,INU-06,inundación,baja,10.993757,-74.839295,286,5,zinc,ruinoso,3,temporal,1,5,2
+INM-0357,Calle 56 # 62-9,villa del carmen,Centro,INU-07,inundación,alta,10.962707,-74.821328,250,5,ladrillo,ruinoso,3,temporal,0,6,1
+INM-0358,Calle 80 # 7-14,san roque,Suroccidente,DES-01,deslizamiento,baja,10.962238,-74.839753,,39,bloque,regular,1,mixta,0,4,2
+INM-0359,Calle 85 # 9-97,LasNieves,Ribera,DES-02,deslizamiento,media,10.939551,-74.85746,,26,bahareque,regular,2,mixta,0,1,1
+INM-0360,Calle 99 # 86-18,LasNieves,Suroccidente,DES-03,deslizamiento,baja,10.953153,-74.816272,,12,bloque,regular,3,mixta,1,1,1
+INM-0361,Calle 91 # 44-47,Villa del Carmen,Suroriente,DES-04,deslizamiento,media,10.928105,-74.812609,,27,bahareque,bueno,2,mixta,2,8,2
+INM-0362,Calle 24 # 78-37,Simon Bolívar,Norte,DES-05,deslizamiento,baja,10.916427,-74.786647,,16,zinc,regular,3,permanente,2,6,2
+INM-0363,Calle 44 # 32-4,la magdalena,Centro,INC-01,incendio,media,10.949374,-74.784542,,2,concreto,malo,2,permanente,1,5,1
+INM-0364,Calle 8 # 1-30,Villa Del Carmen,Ribera,INC-02,incendio,alta,10.949773,-74.760333,,4,concreto,bueno,1,temporal,0,1,1
+INM-0365,Calle 39 # 48-80,san roque,Norte,INU-01,inundación,media,10.958542,-74.777288,165,1,madera,bueno,3,temporal,1,3,1
+INM-0366,Calle 83 # 7-94,Simon Bolivar,Suroriente,INU-02,inundación,media,10.975174,-74.76149,149,8,zinc,malo,2,temporal,1,1,1
+INM-0367,Calle 86 # 8-45,San Roque,Ribera,INU-03,inundación,alta,10.993424,-74.75902,297,0,concreto,ruinoso,2,temporal,1,6,2
+INM-0368,Calle 94 # 44-47,Simon Bolivar,Suroccidente,INU-04,inundación,alta,10.975419,-74.792096,80,5,bahareque,bueno,1,temporal,0,3,1
+INM-0369,Calle 60 # 82-52,simón bolívar,Norte,INU-05,inundación,media,10.985789,-74.806935,178,7,bloque,malo,3,temporal,1,3,1
+INM-0370,Calle 76 # 67-9,los andes,Norte,INU-06,inundación,media,10.995173,-74.836444,26,3,madera,regular,2,mixta,0,6,1
+INM-0371,Calle 84 # 73-5,REBOLO,Centro,INU-07,inundación,baja,10.969527,-74.815069,241,0,zinc,regular,2,permanente,0,3,1
+INM-0372,Calle 13 # 29-96,SanRoque,Suroccidente,DES-01,deslizamiento,alta,10.958328,-74.841848,,21,zinc,ruinoso,1,temporal,0,5,1
+INM-0373,Calle 39 # 43-66,SanRoque,Suroriente,DES-02,deslizamiento,media,10.93644,-74.859485,,27,concreto,bueno,3,permanente,0,4,1
+INM-0374,Calle 24 # 3-84,LaChinita,Suroccidente,DES-03,deslizamiento,baja,10.948469,-74.808467,,21,bahareque,bueno,1,mixta,0,11,2
+INM-0375,Calle 66 # 60-20,Simon Bolivar,Suroriente,DES-04,deslizamiento,alta,10.930771,-74.805359,,30,ladrillo,bueno,2,permanente,0,5,1
+INM-0376,Calle 28 # 66-81,villa del carmen,Suroccidente,DES-05,deslizamiento,alta,10.912739,-74.787754,,34,bahareque,malo,3,permanente,1,4,1
+INM-0377,Calle 23 # 30-78,La Magdalena,Suroriente,INC-01,incendio,baja,10.947342,-74.79066,,1,zinc,ruinoso,3,mixta,1,2,1
+INM-0378,Calle 7 # 63-1,la magdalena,Suroccidente,INC-02,incendio,alta,10.945164,-74.758776,,8,zinc,ruinoso,1,temporal,0,4,1
+INM-0379,Calle 53 # 99-93,San Roque,Suroriente,INU-01,inundación,alta,10.96111,-74.776124,102,6,bloque,ruinoso,2,temporal,0,7,1
+INM-0380,Calle 76 # 41-16,simón bolívar,Suroriente,INU-02,inundación,media,10.970765,-74.766309,265,7,concreto,ruinoso,2,temporal,0,5,1
+INM-0381,Calle 65 # 22-30,La Chinita,Ribera,INU-03,inundación,baja,10.993939,-74.758491,216,1,ladrillo,bueno,2,mixta,0,4,1
+INM-0382,Calle 83 # 20-60,Villa Del Carmen,Centro,INU-04,inundación,alta,10.971977,-74.793887,41,7,bloque,ruinoso,2,mixta,0,5,1
+INM-0383,Calle 88 # 19-81,EL PRADO,Norte,INU-05,inundación,media,10.989682,-74.807719,132,5,madera,ruinoso,3,permanente,0,3,1
+INM-0384,Calle 79 # 42-62,ElPrado,Norte,INU-06,inundación,media,10.993443,-74.836545,206,8,bahareque,malo,3,mixta,1,9,2
+INM-0385,Calle 43 # 33-50,Rebolo ,Suroccidente,INU-07,inundación,media,10.964458,-74.812649,218,1,bloque,bueno,2,temporal,0,2,1
+INM-0386,Calle 3 # 10-25,Villa del Carmen,Suroccidente,DES-01,deslizamiento,baja,10.95996,-74.837607,,35,madera,regular,2,permanente,0,2,1
+INM-0387,Calle 19 # 71-71,Rebolo,Suroriente,DES-02,deslizamiento,media,10.939317,-74.862433,,36,madera,bueno,3,temporal,1,1,1
+INM-0388,Calle 77 # 17-39,La Chinita,Suroccidente,DES-03,deslizamiento,alta,10.948531,-74.815852,,15,bahareque,bueno,1,temporal,1,4,1
+INM-0389,Calle 14 # 24-26,LaChinita,Ribera,DES-04,deslizamiento,baja,10.931793,-74.813223,,40,madera,malo,1,temporal,0,7,1
+INM-0390,Calle 4 # 87-91,Siape,Suroriente,DES-05,deslizamiento,alta,10.913938,-74.786052,,38,madera,malo,3,mixta,0,3,1
+INM-0391,Calle 57 # 71-74,El Prado,Norte,INC-01,incendio,media,10.94901,-74.786994,,0,concreto,malo,3,temporal,0,5,2
+INM-0392,Calle 67 # 19-64,La Magdalena,Norte,INC-02,incendio,alta,-74.766678,10.944163,,0,concreto,bueno,2,temporal,1,6,1
+INM-0393,Calle 43 # 62-75,Villa Del Carmen,Suroriente,INU-01,inundación,media,10.957512,-74.782295,212,3,bloque,regular,3,mixta,1,3,1
+INM-0394,Calle 83 # 97-72,san roque,Centro,INU-02,inundación,media,10.976943,-74.760279,101,8,ladrillo,malo,1,temporal,2,2,1
+INM-0395,Calle 74 # 54-38,REBOLO,Suroccidente,INU-03,inundación,alta,10.998411,-74.76292,88,1,ladrillo,malo,1,mixta,1,6,1
+INM-0396,Calle 11 # 94-58,LasNieves,Ribera,INU-04,inundación,alta,10.972696,-74.793531,38,7,zinc,malo,1,permanente,0,1,1
+INM-0397,Calle 65 # 68-55,LaMagdalena,Ribera,INU-05,inundación,media,10.987471,-74.810641,182,6,zinc,ruinoso,1,permanente,1,2,1
+INM-0398,Calle 78 # 70-95,el prado,Ribera,INU-06,inundación,baja,10.993514,-74.838794,212,3,bloque,bueno,2,temporal,0,5,1
+INM-0399,Calle 28 # 60-77,ElPrado,Suroccidente,INU-07,inundación,baja,10.962512,-74.814117,168,5,concreto,regular,1,mixta,1,4,1
+INM-0400,Calle 34 # 44-22,La Magdalena,Suroriente,DES-01,deslizamiento,media,10.956961,-74.845141,,37,madera,malo,2,permanente,0,2,1
+INM-0401,Calle 81 # 50-69,REBOLO,Suroriente,DES-02,deslizamiento,alta,10.943076,-74.857524,,23,ladrillo,malo,3,permanente,1,8,2
+INM-0402,Calle 26 # 34-21,LaMagdalena,Suroccidente,DES-03,deslizamiento,baja,10.947302,-74.812151,,20,ladrillo,regular,1,temporal,0,3,2
+INM-0403,Calle 71 # 64-98,Rebolo ,Suroriente,DES-04,deslizamiento,media,10.934218,-74.808714,,38,bahareque,malo,2,permanente,3,5,2
+INM-0404,Calle 50 # 74-71,San Roque,Ribera,DES-05,deslizamiento,alta,10.911789,-74.784691,,20,madera,ruinoso,1,temporal,0,3,1
+INM-0405,Calle 62 # 82-26,SanRoque,Suroriente,INC-01,incendio,media,10.948401,-74.785436,,3,concreto,regular,2,temporal,2,6,1
+INM-0406,Calle 54 # 2-27,Rebolo,Suroriente,INC-02,incendio,baja,10.944937,-74.75743,,8,zinc,bueno,1,mixta,0,3,1
+INM-0407,Calle 87 # 75-92,Simón Bolívar,Ribera,INU-01,inundación,alta,10.958294,-74.785093,238,1,bloque,malo,3,mixta,0,3,1
+INM-0408,Calle 69 # 24-2,LosAndes,Suroriente,INU-02,inundación,alta,10.972342,-74.758134,134,1,madera,bueno,2,mixta,1,4,1
+INM-0409,Calle 52 # 90-4,Villa del Carmen,Centro,INU-03,inundación,baja,10.99648,-74.761176,237,,zinc,malo,3,permanente,0,2,1
+INM-0410,Calle 7 # 55-80,El Prado ,Norte,INU-04,inundación,alta,10.976128,-74.800574,210,5,concreto,regular,2,temporal,0,12,2
+INM-0411,Calle 15 # 76-16,La Chinita,Ribera,INU-05,inundación,baja,10.986381,-74.812764,69,8,ladrillo,ruinoso,2,mixta,1,2,1
+INM-0412,Calle 31 # 97-1,La Chinita,Ribera,INU-06,inundación,alta,10.998175,-74.843227,67,7,concreto,ruinoso,2,temporal,0,3,1
+INM-0413,Calle 58 # 65-31,El Prado,Centro,INU-07,inundación,alta,10.96219,-74.812273,121,1,bloque,bueno,2,permanente,0,5,1
+INM-0414,Calle 66 # 58-32,rebolo,Suroriente,DES-01,deslizamiento,media,10.956631,-74.839455,,23,bloque,bueno,3,mixta,0,5,1
+INM-0415,Calle 95 # 83-96,rebolo,Suroccidente,DES-02,deslizamiento,media,10.937152,-74.863199,,26,bahareque,malo,1,permanente,0,4,1
+INM-0416,Calle 22 # 30-86,Villa del Carmen,Norte,DES-03,deslizamiento,media,10.95143,-74.814871,,31,ladrillo,bueno,1,temporal,0,9,2
+INM-0417,Calle 53 # 12-69,simón bolívar,Ribera,DES-04,deslizamiento,media,10.928534,-74.810362,,17,bloque,malo,1,permanente,0,3,1
+INM-0418,Calle 11 # 10-8,LaChinita,Suroriente,DES-05,deslizamiento,media,10.916173,-74.786207,,39,zinc,bueno,2,mixta,0,4,1
+INM-0419,Calle 73 # 58-38,Siape,Centro,INC-01,incendio,media,10.947469,-74.792224,,2,madera,bueno,2,temporal,0,9,2
+INM-0420,Calle 93 # 6-92,Los Andes,Suroccidente,INC-02,incendio,media,10.948469,-74.760185,,3,bahareque,regular,3,mixta,0,1,1
+INM-0421,Calle 92 # 36-21,villa del carmen,Norte,INU-01,inundación,alta,10.957364,-74.777801,21,2,bahareque,ruinoso,1,mixta,2,5,1
+INM-0422,Calle 15 # 49-12,rebolo,Suroccidente,INU-02,inundación,alta,10.974289,-74.764553,41,5,bahareque,malo,3,temporal,1,3,1
+INM-0423,Calle 57 # 83-73,LosAndes,Suroriente,INU-03,inundación,media,10.998347,-74.75882,285,3,ladrillo,malo,1,temporal,0,7,1
+INM-0424,Calle 36 # 85-65,Los Andes,Centro,INU-04,inundación,alta,10.973634,-74.790896,234,6,zinc,regular,1,mixta,0,4,2
+INM-0425,Calle 48 # 67-61,Siape,Centro,INU-05,inundación,baja,10.986199,-74.808062,212,8,bloque,malo,2,mixta,0,2,1
+INM-0426,Calle 94 # 58-46,simón bolívar,Norte,INU-06,inundación,media,10.99441,-74.842382,64,5,zinc,regular,1,temporal,0,1,1
+INM-0427,Calle 35 # 71-8,EL PRADO,Ribera,INU-07,inundación,media,10.967267,-74.815676,36,6,concreto,malo,1,temporal,0,2,1
+INM-0428,Calle 63 # 14-48,La Chinita,Ribera,DES-01,deslizamiento,media,10.956869,-74.839043,,11,zinc,regular,2,temporal,1,2,1
+INM-0429,Calle 20 # 83-24,SanRoque,Suroriente,DES-02,deslizamiento,media,10.939338,-74.859441,,18,bahareque,regular,2,permanente,1,2,1
+INM-0430,Calle 20 # 99-48,Simón Bolívar,Suroccidente,DES-03,deslizamiento,media,10.952571,-74.812512,,24,concreto,ruinoso,3,temporal,3,5,2
+INM-0431,Calle 95 # 48-15,EL PRADO,Ribera,DES-04,deslizamiento,alta,10.929888,-74.812487,,31,bahareque,regular,1,permanente,0,4,2
+INM-0432,Calle 26 # 91-31,rebolo,Norte,DES-05,deslizamiento,baja,10.915248,-74.788197,,34,concreto,malo,1,permanente,0,4,1
+INM-0433,Calle 66 # 59-16,rebolo,Suroriente,INC-01,incendio,media,10.949573,-74.784712,,4,ladrillo,malo,1,permanente,0,7,2
+INM-0434,Calle 32 # 43-76,Villa del Carmen,Norte,INC-02,incendio,baja,10.950875,-74.764756,,0,concreto,malo,2,temporal,1,3,1
+INM-0435,Calle 85 # 49-60,el prado,Centro,INU-01,inundación,baja,10.959833,-74.77623,109,7,concreto,ruinoso,1,permanente,2,6,2
+INM-0436,Calle 40 # 60-28,Rebolo,Suroccidente,INU-02,inundación,alta,10.975087,-74.75968,66,2,bloque,bueno,2,temporal,0,6,2
+INM-0437,Calle 48 # 92-22,La Magdalena,Centro,INU-03,inundación,baja,10.994669,-74.757391,272,1,bloque,malo,3,permanente,0,5,1
+INM-0438,Calle 79 # 72-73,los andes,Ribera,INU-04,inundación,alta,10.972262,-74.792315,209,1,bloque,malo,1,temporal,0,3,1
+INM-0439,Calle 47 # 29-52,El Prado,Suroriente,INU-05,inundación,baja,10.986159,-74.812732,121,8,ladrillo,malo,2,temporal,0,6,1
+INM-0440,Calle 94 # 8-4,san roque,Suroriente,INU-06,inundación,media,10.998675,-74.841017,225,0,ladrillo,ruinoso,1,mixta,0,4,1
+INM-0441,Calle 83 # 65-18,LasNieves,Centro,INU-07,inundación,alta,10.967019,-74.81509,280,5,bloque,regular,3,temporal,1,3,1
+INM-0442,Calle 87 # 26-70,LasNieves,Centro,DES-01,deslizamiento,alta,10.95689,-74.844263,,31,ladrillo,malo,3,permanente,1,8,3
+INM-0443,Calle 8 # 84-14,La Chinita,Centro,DES-02,deslizamiento,baja,10.938737,-74.859168,,11,concreto,regular,2,permanente,0,3,1
+INM-0444,Calle 80 # 30-57,El Prado,Norte,DES-03,deslizamiento,baja,10.952068,-74.811577,,17,madera,regular,2,mixta,0,6,1
+INM-0445,Calle 10 # 3-80,Rebolo,Suroccidente,DES-04,deslizamiento,alta,10.92696,-74.81098,,32,bloque,malo,2,mixta,2,7,1
+INM-0446,Calle 78 # 36-71,Siape,Suroccidente,DES-05,deslizamiento,baja,10.917626,-74.780616,,19,madera,malo,1,mixta,0,5,1
+INM-0447,Calle 49 # 90-70,la chinita,Norte,INC-01,incendio,media,10.950344,-74.784596,,3,madera,malo,2,mixta,2,2,1
+INM-0448,Calle 51 # 6-29,Las Nieves,Suroriente,INC-02,incendio,media,10.947067,-74.765827,,5,ladrillo,malo,3,temporal,0,3,1
+INM-0449,Calle 52 # 27-21,san roque,Norte,INU-01,inundación,baja,10.962028,-74.778649,227,2,concreto,regular,2,permanente,0,3,1
+INM-0450,Calle 84 # 93-32,simón bolívar,Centro,INU-02,inundación,alta,10.973071,-74.759289,155,4,bloque,bueno,2,temporal,0,3,1
+INM-0451,Calle 1 # 39-33,Villa del Carmen,Centro,INU-03,inundación,baja,10.996984,-74.762233,84,,bloque,bueno,3,temporal,1,8,2
+INM-0452,Calle 25 # 13-20,villa del carmen,Suroriente,INU-04,inundación,baja,10.972655,-74.794061,96,5,madera,ruinoso,2,temporal,0,5,2
+INM-0453,Calle 21 # 61-76,Simon Bolivar,Norte,INU-05,inundación,baja,10.986712,-74.808571,277,7,bahareque,bueno,1,temporal,0,4,2
+INM-0454,Calle 56 # 28-40,LaMagdalena,Centro,INU-06,inundación,alta,10.998496,-74.83989,108,5,bloque,bueno,2,permanente,3,4,1
+INM-0455,Calle 71 # 94-13,Las Nieves,Centro,INU-07,inundación,alta,10.963118,-74.818958,121,3,madera,bueno,2,temporal,1,4,1
+INM-0456,Calle 39 # 60-29,EL PRADO,Suroriente,DES-01,deslizamiento,baja,10.958103,-74.845176,,23,bahareque,regular,1,permanente,0,2,1
+INM-0457,Calle 29 # 27-45,El Prado,Ribera,DES-02,deslizamiento,media,10.93669,-74.856681,,23,zinc,ruinoso,1,temporal,0,1,1
+INM-0458,Calle 87 # 56-75,SIAPE,Norte,DES-03,deslizamiento,media,10.950395,-74.808704,,15,ladrillo,ruinoso,1,mixta,0,4,1
+INM-0459,Calle 72 # 66-16,Simón Bolívar,Ribera,DES-04,deslizamiento,media,10.928478,-74.804818,,10,bahareque,malo,3,temporal,0,4,1
+INM-0460,Calle 39 # 56-92,LaChinita,Suroriente,DES-05,deslizamiento,alta,10.917411,-74.785814,,30,ladrillo,bueno,3,temporal,0,3,1
+INM-0461,Calle 30 # 44-9,Los Andes,Suroccidente,INC-01,incendio,baja,10.948978,-74.789966,,1,bloque,bueno,2,temporal,1,5,1
+INM-0462,Calle 94 # 83-9,Rebolo ,Suroccidente,INC-02,incendio,baja,10.948491,-74.765536,,5,zinc,regular,3,temporal,0,7,2
+INM-0463,Calle 67 # 60-39,REBOLO,Norte,INU-01,inundación,media,10.96192,-74.777149,74,6,madera,ruinoso,1,temporal,0,14,3
+INM-0464,Calle 97 # 72-36,La Magdalena,Centro,INU-02,inundación,alta,10.974713,-74.763372,249,4,madera,regular,2,temporal,1,2,1
+INM-0465,Calle 22 # 55-20,la magdalena,Suroriente,INU-03,inundación,alta,10.994565,-74.762884,28,6,bahareque,bueno,3,temporal,0,1,1
+INM-0466,Calle 91 # 98-9,Siape,Suroccidente,INU-04,inundación,media,10.97548,-74.791685,174,8,zinc,bueno,2,temporal,0,3,2
+INM-0467,Calle 65 # 29-82,La Chinita,Suroccidente,INU-05,inundación,baja,10.989035,-74.814188,119,8,bahareque,regular,2,temporal,0,2,1
+INM-0468,Calle 73 # 96-13,El Prado ,Norte,INU-06,inundación,media,10.997043,-74.842462,49,1,bahareque,ruinoso,1,mixta,0,1,1
+INM-0469,Calle 87 # 64-38,Las Nieves,Centro,INU-07,inundación,media,10.966558,-74.814818,30,4,ladrillo,malo,2,mixta,0,10,2
+INM-0470,Calle 64 # 44-30,la magdalena,Suroccidente,DES-01,deslizamiento,media,10.96114,-74.846144,,26,concreto,malo,3,temporal,0,1,1
+INM-0471,Calle 77 # 77-31,las nieves,Norte,DES-02,deslizamiento,media,10.939122,-74.854727,,40,concreto,regular,1,mixta,0,4,1
+INM-0472,Calle 33 # 91-23,Rebolo ,Ribera,DES-03,deslizamiento,baja,10.951923,-74.811204,,29,madera,ruinoso,2,permanente,1,5,1
+INM-0473,Calle 24 # 61-83,REBOLO,Suroccidente,DES-04,deslizamiento,alta,10.92752,-74.807739,,40,ladrillo,ruinoso,3,temporal,0,3,1
+INM-0474,Calle 52 # 85-73,las nieves,Centro,DES-05,deslizamiento,media,10.915998,-74.784896,,16,ladrillo,regular,3,temporal,3,3,1
+INM-0475,Calle 88 # 96-10,Simon Bolivar,Ribera,INC-01,incendio,media,10.94917,-74.784825,,7,ladrillo,malo,2,mixta,0,2,1
+INM-0476,Calle 86 # 23-22,La Magdalena,Suroriente,INC-02,incendio,baja,10.949375,-74.758732,,8,madera,ruinoso,2,permanente,0,10,2
+INM-0477,Calle 37 # 39-11,san roque,Suroriente,INU-01,inundación,media,10.957148,-74.780591,26,6,madera,ruinoso,2,permanente,0,2,1
+INM-0478,Calle 30 # 52-33,rebolo,Suroccidente,INU-02,inundación,baja,10.974067,-74.759296,70,7,zinc,ruinoso,3,mixta,0,3,1
+INM-0479,Calle 48 # 74-5,El Prado,Centro,INU-03,inundación,alta,10.994325,-74.761543,268,8,madera,ruinoso,1,mixta,0,4,1
+INM-0480,Calle 91 # 74-85,Rebolo ,Centro,INU-04,inundación,media,10.971927,-74.799187,119,4,concreto,malo,1,mixta,0,12,2
+INM-0481,Calle 85 # 36-56,LasNieves,Norte,INU-05,inundación,media,10.986065,-74.811013,256,7,concreto,malo,1,mixta,0,4,1
+INM-0482,Calle 27 # 18-27,la chinita,Ribera,INU-06,inundación,alta,10.998827,-74.843107,190,7,ladrillo,bueno,3,permanente,1,2,1
+INM-0483,Calle 58 # 4-3,REBOLO,Norte,INU-07,inundación,baja,10.96232,-74.817568,64,6,,regular,1,mixta,0,2,1
+INM-0484,Calle 51 # 8-83,Villa Del Carmen,Suroccidente,DES-01,deslizamiento,media,10.958715,-74.840696,,11,concreto,ruinoso,1,permanente,0,1,1
+INM-0485,Calle 55 # 63-90,ElPrado,Ribera,DES-02,deslizamiento,alta,10.935921,-74.862715,,28,ladrillo,malo,1,temporal,0,6,1
+INM-0486,Calle 70 # 68-49,Siape,Norte,DES-03,deslizamiento,alta,10.94872,-74.807197,,22,zinc,bueno,2,mixta,0,5,1
+INM-0487,Calle 61 # 99-98,los andes,Suroccidente,DES-04,deslizamiento,baja,10.930789,-74.814097,,38,ladrillo,malo,3,permanente,1,4,1
+INM-0488,Calle 60 # 49-14,los andes,Centro,DES-05,deslizamiento,baja,10.917827,-74.788039,,11,bloque,malo,3,permanente,2,4,1
+INM-0489,Calle 85 # 4-56,los andes,Centro,INC-01,incendio,baja,10.949979,-74.784081,,2,concreto,ruinoso,2,mixta,2,4,1
+INM-0490,Calle 19 # 42-91,El Prado,Suroriente,INC-02,incendio,alta,10.943345,-74.764264,,2,bloque,regular,3,temporal,1,7,2
+INM-0491,Calle 99 # 42-79,LosAndes,Suroriente,INU-01,inundación,alta,10.961965,-74.77892,146,7,concreto,ruinoso,2,permanente,1,1,1
+INM-0492,Calle 48 # 3-68,las nieves,Norte,INU-02,inundación,alta,10.970416,-74.761574,82,2,bahareque,ruinoso,3,mixta,2,5,1
+INM-0493,Calle 49 # 18-39,LaChinita,Suroccidente,INU-03,inundación,baja,10.992869,-74.761116,82,7,concreto,regular,2,permanente,0,14,3
+INM-0494,Calle 1 # 7-34,Simón Bolívar,Suroriente,INU-04,inundación,media,10.976678,-74.792691,287,5,madera,regular,2,mixta,0,4,1
+INM-0495,Calle 58 # 36-33,LosAndes,Centro,INU-05,inundación,alta,10.990723,-74.805858,89,5,madera,regular,3,mixta,0,2,1
+INM-0496,Calle 99 # 1-40,las nieves,Suroccidente,INU-06,inundación,baja,10.99934,-74.843572,164,7,concreto,regular,2,permanente,0,5,2
+INM-0497,Calle 10 # 97-1,Simón Bolívar,Norte,INU-07,inundación,alta,10.965073,-74.82023,84,3,ladrillo,bueno,2,mixta,0,2,1
+INM-0498,Calle 76 # 56-92,simón bolívar,Norte,DES-01,deslizamiento,baja,10.956249,-74.843593,,21,zinc,regular,2,permanente,0,2,1
+INM-0499,Calle 56 # 42-57,simón bolívar,Suroriente,DES-02,deslizamiento,baja,10.938082,-74.856261,,35,ladrillo,malo,2,mixta,2,2,1
+INM-0500,Calle 57 # 55-33,los andes,Ribera,DES-03,deslizamiento,media,10.95296,-74.812287,,13,madera,regular,3,temporal,0,6,1
+INM-0501,Calle 49 # 83-16,SanRoque,Suroccidente,DES-04,deslizamiento,media,10.926801,-74.805544,,31,madera,malo,2,mixta,0,4,2
+INM-0502,Calle 76 # 62-79,LasNieves,Suroriente,DES-05,deslizamiento,alta,10.913262,-74.782209,,39,bloque,bueno,2,mixta,3,2,1
+INM-0503,Calle 48 # 28-55,Siape,Norte,INC-01,incendio,media,10.945645,-74.784738,,3,zinc,bueno,1,mixta,2,2,1
+INM-0504,Calle 48 # 74-85,Villa Del Carmen,Norte,INC-02,incendio,baja,10.944754,-74.763407,,6,bloque,ruinoso,1,permanente,0,7,2
+INM-0505,Calle 98 # 53-85,siape,Centro,INU-01,inundación,media,10.960151,-74.780268,107,3,zinc,ruinoso,2,temporal,0,3,1
+INM-0506,Calle 64 # 73-66,el prado,Suroccidente,INU-02,inundación,alta,10.977012,-74.759846,48,5,bloque,bueno,1,permanente,0,10,2
+INM-0507,Calle 69 # 10-6,Villa Del Carmen,Suroccidente,INU-03,inundación,alta,10.994745,-74.755408,126,1,ladrillo,regular,3,mixta,0,1,1
+INM-0508,Calle 29 # 16-6,Villa del Carmen,Norte,INU-04,inundación,media,10.969697,-74.795261,37,6,zinc,malo,2,temporal,3,3,1
+INM-0509,Calle 98 # 59-92,la chinita,Suroriente,INU-05,inundación,baja,10.987384,-74.809669,221,8,bahareque,regular,2,temporal,0,8,3
+INM-0510,Calle 72 # 43-50,rebolo,Centro,INU-06,inundación,media,10.996615,-74.839202,26,0,ladrillo,ruinoso,3,mixta,0,2,1
+INM-0511,Calle 39 # 27-93,simón bolívar,Centro,INU-07,inundación,media,10.965851,-74.816301,202,6,bahareque,bueno,3,permanente,0,1,1
+INM-0512,Calle 64 # 27-56,SanRoque,Centro,DES-01,deslizamiento,baja,10.96154,-74.840696,,34,madera,ruinoso,1,temporal,1,2,1
+INM-0513,Calle 89 # 34-38,el prado,Norte,DES-02,deslizamiento,baja,10.937569,-74.858935,,29,zinc,regular,2,mixta,0,3,1
+INM-0514,Calle 51 # 44-3,Las Nieves,Ribera,DES-03,deslizamiento,media,10.946916,-74.807706,,39,zinc,regular,3,permanente,0,7,3
+INM-0515,Calle 19 # 13-39,los andes,Centro,DES-04,deslizamiento,media,10.932605,-74.813178,,18,zinc,ruinoso,2,mixta,0,12,2
+INM-0516,Calle 29 # 43-30,EL PRADO,Suroriente,DES-05,deslizamiento,media,10.918031,-74.787078,,18,bloque,bueno,3,mixta,0,2,1
+INM-0517,Calle 18 # 28-47,Las Nieves,Ribera,INC-01,incendio,media,10.945554,-74.784219,,1,concreto,regular,2,temporal,0,7,1
+INM-0518,Calle 68 # 67-93,San Roque,Ribera,INC-02,incendio,media,10.95038,-74.762171,,4,concreto,regular,2,temporal,0,7,1
+INM-0519,Calle 89 # 13-31,Los Andes,Suroriente,INU-01,inundación,alta,10.957073,-74.777245,120,8,madera,regular,3,mixta,1,2,1
+INM-0520,Calle 25 # 86-81,el prado,Norte,INU-02,inundación,baja,10.971821,-74.762176,263,3,bahareque,malo,1,permanente,0,5,2
+INM-0521,Calle 23 # 81-13,LaMagdalena,Centro,INU-03,inundación,alta,10.993297,-74.762922,212,2,bloque,regular,3,temporal,0,4,1
+INM-0522,Calle 27 # 99-45,Villa del Carmen,Norte,INU-04,inundación,media,10.976619,-74.797415,122,3,concreto,bueno,3,temporal,1,1,1
+INM-0523,Calle 44 # 20-14,rebolo,Centro,INU-05,inundación,baja,10.991243,-74.808338,182,5,zinc,bueno,2,permanente,1,3,1
+INM-0524,Calle 60 # 61-35,villa del carmen,Ribera,INU-06,inundación,baja,10.992702,-74.836255,32,3,ladrillo,regular,1,permanente,1,4,1
+INM-0525,Calle 86 # 11-68,Rebolo,Centro,INU-07,inundación,alta,10.967276,-74.817778,28,8,ladrillo,ruinoso,3,mixta,1,3,1
+INM-0526,Calle 35 # 68-6,los andes,Suroriente,DES-01,deslizamiento,media,10.958202,-74.846708,,16,zinc,regular,1,permanente,0,3,1
+INM-0527,Calle 17 # 63-53,las nieves,Suroccidente,DES-02,deslizamiento,media,10.940911,-74.856906,,23,zinc,bueno,3,permanente,0,2,1
+INM-0528,Calle 52 # 90-18,ElPrado,Norte,DES-03,deslizamiento,alta,10.950121,-74.808302,,14,concreto,ruinoso,1,mixta,1,7,3
+INM-0529,Calle 15 # 59-83,simón bolívar,Centro,DES-04,deslizamiento,alta,10.930112,-74.811685,,38,concreto,regular,3,permanente,0,2,1
+INM-0530,Calle 16 # 7-54,Simon Bolivar,Suroccidente,DES-05,deslizamiento,alta,10.911404,-74.788201,,39,ladrillo,ruinoso,3,mixta,1,5,1
+INM-0531,Calle 19 # 72-88,Simon Bolívar,Norte,INC-01,incendio,alta,10.947133,-74.789136,,0,bloque,regular,2,permanente,1,4,1
+INM-0532,Calle 83 # 67-67,SanRoque,Centro,INC-02,incendio,alta,10.946511,-74.765986,,0,zinc,malo,3,permanente,0,4,1
+INM-0533,Calle 43 # 55-81,la chinita,Suroccidente,INU-01,inundación,media,10.962055,-74.780374,142,8,concreto,malo,3,temporal,0,3,1
+INM-0534,Calle 12 # 57-3,los andes,Suroccidente,INU-02,inundación,media,10.971106,-74.764184,273,7,madera,bueno,2,permanente,0,8,2
+INM-0535,Calle 60 # 87-42,Las Nieves,Suroriente,INU-03,inundación,baja,10.992478,-74.755673,143,7,bloque,ruinoso,2,temporal,0,6,2
+INM-0536,Calle 15 # 45-76,SanRoque,Norte,INU-04,inundación,alta,10.970651,-74.792715,50,6,zinc,regular,1,mixta,1,5,1
+INM-0537,Calle 17 # 13-90,LosAndes,Suroccidente,INU-05,inundación,media,10.990573,-74.809611,229,3,concreto,,3,permanente,0,1,1
+INM-0538,Calle 57 # 79-24,Rebolo ,Suroccidente,INU-06,inundación,media,10.994094,-74.836655,29,1,bloque,ruinoso,3,permanente,0,11,3
+INM-0539,Calle 42 # 72-27,rebolo,Ribera,INU-07,inundación,baja,10.964598,-74.821689,96,8,bloque,malo,3,mixta,0,1,1
+INM-0540,Calle 90 # 57-28,LasNieves,Suroriente,DES-01,deslizamiento,baja,10.962258,-74.84544,,16,ladrillo,regular,1,mixta,0,7,2
+INM-0541,Calle 61 # 51-20,villa del carmen,Suroccidente,DES-02,deslizamiento,media,10.938985,-74.856057,,36,zinc,malo,1,mixta,0,4,1
+INM-0542,Calle 17 # 47-90,la chinita,Centro,DES-03,deslizamiento,baja,10.9471,-74.806974,,29,madera,regular,1,mixta,0,2,1
+INM-0543,Calle 87 # 91-96,ElPrado,Suroriente,DES-04,deslizamiento,alta,10.932204,-74.808912,,40,bloque,bueno,1,permanente,1,5,2
+INM-0544,Calle 38 # 36-45,Simón Bolívar,Centro,DES-05,deslizamiento,baja,10.915066,-74.787246,,31,bahareque,bueno,1,permanente,0,4,2
+INM-0545,Calle 56 # 25-31,los andes,Centro,INC-01,incendio,media,10.952371,-74.792435,,7,bahareque,malo,2,permanente,0,3,2
+INM-0546,Calle 39 # 91-13,LaMagdalena,Suroriente,INC-02,incendio,baja,10.949222,-74.759336,,5,bloque,malo,2,mixta,0,1,1
+INM-0547,Calle 49 # 45-74,Los Andes,Norte,INU-01,inundación,media,10.963878,-74.785666,157,3,zinc,regular,3,mixta,0,5,2
+INM-0548,Calle 71 # 23-4,rebolo,Ribera,INU-02,inundación,baja,10.971378,-74.761386,283,7,madera,ruinoso,3,temporal,0,7,1
+INM-0549,Calle 19 # 4-78,San Roque,Suroriente,INU-03,inundación,alta,10.995334,-74.76355,175,4,zinc,bueno,3,mixta,0,3,1
+INM-0550,Calle 85 # 38-41,La Magdalena,Suroriente,INU-04,inundación,media,10.976297,-74.794306,104,7,ladrillo,regular,1,temporal,0,5,1
+INM-0551,Calle 48 # 12-68,villa del carmen,Centro,INU-05,inundación,media,10.989659,-74.808825,68,8,concreto,bueno,3,temporal,0,8,2
+INM-0552,Calle 3 # 69-13,Villa del Carmen,Suroriente,INU-06,inundación,baja,-74.842306,10.993571,235,4,bloque,bueno,1,mixta,1,2,1
+INM-0553,Calle 84 # 20-59,san roque,Suroccidente,INU-07,inundación,media,10.967403,-74.818313,175,5,zinc,bueno,3,temporal,1,5,1
+INM-0554,Calle 88 # 46-98,Villa Del Carmen,Centro,DES-01,deslizamiento,baja,-74.840066,10.958826,,21,ladrillo,malo,1,permanente,1,3,1
+INM-0555,Calle 85 # 56-6,Simón Bolívar,Centro,DES-02,deslizamiento,media,10.938266,-74.862806,,27,concreto,regular,2,mixta,0,2,1
+INM-0556,Calle 87 # 57-83,LaChinita,Suroccidente,DES-03,deslizamiento,alta,10.946512,-74.814292,,11,madera,bueno,3,permanente,1,4,1
+INM-0557,Calle 21 # 68-98,LaChinita,Centro,DES-04,deslizamiento,media,10.934179,-74.810572,,40,ladrillo,malo,1,permanente,0,11,2
+INM-0558,Calle 5 # 47-56,Siape,Centro,DES-05,deslizamiento,media,10.913099,-74.783196,,14,concreto,malo,3,permanente,1,3,1
+INM-0559,Calle 71 # 20-2,la magdalena,Norte,INC-01,incendio,baja,10.953207,-74.786162,,6,bloque,bueno,3,temporal,0,3,1
+INM-0560,Calle 52 # 42-30,los andes,Norte,INC-02,incendio,baja,10.943969,-74.766396,,1,ladrillo,ruinoso,3,temporal,0,3,1
+INM-0561,Calle 56 # 10-53,Simón Bolívar,Centro,INU-01,inundación,media,10.960315,-74.781236,84,8,ladrillo,regular,1,permanente,0,5,2
+INM-0562,Calle 8 # 2-68,las nieves,Ribera,INU-02,inundación,baja,10.971747,-74.763146,219,4,zinc,regular,2,temporal,0,1,1
+INM-0563,Calle 79 # 42-24,SIAPE,Centro,INU-03,inundación,alta,10.994643,-74.76401,270,2,madera,malo,2,mixta,0,8,2
+INM-0564,Calle 46 # 45-50,LosAndes,Suroccidente,INU-04,inundación,media,10.97398,-74.797507,189,5,bloque,regular,1,permanente,0,9,2
+INM-0565,Calle 94 # 41-29,LaMagdalena,Suroccidente,INU-05,inundación,alta,10.991853,-74.813715,211,3,ladrillo,malo,2,temporal,0,4,1
+INM-0566,Calle 83 # 47-10,LaMagdalena,Centro,INU-06,inundación,baja,10.992955,-74.840256,215,4,bahareque,malo,2,permanente,2,4,1
+INM-0567,Calle 8 # 31-71,LosAndes,Centro,INU-07,inundación,baja,10.963894,-74.818356,254,1,concreto,malo,1,mixta,0,7,1
+INM-0568,Calle 95 # 59-58,rebolo,Suroriente,DES-01,deslizamiento,baja,10.958787,-74.845564,,27,bloque,malo,3,temporal,0,9,2
+INM-0569,Calle 74 # 26-11,La Magdalena,Centro,DES-02,deslizamiento,baja,10.942568,-74.859564,,37,concreto,bueno,1,temporal,0,9,2
+INM-0570,Calle 55 # 25-1,LasNieves,Suroccidente,DES-03,deslizamiento,baja,10.948712,-74.808317,,27,madera,regular,2,temporal,1,4,1
+INM-0571,Calle 92 # 1-97,La Chinita,Centro,DES-04,deslizamiento,media,10.933645,-74.80553,,20,bahareque,bueno,2,temporal,0,5,1
+INM-0572,Calle 10 # 82-89,Simon Bolivar,Suroccidente,DES-05,deslizamiento,alta,10.91537,-74.780707,,17,bahareque,ruinoso,3,permanente,0,7,2
+INM-0573,Calle 52 # 61-90,La Chinita,Ribera,INC-01,incendio,media,10.947972,-74.788464,,7,madera,bueno,3,mixta,0,1,1
+INM-0574,Calle 96 # 31-86,Rebolo ,Suroriente,INC-02,incendio,alta,10.947472,-74.762219,,6,ladrillo,ruinoso,2,mixta,0,5,2
+INM-0575,Calle 37 # 71-13,SIAPE,Centro,INU-01,inundación,alta,10.962919,-74.781139,188,5,madera,regular,1,temporal,0,5,2
+INM-0576,Calle 56 # 69-84,Siape,Suroriente,INU-02,inundación,alta,10.97701,-74.763244,196,5,bahareque,bueno,2,permanente,0,4,1
+INM-0577,Calle 1 # 52-10,SIAPE,Suroccidente,INU-03,inundación,baja,10.998314,-74.758105,241,3,bahareque,regular,1,temporal,0,6,2
+INM-0578,Calle 25 # 70-34,Los Andes,Suroccidente,INU-04,inundación,alta,10.976841,-74.797216,184,8,bahareque,bueno,3,temporal,0,5,1
+INM-0579,Calle 50 # 68-54,ElPrado,Ribera,INU-05,inundación,alta,10.990906,-74.804836,251,2,concreto,bueno,1,mixta,1,3,1
+INM-0580,Calle 60 # 3-37,la magdalena,Ribera,INU-06,inundación,alta,10.99607,-74.839878,54,1,ladrillo,bueno,3,temporal,1,8,2
+INM-0581,Calle 16 # 35-2,REBOLO,Suroccidente,INU-07,inundación,baja,10.968169,-74.817233,284,3,ladrillo,regular,1,mixta,0,5,1
+INM-0582,Calle 89 # 99-73,Villa Del Carmen,Suroriente,DES-01,deslizamiento,baja,10.956015,-74.837171,,34,zinc,bueno,1,permanente,1,4,1
+INM-0583,Calle 51 # 8-45,san roque,Suroriente,DES-02,deslizamiento,baja,10.937635,-74.860407,,36,ladrillo,regular,3,temporal,0,4,2
+INM-0584,Calle 27 # 96-58,Villa Del Carmen,Suroriente,DES-03,deslizamiento,media,10.951583,-74.813418,,11,bloque,ruinoso,3,permanente,0,3,1
+INM-0585,Calle 14 # 40-70,Rebolo,Norte,DES-04,deslizamiento,alta,10.931288,-74.813578,,37,zinc,bueno,3,mixta,0,9,2
+INM-0586,Calle 68 # 30-80,LosAndes,Norte,DES-05,deslizamiento,media,10.912313,-74.783294,,17,bloque,malo,1,mixta,1,2,1
+INM-0587,Calle 58 # 34-66,la chinita,Suroccidente,INC-01,incendio,media,10.950504,-74.783889,,3,concreto,regular,2,temporal,2,7,1
+INM-0588,Calle 71 # 47-84,Los Andes,Centro,INC-02,incendio,baja,10.947603,-74.760784,,2,bahareque,bueno,1,mixta,0,3,1
+INM-0589,Calle 21 # 1-70,siape,Ribera,INU-01,inundación,media,10.957048,-74.7859,125,7,bahareque,malo,3,permanente,1,3,1
+INM-0590,Calle 42 # 19-3,SanRoque,Ribera,INU-02,inundación,baja,10.970095,-74.764527,272,0,zinc,regular,1,temporal,0,4,2
+INM-0591,Calle 16 # 65-59,LaChinita,Suroccidente,INU-03,inundación,alta,10.993998,-74.756211,183,2,concreto,regular,3,mixta,0,5,2
+INM-0592,Calle 26 # 74-39,El Prado,Suroccidente,INU-04,inundación,alta,10.972185,-74.800106,247,5,bahareque,regular,3,temporal,0,2,1
+INM-0593,Calle 87 # 54-30,Rebolo ,Norte,INU-05,inundación,media,10.986826,-74.810294,71,6,concreto,regular,1,permanente,1,3,1
+INM-0594,Calle 68 # 90-97,La Chinita,Norte,INU-06,inundación,baja,10.993556,-74.83897,106,3,madera,regular,1,temporal,0,2,1
+INM-0595,Calle 29 # 9-76,Rebolo,Suroccidente,INU-07,inundación,baja,10.964659,-74.813164,68,1,bahareque,malo,1,mixta,0,5,2
+INM-0596,Calle 73 # 55-72,Villa Del Carmen,Suroriente,DES-01,deslizamiento,baja,10.963709,-74.843258,,190,zinc,bueno,2,permanente,0,8,2
+INM-0597,Calle 56 # 61-29,Simón Bolívar,Norte,DES-02,deslizamiento,media,10.940372,-74.859258,,23,zinc,malo,3,temporal,3,5,2
+INM-0598,Calle 91 # 86-64,LasNieves,Suroccidente,DES-03,deslizamiento,media,10.953436,-74.808785,,25,bloque,bueno,3,temporal,0,7,2
+INM-0599,Calle 62 # 10-10,Siape,Norte,DES-04,deslizamiento,media,10.933425,-74.811359,,21,ladrillo,malo,3,temporal,0,5,1
+INM-0600,Calle 12 # 47-37,La Magdalena,Ribera,DES-05,deslizamiento,media,10.911734,-74.79033,,,zinc,ruinoso,2,mixta,1,1,1
+INM-0601,Calle 48 # 29-52,simón bolívar,Norte,INC-01,incendio,alta,10.945487,-74.791889,,7,concreto,bueno,3,mixta,0,4,1
+INM-0602,Calle 93 # 19-69,El Prado ,Centro,INC-02,incendio,alta,10.949609,-74.763815,,4,bloque,ruinoso,3,temporal,0,5,1
+INM-0603,Calle 67 # 30-29,las nieves,Ribera,INU-01,inundación,alta,10.963345,-74.782412,269,8,bahareque,regular,2,permanente,3,3,1
+INM-0604,Calle 10 # 16-99,Las Nieves,Ribera,INU-02,inundación,media,10.973061,-74.760259,134,7,bahareque,ruinoso,2,temporal,1,7,2
+INM-0605,Calle 90 # 26-74,la chinita,Centro,INU-03,inundación,alta,10.999653,-74.763147,134,7,bloque,ruinoso,1,permanente,0,3,1
+INM-0606,Calle 66 # 79-37,Simón Bolívar,Ribera,INU-04,inundación,baja,10.974942,-74.793529,45,4,zinc,regular,1,mixta,0,5,1
+INM-0607,Calle 18 # 61-2,Siape,Suroriente,INU-05,inundación,baja,10.989345,-74.80852,295,5,bloque,malo,1,temporal,3,5,1
+INM-0608,Calle 20 # 33-96,Siape,Suroriente,INU-06,inundación,alta,10.992907,-74.841703,279,3,ladrillo,regular,1,temporal,0,4,2
+INM-0609,Calle 20 # 36-52,La Chinita,Centro,INU-07,inundación,media,10.965998,-74.814171,68,1,bahareque,ruinoso,1,permanente,1,3,1
+INM-0610,Calle 12 # 84-10,san roque,Centro,DES-01,deslizamiento,media,10.956836,-74.844647,,13,zinc,bueno,3,permanente,0,10,4
+INM-0611,Calle 42 # 12-42,SIAPE,Suroccidente,DES-02,deslizamiento,alta,10.936608,-74.857855,,22,bahareque,malo,1,permanente,0,2,1
+INM-0612,Calle 46 # 16-81,san roque,Suroriente,DES-03,deslizamiento,baja,10.950538,-74.807099,,25,bahareque,regular,1,mixta,0,11,2
+INM-0613,Calle 2 # 10-23,EL PRADO,Centro,DES-04,deslizamiento,media,10.931636,-74.808104,,16,bahareque,bueno,2,permanente,0,4,1
+INM-0614,Calle 26 # 79-54,LosAndes,Centro,DES-05,deslizamiento,alta,10.915534,-74.790455,,13,bahareque,regular,1,mixta,0,5,1
+INM-0615,Calle 70 # 52-46,villa del carmen,Suroccidente,INC-01,incendio,baja,10.951369,-74.790329,,3,bahareque,ruinoso,1,temporal,0,6,2
+INM-0616,Calle 82 # 55-24,Los Andes,Centro,INC-02,incendio,media,10.946692,-74.76335,,7,bahareque,regular,1,mixta,0,6,2
+INM-0617,Calle 81 # 12-37,Siape,Ribera,INU-01,inundación,alta,10.96027,-74.781116,281,0,concreto,regular,2,temporal,0,7,1
+INM-0618,Calle 87 # 48-32,las nieves,Suroccidente,INU-02,inundación,baja,10.971652,-74.765794,32,0,zinc,malo,2,mixta,0,7,2
+INM-0619,Calle 30 # 12-88,san roque,Centro,INU-03,inundación,alta,10.997818,-74.762809,79,3,concreto,malo,1,temporal,0,7,1
+INM-0620,Calle 90 # 54-61,La Magdalena,Centro,INU-04,inundación,media,10.973744,-74.791552,164,0,ladrillo,bueno,2,temporal,0,6,2
+INM-0621,Calle 3 # 66-71,los andes,Ribera,INU-05,inundación,alta,10.988077,-74.812368,102,1,ladrillo,bueno,2,mixta,0,3,1
+INM-0622,Calle 5 # 50-58,El Prado ,Suroccidente,INU-06,inundación,baja,10.99317,-74.839384,95,0,bloque,bueno,3,permanente,0,3,1
+INM-0623,Calle 35 # 60-53,Rebolo ,Suroriente,INU-07,inundación,alta,10.963174,-74.814962,203,0,bahareque,bueno,3,mixta,0,1,1
+INM-0624,Calle 24 # 97-43,San Roque,Norte,DES-01,deslizamiento,baja,10.963524,-74.840917,,11,zinc,regular,1,permanente,0,4,1
+INM-0625,Calle 63 # 11-42,SanRoque,Suroriente,DES-02,deslizamiento,baja,10.942776,-74.858224,,33,madera,ruinoso,3,temporal,0,7,2
+INM-0626,Calle 36 # 54-40,LosAndes,Centro,DES-03,deslizamiento,alta,10.947839,-74.814564,,15,madera,malo,2,temporal,0,2,1
+INM-0627,Calle 35 # 99-82,EL PRADO,Suroccidente,DES-04,deslizamiento,alta,10.927286,-74.811631,,13,ladrillo,regular,2,permanente,3,1,1
+INM-0628,Calle 67 # 75-24,Simón Bolívar,Norte,DES-05,deslizamiento,alta,10.918267,-74.786229,,31,bloque,malo,1,mixta,1,2,1
+INM-0629,Calle 50 # 71-84,La Chinita,Ribera,INC-01,incendio,media,10.952125,-74.788564,,0,bloque,bueno,3,temporal,0,2,1
+INM-0630,Calle 84 # 21-78,Rebolo ,Ribera,INC-02,incendio,baja,10.949825,-74.76433,,3,bloque,bueno,2,temporal,0,3,1
+INM-0631,Calle 63 # 56-70,LasNieves,Norte,INU-01,inundación,alta,10.956616,-74.777344,47,5,bahareque,regular,3,permanente,0,13,2
+INM-0632,Calle 44 # 3-80,EL PRADO,Ribera,INU-02,inundación,baja,10.971086,-74.764929,283,3,bahareque,bueno,2,temporal,0,4,1
+INM-0633,Calle 47 # 36-7,Simon Bolivar,Suroccidente,INU-03,inundación,baja,10.996368,-74.754841,129,6,ladrillo,malo,3,temporal,0,8,2
+INM-0634,Calle 28 # 2-72,SanRoque,Centro,INU-04,inundación,alta,10.976104,-74.791842,272,1,madera,malo,3,temporal,3,2,1
+INM-0635,Calle 8 # 41-72,Simon Bolivar,Suroriente,INU-05,inundación,media,10.985361,-74.808579,89,5,zinc,regular,3,temporal,1,5,2
+INM-0636,Calle 23 # 44-9,la magdalena,Norte,INU-06,inundación,baja,10.998806,-74.839298,122,4,ladrillo,bueno,1,permanente,0,5,1
+INM-0637,Calle 46 # 50-47,La Chinita,Centro,INU-07,inundación,alta,10.967687,-74.816244,245,8,ladrillo,malo,3,mixta,0,3,1
+INM-0638,Calle 65 # 11-52,la magdalena,Suroccidente,DES-01,deslizamiento,alta,10.963997,-74.844942,,23,madera,bueno,3,mixta,0,4,1
+INM-0639,Calle 56 # 92-54,siape,Norte,DES-02,deslizamiento,baja,10.937907,-74.859438,,37,bloque,bueno,3,permanente,1,1,1
+INM-0640,Calle 93 # 45-6,simón bolívar,Ribera,DES-03,deslizamiento,alta,10.951694,-74.807554,,39,bloque,ruinoso,1,temporal,0,6,1
+INM-0641,Calle 53 # 82-91,siape,Ribera,DES-04,deslizamiento,alta,10.927716,-74.805389,,24,concreto,malo,3,mixta,0,10,2
+INM-0642,Calle 62 # 19-45,rebolo,Centro,DES-05,deslizamiento,alta,10.914098,-74.789655,,38,zinc,malo,1,permanente,1,3,2
+INM-0643,Calle 97 # 33-11,Los Andes,Norte,INC-01,incendio,media,10.952121,-74.788584,,8,ladrillo,bueno,2,temporal,2,4,1
+INM-0644,Calle 52 # 9-48,Rebolo ,Ribera,INC-02,incendio,baja,10.945971,-74.76077,,4,bahareque,regular,1,permanente,0,3,1
+INM-0645,Calle 22 # 56-4,Siape,Suroriente,INU-01,inundación,media,10.960075,-74.776538,166,4,concreto,malo,2,permanente,0,2,1
+INM-0646,Calle 26 # 16-36,las nieves,Centro,INU-02,inundación,baja,10.970182,-74.761678,170,4,bahareque,bueno,1,mixta,0,6,2
+INM-0647,Calle 63 # 67-98,LaChinita,Suroriente,INU-03,inundación,media,10.998515,-74.763844,114,8,bloque,regular,1,permanente,0,6,1
+INM-0648,Calle 64 # 46-15,LaMagdalena,Norte,INU-04,inundación,media,10.970268,-74.795685,220,8,bahareque,ruinoso,3,mixta,0,4,1
+INM-0649,Calle 6 # 37-24,SanRoque,Norte,INU-05,inundación,baja,10.988338,-74.807252,47,8,zinc,regular,3,permanente,0,3,1
+INM-0650,Calle 3 # 50-3,La Magdalena,Suroriente,INU-06,inundación,baja,10.99921,-74.835698,77,8,zinc,ruinoso,3,permanente,0,4,2
+INM-0651,Calle 28 # 61-11,el prado,Suroccidente,INU-07,inundación,media,10.969522,-74.81714,58,7,madera,bueno,3,temporal,0,4,1
+INM-0652,Calle 74 # 38-60,Villa Del Carmen,Suroccidente,DES-01,deslizamiento,media,10.961519,-74.840825,,21,concreto,regular,2,temporal,2,8,2
+INM-0653,Calle 68 # 2-87,san roque,Centro,DES-02,deslizamiento,baja,10.943575,-74.854154,,24,ladrillo,malo,2,mixta,1,2,1
+INM-0654,Calle 31 # 60-78,El Prado,Centro,DES-03,deslizamiento,alta,10.950415,-74.814619,,12,bahareque,regular,1,permanente,0,4,1
+INM-0655,Calle 4 # 71-47,LosAndes,Centro,DES-04,deslizamiento,alta,10.932846,-74.805089,,27,ladrillo,ruinoso,1,temporal,0,3,1
+INM-0656,Calle 81 # 98-12,SIAPE,Norte,DES-05,deslizamiento,media,10.91636,-74.782718,,21,bahareque,bueno,3,mixta,1,2,1
+INM-0657,Calle 96 # 60-26,san roque,Suroriente,INC-01,incendio,media,10.950992,-74.787209,,2,madera,malo,3,mixta,2,4,2
+INM-0658,Calle 51 # 2-54,siape,Suroriente,INC-02,incendio,media,10.944917,-74.76301,,6,zinc,ruinoso,2,mixta,1,6,1
+INM-0659,Calle 37 # 70-37,San Roque,Suroriente,INU-01,inundación,alta,10.96217,-74.783961,67,3,bloque,regular,1,mixta,0,2,1
+INM-0660,Calle 23 # 86-40,San Roque,Norte,INU-02,inundación,baja,10.974342,-74.757982,139,1,bahareque,bueno,3,mixta,0,2,1
+INM-0661,Calle 24 # 78-68,Los Andes,Norte,INU-03,inundación,alta,10.996743,-74.761316,63,2,bahareque,ruinoso,1,temporal,2,2,1
+INM-0662,Calle 98 # 68-36,El Prado,Centro,INU-04,inundación,media,10.975277,-74.795685,155,7,bahareque,regular,1,temporal,1,5,1
+INM-0663,Calle 72 # 5-17,San Roque,Suroccidente,INU-05,inundación,alta,10.986536,-74.811215,48,2,madera,malo,1,mixta,0,4,1
+INM-0664,Calle 17 # 45-57,SIAPE,Suroccidente,INU-06,inundación,media,10.995215,-74.844745,281,1,madera,ruinoso,1,permanente,0,3,1
+INM-0665,Calle 16 # 29-93,San Roque,Ribera,INU-07,inundación,baja,10.966072,-74.820329,32,5,bahareque,malo,3,temporal,0,1,1
+INM-0666,Calle 90 # 52-76,simón bolívar,Suroriente,DES-01,deslizamiento,alta,10.962777,-74.841923,,19,bahareque,regular,3,mixta,0,3,1
+INM-0667,Calle 62 # 72-96,La Magdalena,Centro,DES-02,deslizamiento,alta,10.936483,-74.863588,,18,concreto,malo,2,permanente,0,5,1
+INM-0668,Calle 95 # 35-35,El Prado ,Suroccidente,DES-03,deslizamiento,baja,10.949175,-74.810594,,30,bahareque,ruinoso,2,mixta,1,7,3
+INM-0669,Calle 10 # 22-64,Siape,Ribera,DES-04,deslizamiento,media,10.930817,-74.808788,,32,bahareque,ruinoso,1,permanente,1,2,1
+INM-0670,Calle 88 # 25-60,la magdalena,Ribera,DES-05,deslizamiento,baja,10.912711,-74.790201,,15,zinc,ruinoso,3,temporal,0,3,1
+INM-0671,Calle 21 # 44-90,siape,Suroccidente,INC-01,incendio,baja,10.949753,-74.783692,,2,zinc,bueno,2,temporal,2,4,2
+INM-0672,Calle 37 # 33-59,rebolo,Suroccidente,INC-02,incendio,media,10.944629,-74.762485,,6,madera,malo,3,temporal,0,4,1
+INM-0673,Calle 45 # 88-2,La Magdalena,Suroccidente,INU-01,inundación,alta,-74.776593,10.959603,155,6,bahareque,bueno,1,mixta,2,3,1
+INM-0674,Calle 68 # 10-93,San Roque,Suroccidente,INU-02,inundación,baja,10.974443,-74.765242,145,5,madera,regular,2,mixta,0,8,2
+INM-0675,Calle 11 # 2-72,Siape,Suroccidente,INU-03,inundación,media,10.993773,-74.763489,88,4,zinc,regular,2,mixta,1,3,1
+INM-0676,Calle 7 # 79-69,los andes,Centro,INU-04,inundación,baja,-74.793274,10.975998,152,4,bloque,ruinoso,2,mixta,1,2,1
+INM-0677,Calle 65 # 14-37,LosAndes,Ribera,INU-05,inundación,baja,10.991323,-74.813146,202,1,bahareque,ruinoso,2,mixta,0,3,1
+INM-0678,Calle 76 # 88-57,la magdalena,Ribera,INU-06,inundación,media,10.99553,-74.841031,114,1,concreto,bueno,1,permanente,1,2,1
+INM-0679,Calle 41 # 37-39,la magdalena,Suroccidente,INU-07,inundación,alta,10.961989,-74.813527,131,8,bahareque,malo,2,mixta,0,3,1
+INM-0680,Calle 12 # 18-16,SanRoque,Suroccidente,DES-01,deslizamiento,baja,10.957237,-74.845768,,11,concreto,ruinoso,1,mixta,0,9,2
+INM-0681,Calle 6 # 16-47,Siape,Suroriente,DES-02,deslizamiento,baja,10.936707,-74.859643,,11,,bueno,2,mixta,1,7,2
+INM-0682,Calle 30 # 52-62,Siape,Norte,DES-03,deslizamiento,baja,10.951451,-74.813829,,30,zinc,regular,1,temporal,1,6,2
+INM-0683,Calle 77 # 64-96,LosAndes,Centro,DES-04,deslizamiento,media,10.932987,-74.809196,,18,madera,regular,2,permanente,0,4,1
+INM-0684,Calle 27 # 68-66,LaChinita,Centro,DES-05,deslizamiento,baja,-74.782318,10.915977,,28,bahareque,ruinoso,3,mixta,0,3,1
+INM-0685,Calle 88 # 55-16,EL PRADO,Norte,INC-01,incendio,media,10.945501,-74.793131,,4,bloque,regular,2,temporal,0,5,1
+INM-0686,Calle 90 # 65-41,La Magdalena,Ribera,INC-02,incendio,media,10.944944,-74.764051,,190,bahareque,malo,3,permanente,0,1,1
+INM-0687,Calle 60 # 98-94,san roque,Norte,INU-01,inundación,baja,10.960803,-74.781714,204,2,bloque,regular,1,permanente,0,6,1
+INM-0688,Calle 64 # 17-92,SIAPE,Norte,INU-02,inundación,alta,10.971739,-74.765387,146,5,zinc,bueno,2,temporal,0,1,1
+INM-0689,Calle 34 # 32-90,las nieves,Suroriente,INU-03,inundación,alta,10.999062,-74.75687,30,8,madera,bueno,1,temporal,1,3,1
+INM-0690,Calle 76 # 83-10,Los Andes,Suroriente,INU-04,inundación,alta,10.974229,-74.793431,147,3,bahareque,bueno,3,mixta,0,5,1
+INM-0691,Calle 37 # 20-9,rebolo,Suroriente,INU-05,inundación,alta,10.986755,-74.812605,215,4,bahareque,bueno,3,temporal,1,10,3
+INM-0692,Calle 71 # 93-17,rebolo,Norte,INU-06,inundación,media,10.995047,-74.845168,128,1,madera,regular,3,permanente,0,4,1
+INM-0693,Calle 92 # 88-4,La Magdalena,Ribera,INU-07,inundación,alta,10.967697,-74.820442,262,5,zinc,ruinoso,1,permanente,1,3,1
+INM-0694,Calle 17 # 84-54,LaMagdalena,Centro,DES-01,deslizamiento,media,10.963179,-74.843387,,34,ladrillo,bueno,1,mixta,0,3,1
+INM-0695,Calle 29 # 40-96,el prado,Norte,DES-02,deslizamiento,alta,10.937485,-74.855581,,37,concreto,regular,1,mixta,0,3,1
+INM-0696,Calle 22 # 91-78,siape,Suroccidente,DES-03,deslizamiento,media,10.946233,-74.807785,,37,bahareque,bueno,3,permanente,0,3,1
+INM-0697,Calle 73 # 75-97,LaMagdalena,Suroriente,DES-04,deslizamiento,alta,10.933873,-74.807714,,28,concreto,regular,1,permanente,0,5,2
+INM-0698,Calle 33 # 63-99,los andes,Norte,DES-05,deslizamiento,alta,10.916885,-74.782812,,19,bahareque,bueno,3,temporal,0,3,1
+INM-0699,Calle 10 # 66-76,Rebolo,Centro,INC-01,incendio,media,10.946038,-74.789027,,8,madera,regular,1,permanente,1,1,1
+INM-0700,Calle 24 # 49-55,LaMagdalena,Suroccidente,INC-02,incendio,alta,10.944126,-74.763653,,6,bahareque,bueno,1,permanente,2,2,1
+INM-0701,Calle 68 # 42-68,Los Andes,Suroccidente,INU-01,inundación,baja,10.957494,-74.776184,76,3,zinc,regular,2,permanente,0,9,2
+INM-0702,Calle 78 # 24-11,El Prado,Centro,INU-02,inundación,baja,10.972845,-74.763435,33,6,bahareque,regular,3,mixta,0,6,1
+INM-0703,Calle 60 # 33-91,los andes,Ribera,INU-03,inundación,baja,11.000174,-74.757341,213,0,concreto,ruinoso,1,temporal,0,3,1
+INM-0704,Calle 97 # 36-51,LosAndes,Suroccidente,INU-04,inundación,media,10.970006,-74.792611,49,3,madera,regular,1,mixta,0,3,1
+INM-0705,Calle 3 # 12-13,Rebolo ,Centro,INU-05,inundación,alta,10.986648,-74.810825,249,0,bahareque,regular,3,mixta,0,2,1
+INM-0706,Calle 67 # 51-78,El Prado ,Norte,INU-06,inundación,alta,10.994911,-74.84549,198,3,bloque,regular,2,mixta,2,11,2
+INM-0707,Calle 16 # 30-10,LosAndes,Ribera,INU-07,inundación,alta,10.969432,-74.812533,264,5,concreto,ruinoso,3,mixta,1,6,1
+INM-0708,Calle 64 # 32-1,SIAPE,Ribera,DES-01,deslizamiento,alta,10.963173,-74.839888,,36,bahareque,,3,temporal,0,4,1
+INM-0709,Calle 46 # 54-68,La Magdalena,Centro,DES-02,deslizamiento,baja,10.941709,-74.862176,,21,madera,ruinoso,2,temporal,0,3,1
+INM-0710,Calle 76 # 59-86,La Chinita,Suroccidente,DES-03,deslizamiento,alta,10.951006,-74.811295,,39,ladrillo,regular,2,temporal,0,1,1
+INM-0711,Calle 31 # 82-42,Simón Bolívar,Centro,DES-04,deslizamiento,baja,10.931609,-74.812063,,35,concreto,bueno,2,temporal,0,5,1
+INM-0712,Calle 43 # 25-44,SIAPE,Suroriente,DES-05,deslizamiento,alta,10.916256,-74.786445,,35,bloque,ruinoso,2,temporal,2,7,2
+INM-0713,Calle 88 # 63-15,ElPrado,Centro,INC-01,incendio,baja,10.952602,-74.78903,,6,concreto,ruinoso,1,permanente,0,5,1
+INM-0714,Calle 6 # 56-25,los andes,Norte,INC-02,incendio,media,10.945841,-74.761073,,2,madera,,2,temporal,0,4,1
+INM-0715,Calle 40 # 87-42,Rebolo,Suroriente,INU-01,inundación,baja,10.958631,-74.776253,146,0,ladrillo,ruinoso,1,permanente,0,1,1
+INM-0716,Calle 75 # 17-13,los andes,Suroriente,INU-02,inundación,alta,10.970961,-74.759808,261,0,madera,ruinoso,1,mixta,0,8,2
+INM-0717,Calle 67 # 26-68,Los Andes,Ribera,INU-03,inundación,baja,10.993886,-74.758129,22,0,ladrillo,bueno,1,mixta,1,4,2
+INM-0718,Calle 25 # 75-77,las nieves,Ribera,INU-04,inundación,media,10.972613,-74.792406,72,4,bloque,bueno,3,mixta,2,5,2
+INM-0719,Calle 31 # 96-8,LosAndes,Ribera,INU-05,inundación,alta,10.99054,-74.804857,97,1,concreto,malo,2,temporal,0,2,1
+INM-0720,Calle 44 # 46-80,LasNieves,Centro,INU-06,inundación,media,10.996828,-74.84294,150,7,zinc,ruinoso,1,temporal,0,2,1
+INM-0721,Calle 26 # 2-23,simón bolívar,Suroriente,INU-07,inundación,media,10.962352,-74.818154,255,1,zinc,malo,3,mixta,1,2,1
+INM-0722,Calle 36 # 84-49,Villa Del Carmen,Centro,DES-01,deslizamiento,alta,10.957122,-74.837882,,26,concreto,malo,1,permanente,1,8,2
+INM-0723,Calle 51 # 58-3,rebolo,Suroriente,DES-02,deslizamiento,alta,10.940293,-74.854515,,17,concreto,malo,3,permanente,0,4,2
+INM-0724,Calle 63 # 78-9,ElPrado,Centro,DES-03,deslizamiento,baja,10.949649,-74.816748,,20,concreto,regular,3,permanente,0,4,1
+INM-0725,Calle 41 # 35-54,REBOLO,Suroccidente,DES-04,deslizamiento,baja,10.934074,-74.813182,,17,zinc,bueno,2,mixta,1,2,1
+INM-0726,Calle 78 # 91-95,los andes,Norte,DES-05,deslizamiento,media,10.91093,-74.781911,,31,zinc,bueno,2,permanente,0,6,1
+INM-0727,Calle 97 # 37-51,las nieves,Centro,INC-01,incendio,baja,10.949317,-74.78483,,7,madera,malo,1,mixta,0,7,1
+INM-0728,Calle 50 # 82-74,Las Nieves,Ribera,INC-02,incendio,alta,10.944196,-74.757757,,7,bloque,bueno,1,permanente,0,5,1
+INM-0729,Calle 63 # 18-35,simón bolívar,Ribera,INU-01,inundación,baja,10.963538,-74.784618,92,4,concreto,bueno,2,mixta,1,5,1
+INM-0730,Calle 46 # 83-3,Villa del Carmen,Norte,INU-02,inundación,baja,10.973317,-74.764055,22,7,madera,ruinoso,3,temporal,1,10,2
+INM-0731,Calle 89 # 28-81,siape,Suroccidente,INU-03,inundación,media,11.000298,-74.763304,158,6,concreto,malo,2,temporal,0,4,1
+INM-0732,Calle 51 # 17-47,La Chinita,Norte,INU-04,inundación,alta,10.969525,-74.794902,277,7,bloque,bueno,3,permanente,0,4,2
+INM-0733,Calle 56 # 30-47,la chinita,Suroccidente,INU-05,inundación,media,10.988736,-74.809509,87,7,concreto,regular,1,temporal,0,1,1
+INM-0734,Calle 98 # 9-95,El Prado ,Ribera,INU-06,inundación,alta,10.993684,-74.836571,75,4,bloque,malo,1,temporal,1,2,1
+INM-0735,Calle 76 # 43-29,san roque,Ribera,INU-07,inundación,alta,10.969844,-74.815823,121,6,concreto,ruinoso,2,temporal,1,7,2
+INM-0736,Calle 13 # 52-34,Simon Bolívar,Ribera,DES-01,deslizamiento,media,10.957204,-74.838603,,32,madera,ruinoso,1,permanente,0,9,3
+INM-0737,Calle 5 # 40-59,la chinita,Suroccidente,DES-02,deslizamiento,baja,10.938305,-74.855884,,21,bahareque,malo,2,permanente,0,1,1
+INM-0738,Calle 21 # 55-64,la magdalena,Norte,DES-03,deslizamiento,baja,10.949986,-74.809898,,25,zinc,ruinoso,2,mixta,1,1,1
+INM-0739,Calle 1 # 89-96,Villa del Carmen,Norte,DES-04,deslizamiento,media,10.929757,-74.807609,,37,ladrillo,bueno,3,temporal,2,2,1
+INM-0740,Calle 28 # 47-93,los andes,Suroccidente,DES-05,deslizamiento,media,10.911179,-74.781601,,23,concreto,bueno,1,mixta,1,5,1
+INM-0741,Calle 60 # 66-47,siape,Norte,INC-01,incendio,media,10.951216,-74.79104,,7,zinc,regular,3,permanente,0,15,3
+INM-0742,Calle 84 # 95-42,los andes,Centro,INC-02,incendio,baja,10.943315,-74.761003,,3,bloque,ruinoso,3,mixta,1,3,2
+INM-0743,Calle 3 # 68-10,LasNieves,Suroriente,INU-01,inundación,baja,10.95684,-74.783801,217,7,ladrillo,ruinoso,2,mixta,2,4,1
+INM-0744,Calle 47 # 44-20,las nieves,Suroriente,INU-02,inundación,baja,10.970975,-74.759093,51,2,bahareque,malo,1,temporal,2,3,1
+INM-0745,Calle 68 # 83-65,REBOLO,Suroriente,INU-03,inundación,alta,10.998657,-74.75677,202,4,madera,bueno,3,permanente,0,1,1
+INM-0746,Calle 96 # 25-96,SanRoque,Norte,INU-04,inundación,alta,10.971262,-74.793394,36,1,concreto,ruinoso,3,mixta,0,5,2
+INM-0747,Calle 79 # 74-53,villa del carmen,Suroriente,INU-05,inundación,media,10.988638,-74.809074,109,0,concreto,regular,2,mixta,1,5,1
+INM-0748,Calle 40 # 25-33,Simón Bolívar,Suroccidente,INU-06,inundación,alta,10.999106,-74.840787,175,4,bloque,regular,2,temporal,0,1,1
+INM-0749,Calle 20 # 38-6,la magdalena,Centro,INU-07,inundación,media,10.962459,-74.818863,73,2,bahareque,malo,3,temporal,0,6,2
+INM-0750,Calle 52 # 53-92,La Chinita,Suroccidente,DES-01,deslizamiento,media,10.963405,-74.840094,,38,bahareque,ruinoso,3,temporal,0,2,1
+INM-0751,Calle 39 # 52-73,Villa Del Carmen,Centro,DES-02,deslizamiento,media,10.941072,-74.858687,,21,bloque,ruinoso,2,permanente,0,3,1
+INM-0752,Calle 29 # 37-15,SIAPE,Centro,DES-03,deslizamiento,alta,10.952769,-74.809532,,13,concreto,ruinoso,3,permanente,0,7,2
+INM-0753,Calle 30 # 72-39,siape,Ribera,DES-04,deslizamiento,media,10.931823,-74.805912,,39,ladrillo,regular,3,temporal,0,4,1
+INM-0754,Calle 26 # 98-90,la magdalena,Centro,DES-05,deslizamiento,media,10.914586,-74.782707,,28,bahareque,regular,3,mixta,0,2,1
+INM-0755,Calle 64 # 33-37,LasNieves,Suroccidente,INC-01,incendio,baja,10.951852,-74.786001,,3,ladrillo,malo,1,mixta,1,7,1
+INM-0756,Calle 97 # 59-53,Siape,Centro,INC-02,incendio,media,10.943568,-74.761198,,3,concreto,bueno,2,mixta,0,2,1
+INM-0757,Calle 70 # 86-75,El Prado,Suroriente,INU-01,inundación,alta,10.961255,-74.781621,249,2,bahareque,bueno,3,mixta,1,3,1
+INM-0758,Calle 8 # 10-43,Los Andes,Norte,INU-02,inundación,alta,10.974936,-74.760932,34,1,madera,regular,3,temporal,0,3,1
+INM-0759,Calle 97 # 33-47,La Magdalena,Suroccidente,INU-03,inundación,alta,10.996072,-74.764289,97,6,madera,ruinoso,1,permanente,1,8,2
+INM-0760,Calle 11 # 18-84,REBOLO,Suroriente,INU-04,inundación,baja,10.976169,-74.797557,79,5,ladrillo,bueno,3,temporal,1,4,1
+INM-0761,Calle 33 # 27-66,el prado,Suroriente,INU-05,inundación,media,10.988286,-74.811794,127,5,zinc,regular,3,permanente,0,4,2
+INM-0762,Calle 98 # 19-54,LasNieves,Ribera,INU-06,inundación,baja,10.993199,-74.841937,44,4,bahareque,regular,3,permanente,0,12,2
+INM-0763,Calle 72 # 37-14,san roque,Centro,INU-07,inundación,baja,10.968531,-74.817737,79,7,zinc,bueno,3,temporal,1,2,1
+INM-0764,Calle 40 # 70-14,Rebolo ,Norte,DES-01,deslizamiento,media,10.957549,-74.846048,,16,zinc,ruinoso,1,permanente,2,1,1
+INM-0765,Calle 78 # 42-6,San Roque,Ribera,DES-02,deslizamiento,baja,10.94322,-74.85809,,11,zinc,regular,3,temporal,0,2,1
+INM-0766,Calle 41 # 22-83,Rebolo,Ribera,DES-03,deslizamiento,baja,10.953014,-74.81012,,18,ladrillo,ruinoso,3,mixta,0,2,1
+INM-0767,Calle 73 # 39-26,SIAPE,Centro,DES-04,deslizamiento,baja,10.927186,-74.806361,,37,bahareque,regular,1,mixta,0,5,1
+INM-0768,Calle 50 # 2-52,LaChinita,Suroccidente,DES-05,deslizamiento,media,10.91187,-74.780812,,26,concreto,bueno,3,mixta,1,12,2
+INM-0769,Calle 92 # 85-47,rebolo,Norte,INC-01,incendio,baja,10.949964,-74.785602,,1,madera,regular,3,mixta,1,3,1
+INM-0770,Calle 55 # 90-84,La Magdalena,Centro,INC-02,incendio,media,10.949746,-74.764288,,6,zinc,regular,2,permanente,0,2,1
+INM-0771,Calle 70 # 13-43,SIAPE,Suroccidente,INU-01,inundación,alta,10.95965,-74.78469,243,1,madera,regular,1,mixta,0,4,1
+INM-0772,Calle 62 # 51-80,LosAndes,Suroriente,INU-02,inundación,media,10.972142,-74.759553,219,0,concreto,ruinoso,3,mixta,2,3,1
+INM-0773,Calle 59 # 92-38,los andes,Norte,INU-03,inundación,media,11.000268,-74.755109,46,6,bahareque,ruinoso,2,permanente,1,1,1
+INM-0774,Calle 67 # 97-68,SanRoque,Suroriente,INU-04,inundación,media,10.970298,-74.7982,42,2,zinc,ruinoso,1,temporal,1,8,2
+INM-0775,Calle 53 # 24-72,LasNieves,Centro,INU-05,inundación,media,10.985682,-74.813792,80,0,bloque,bueno,2,temporal,1,5,2
+INM-0776,Calle 60 # 33-23,La Chinita,Ribera,INU-06,inundación,baja,10.998613,-74.838642,32,5,zinc,ruinoso,1,mixta,2,6,1
+INM-0777,Calle 41 # 54-97,Villa Del Carmen,Norte,INU-07,inundación,media,10.969733,-74.813304,97,2,zinc,bueno,1,mixta,0,2,1
+INM-0778,Calle 87 # 75-12,SanRoque,Ribera,DES-01,deslizamiento,media,10.962454,-74.844341,,24,bloque,malo,2,permanente,1,9,2
+INM-0779,Calle 22 # 23-38,La Chinita,Suroccidente,DES-02,deslizamiento,baja,10.937558,-74.858445,,36,concreto,ruinoso,2,mixta,1,5,1
+INM-0780,Calle 61 # 43-3,rebolo,Centro,DES-03,deslizamiento,media,10.949812,-74.809951,,14,bahareque,regular,2,temporal,0,4,1
+INM-0781,Calle 26 # 52-46,los andes,Norte,DES-04,deslizamiento,media,10.933724,-74.80605,,34,bloque,malo,1,temporal,1,3,1
+INM-0782,Calle 87 # 49-79,villa del carmen,Norte,DES-05,deslizamiento,media,10.916029,-74.784584,,13,zinc,bueno,1,temporal,2,3,1
+INM-0783,Calle 11 # 29-2,Villa del Carmen,Norte,INC-01,incendio,alta,10.946992,-74.785075,,0,madera,bueno,3,temporal,0,6,2
+INM-0784,Calle 52 # 23-54,SIAPE,Suroriente,INC-02,incendio,media,10.95018,-74.759421,,5,ladrillo,regular,2,temporal,1,3,1
+INM-0785,Calle 73 # 7-30,san roque,Norte,INU-01,inundación,baja,10.960037,-74.785541,38,5,bahareque,regular,3,permanente,0,3,1
+INM-0786,Calle 70 # 25-53,LaMagdalena,Suroriente,INU-02,inundación,baja,10.976267,-74.766209,183,0,bloque,regular,1,mixta,0,4,2
+INM-0787,Calle 89 # 94-73,Los Andes,Ribera,INU-03,inundación,alta,10.995151,-74.759771,224,5,zinc,ruinoso,3,temporal,0,2,1
+INM-0788,Calle 39 # 64-24,REBOLO,Ribera,INU-04,inundación,baja,10.974279,-74.797502,224,7,ladrillo,ruinoso,3,permanente,0,2,1
+INM-0789,Calle 63 # 57-57,Siape,Suroriente,INU-05,inundación,alta,10.986656,-74.807646,227,7,bloque,bueno,2,temporal,0,4,1
+INM-0790,Calle 20 # 14-75,la chinita,Centro,INU-06,inundación,media,10.995868,-74.845192,258,4,ladrillo,regular,2,mixta,1,5,1
+INM-0791,Calle 14 # 29-2,villa del carmen,Suroccidente,INU-07,inundación,media,10.967953,-74.821901,271,5,bahareque,bueno,3,permanente,0,2,1
+INM-0792,Calle 49 # 95-13,siape,Ribera,DES-01,deslizamiento,alta,10.958061,-74.843447,,16,bloque,,2,temporal,1,3,2
+INM-0793,Calle 88 # 92-15,La Chinita,Norte,DES-02,deslizamiento,baja,10.941678,-74.862627,,37,bloque,malo,1,mixta,0,2,1
+INM-0794,Calle 45 # 31-80,SanRoque,Norte,DES-03,deslizamiento,media,10.95087,-74.812685,,15,ladrillo,malo,3,mixta,0,4,2
+INM-0795,Calle 58 # 35-99,la magdalena,Centro,DES-04,deslizamiento,alta,10.932193,-74.812577,,28,ladrillo,malo,1,mixta,0,2,1
+INM-0796,Calle 73 # 51-80,Simon Bolivar,Suroriente,DES-05,deslizamiento,alta,10.917231,-74.788287,,36,zinc,bueno,2,temporal,1,5,1
+INM-0797,Calle 99 # 87-16,LaMagdalena,Suroccidente,INC-01,incendio,media,10.949663,-74.790012,,5,bahareque,ruinoso,3,mixta,0,1,1
+INM-0798,Calle 45 # 77-81,Simon Bolívar,Norte,INC-02,incendio,alta,10.946989,-74.766703,,0,ladrillo,ruinoso,2,temporal,0,3,2
+INM-0799,Calle 53 # 1-15,Villa del Carmen,Suroccidente,INU-01,inundación,media,10.958833,-74.780029,264,7,zinc,ruinoso,2,permanente,2,6,2
+INM-0800,Calle 63 # 42-90,ElPrado,Suroccidente,INU-02,inundación,baja,10.97475,-74.762363,284,3,zinc,malo,3,permanente,3,5,3
+INM-0801,Calle 56 # 38-30,rebolo,Suroccidente,INU-03,inundación,baja,10.993104,-74.761452,163,4,zinc,ruinoso,1,permanente,0,9,2
+INM-0802,Calle 67 # 55-14,Los Andes,Centro,INU-04,inundación,alta,10.969592,-74.796158,200,5,ladrillo,ruinoso,3,permanente,2,10,4
+INM-0803,Calle 2 # 23-52,ElPrado,Norte,INU-05,inundación,alta,10.985916,-74.80967,278,7,zinc,ruinoso,2,permanente,0,4,1
+INM-0804,Calle 6 # 68-38,LosAndes,Suroccidente,INU-06,inundación,baja,10.997987,-74.843926,38,5,madera,ruinoso,1,mixta,0,6,2
+INM-0805,Calle 15 # 60-14,SIAPE,Suroriente,INU-07,inundación,baja,10.963685,-74.81377,205,5,zinc,regular,1,temporal,0,3,1
+INM-0806,Calle 15 # 26-90,SIAPE,Suroccidente,DES-01,deslizamiento,alta,10.960724,-74.844594,,17,bahareque,bueno,3,mixta,0,2,1
+INM-0807,Calle 50 # 84-65,el prado,Ribera,DES-02,deslizamiento,baja,10.941554,-74.858182,,11,ladrillo,bueno,2,temporal,2,7,1
+INM-0808,Calle 70 # 56-67,Las Nieves,Norte,DES-03,deslizamiento,alta,10.948456,-74.815385,,25,ladrillo,malo,2,temporal,2,3,1
+INM-0809,Calle 40 # 93-36,Simon Bolívar,Ribera,DES-04,deslizamiento,media,10.92845,-74.811507,,17,bloque,malo,2,permanente,0,9,2
+INM-0810,Calle 68 # 32-88,la magdalena,Centro,DES-05,deslizamiento,media,10.916007,-74.785277,,17,bahareque,ruinoso,2,temporal,0,1,1
+INM-0811,Calle 78 # 56-35,rebolo,Suroriente,INC-01,incendio,baja,10.946926,-74.787829,,6,concreto,ruinoso,1,temporal,2,7,2
+INM-0812,Calle 70 # 5-83,LaMagdalena,Ribera,INC-02,incendio,alta,10.950832,-74.766091,,5,ladrillo,malo,3,mixta,0,4,2
+INM-0813,Calle 25 # 19-41,villa del carmen,Norte,INU-01,inundación,media,10.961918,-74.780332,,7,ladrillo,ruinoso,1,mixta,0,8,2
+INM-0814,Calle 6 # 94-58,LaMagdalena,Norte,INU-02,inundación,media,10.973451,-74.761491,116,6,ladrillo,malo,3,temporal,0,5,1
+INM-0815,Calle 4 # 96-47,LaMagdalena,Ribera,INU-03,inundación,baja,10.99409,-74.758139,295,7,concreto,regular,2,temporal,2,8,2
+INM-0816,Calle 67 # 14-93,LaMagdalena,Suroriente,INU-04,inundación,alta,10.977059,-74.795114,150,4,bloque,bueno,1,permanente,0,3,1
+INM-0817,Calle 24 # 95-65,La Magdalena,Norte,INU-05,inundación,alta,10.987201,-74.811273,110,3,zinc,malo,2,permanente,1,4,1
+INM-0818,Calle 24 # 19-55,LosAndes,Suroriente,INU-06,inundación,baja,10.998172,-74.841911,173,3,zinc,regular,1,permanente,2,8,2
+INM-0819,Calle 28 # 30-94,Siape,Centro,INU-07,inundación,media,10.96624,-74.812807,73,8,zinc,regular,3,temporal,0,2,1
+INM-0820,Calle 63 # 25-69,San Roque,Suroriente,DES-01,deslizamiento,media,10.963414,-74.837065,,24,madera,malo,1,permanente,1,5,1
+INM-0821,Calle 91 # 52-34,villa del carmen,Norte,DES-02,deslizamiento,media,10.935974,-74.857533,,16,madera,bueno,1,temporal,0,4,1
+INM-0822,Calle 52 # 70-29,San Roque,Suroccidente,DES-03,deslizamiento,media,10.947807,-74.807439,,35,zinc,malo,2,permanente,0,7,2
+INM-0823,Calle 68 # 48-30,LaMagdalena,Suroccidente,DES-04,deslizamiento,alta,10.928559,-74.810346,,27,concreto,ruinoso,2,permanente,0,3,1
+INM-0824,Calle 98 # 70-56,la chinita,Suroccidente,DES-05,deslizamiento,alta,10.916871,-74.788671,,29,madera,malo,3,temporal,0,3,1
+INM-0825,Calle 53 # 21-16,las nieves,Norte,INC-01,incendio,baja,10.949947,-74.789536,,2,bahareque,regular,2,permanente,0,5,1
+INM-0826,Calle 4 # 24-92,LaChinita,Centro,INC-02,incendio,media,10.949739,-74.762486,,6,zinc,ruinoso,2,permanente,0,1,1
+INM-0827,Calle 8 # 82-87,Las Nieves,Norte,INU-01,inundación,alta,10.961107,-74.783939,179,4,madera,bueno,3,mixta,1,5,2
+INM-0828,Calle 23 # 8-61,las nieves,Norte,INU-02,inundación,alta,10.969848,-74.762993,270,4,zinc,bueno,1,mixta,0,7,2
+INM-0829,Calle 10 # 46-79,Villa Del Carmen,Suroriente,INU-03,inundación,media,10.995523,-74.7598,40,4,zinc,bueno,3,mixta,0,4,1
+INM-0830,Calle 92 # 70-64,LaChinita,Ribera,INU-04,inundación,media,10.970111,-74.796652,229,1,bahareque,ruinoso,2,mixta,0,7,2
+INM-0831,Calle 92 # 54-75,Rebolo ,Ribera,INU-05,inundación,baja,10.991496,-74.808318,29,6,concreto,ruinoso,1,mixta,0,8,3
+INM-0832,Calle 73 # 42-18,la chinita,Centro,INU-06,inundación,baja,10.998136,-74.843677,134,6,bahareque,ruinoso,1,permanente,0,3,1
+INM-0833,Calle 92 # 6-45,simón bolívar,Norte,INU-07,inundación,baja,10.96727,-74.816006,222,5,bloque,malo,2,temporal,0,2,1
+INM-0834,Calle 47 # 82-16,El Prado,Centro,DES-01,deslizamiento,baja,10.958405,-74.845074,,20,zinc,bueno,3,mixta,0,6,2
+INM-0835,Calle 12 # 92-29,LaMagdalena,Norte,DES-02,deslizamiento,media,10.93619,-74.855464,,36,bahareque,malo,2,permanente,2,4,1
+INM-0836,Calle 93 # 68-48,siape,Suroriente,DES-03,deslizamiento,baja,10.945496,-74.807674,,38,bahareque,malo,1,mixta,2,2,1
+INM-0837,Calle 44 # 56-44,los andes,Ribera,DES-04,deslizamiento,alta,10.928462,-74.810431,,21,bloque,malo,2,permanente,1,4,1
+INM-0838,Calle 41 # 1-69,Las Nieves,Centro,DES-05,deslizamiento,media,10.917089,-74.784811,,40,bloque,bueno,2,mixta,2,7,2
+INM-0839,Calle 97 # 87-39,las nieves,Suroccidente,INC-01,incendio,media,10.948968,-74.789538,,2,bahareque,malo,3,permanente,2,4,1
+INM-0840,Calle 70 # 1-2,SanRoque,Centro,INC-02,incendio,alta,10.946197,-74.757845,,2,concreto,ruinoso,1,permanente,0,5,1
+INM-0841,Calle 63 # 59-21,Simón Bolívar,Norte,INU-01,inundación,media,10.960951,-74.780701,62,8,madera,ruinoso,1,permanente,0,7,2
+INM-0842,Calle 43 # 43-1,Simon Bolívar,Suroccidente,INU-02,inundación,baja,10.971563,-74.757916,128,4,bloque,ruinoso,1,mixta,0,3,1
+INM-0843,Calle 88 # 55-87,San Roque,Norte,INU-03,inundación,alta,10.998771,-74.761226,236,5,bloque,regular,3,permanente,0,14,3
+INM-0844,Calle 39 # 9-48,LasNieves,Norte,INU-04,inundación,media,10.969481,-74.797503,289,8,concreto,ruinoso,1,mixta,0,1,1
+INM-0845,Calle 45 # 13-24,LosAndes,Suroriente,INU-05,inundación,alta,10.990529,-74.807829,65,1,bloque,bueno,1,mixta,0,3,1
+INM-0846,Calle 58 # 38-80,La Magdalena,Norte,INU-06,inundación,media,10.996939,-74.844443,81,8,bloque,regular,3,temporal,0,4,2
+INM-0847,Calle 16 # 97-33,SIAPE,Norte,INU-07,inundación,alta,-74.821691,10.96365,230,4,ladrillo,malo,3,mixta,1,2,1
+INM-0848,Calle 29 # 28-42,Rebolo,Centro,DES-01,deslizamiento,media,10.963796,-74.843813,,29,concreto,regular,1,permanente,0,6,1
+INM-0849,Calle 52 # 72-10,Villa del Carmen,Suroccidente,DES-02,deslizamiento,baja,10.938581,-74.855612,,16,concreto,bueno,3,mixta,1,13,4
+INM-0850,Calle 76 # 79-44,Villa Del Carmen,Norte,DES-03,deslizamiento,media,10.945464,-74.813909,,16,bloque,bueno,3,temporal,0,1,1
+INM-0851,Calle 62 # 86-47,los andes,Norte,DES-04,deslizamiento,baja,10.934185,-74.809054,,35,concreto,regular,2,temporal,0,6,1
+INM-0852,Calle 39 # 38-23,LaMagdalena,Norte,DES-05,deslizamiento,media,10.918462,-74.782369,,15,ladrillo,regular,2,temporal,0,4,1
+INM-0853,Calle 98 # 32-8,Simón Bolívar,Suroriente,INC-01,incendio,media,10.946149,-74.783264,,0,zinc,ruinoso,1,mixta,0,2,1
+INM-0854,Calle 73 # 46-91,LaMagdalena,Norte,INC-02,incendio,baja,10.950538,-74.765783,,4,bloque,regular,3,mixta,0,8,2
+INM-0855,Calle 36 # 29-91,san roque,Suroccidente,INU-01,inundación,media,10.960776,-74.782752,142,4,ladrillo,regular,1,permanente,0,9,2
+INM-0856,Calle 52 # 37-51,REBOLO,Ribera,INU-02,inundación,alta,10.976137,-74.760103,41,,concreto,ruinoso,2,permanente,0,5,1
+INM-0857,Calle 66 # 86-86,La Magdalena,Suroriente,INU-03,inundación,media,10.996925,-74.755082,140,6,concreto,regular,2,permanente,0,2,1
+INM-0858,Calle 61 # 89-19,Las Nieves,Suroccidente,INU-04,inundación,alta,10.971837,-74.79433,77,4,ladrillo,regular,2,temporal,0,3,1
+INM-0859,Calle 72 # 63-65,LaMagdalena,Centro,INU-05,inundación,media,10.992875,-74.804649,83,4,bloque,malo,3,permanente,0,11,2
+INM-0860,Calle 66 # 41-65,Las Nieves,Norte,INU-06,inundación,media,10.998565,-74.844896,286,8,madera,malo,1,temporal,0,4,1
+INM-0861,Calle 31 # 55-75,La Chinita,Suroriente,INU-07,inundación,baja,10.968881,-74.818921,119,3,ladrillo,bueno,1,permanente,2,4,2
+INM-0862,Calle 32 # 52-95,LaMagdalena,Centro,DES-01,deslizamiento,media,10.961846,-74.838065,,18,concreto,regular,3,temporal,0,4,1
+INM-0863,Calle 56 # 67-99,Las Nieves,Norte,DES-02,deslizamiento,baja,10.936127,-74.859459,,20,madera,bueno,1,temporal,2,4,1
+INM-0864,Calle 12 # 96-94,los andes,Ribera,DES-03,deslizamiento,alta,10.95002,-74.809779,,22,ladrillo,malo,3,mixta,0,1,1
+INM-0865,Calle 69 # 78-15,la chinita,Centro,DES-04,deslizamiento,media,10.92914,-74.806935,,24,zinc,ruinoso,2,mixta,3,2,1
+INM-0866,Calle 12 # 37-88,LaMagdalena,Centro,DES-05,deslizamiento,media,10.917563,-74.789145,,22,zinc,regular,1,mixta,0,3,1
+INM-0867,Calle 55 # 4-51,San Roque,Suroccidente,INC-01,incendio,baja,10.950488,-74.78425,,7,bahareque,malo,1,mixta,0,1,1
+INM-0868,Calle 32 # 17-87,LaChinita,Centro,INC-02,incendio,baja,10.949945,-74.763405,,7,bloque,regular,1,mixta,0,11,2
+INM-0869,Calle 25 # 60-84,rebolo,Norte,INU-01,inundación,alta,10.956972,-74.781947,233,6,zinc,ruinoso,3,permanente,0,1,1
+INM-0870,Calle 14 # 78-50,Simon Bolívar,Ribera,INU-02,inundación,media,10.97131,-74.765372,217,6,zinc,ruinoso,3,temporal,0,2,1
+INM-0871,Calle 60 # 61-29,LaChinita,Centro,INU-03,inundación,alta,10.99554,-74.762158,263,1,madera,malo,2,mixta,0,4,1
+INM-0872,Calle 11 # 58-28,LosAndes,Ribera,INU-04,inundación,baja,10.974082,-74.797512,90,6,ladrillo,malo,2,mixta,0,6,2
+INM-0873,Calle 63 # 79-56,siape,Centro,INU-05,inundación,media,10.989595,-74.807654,79,0,ladrillo,ruinoso,2,mixta,0,4,2
+INM-0874,Calle 64 # 62-86,LaMagdalena,Norte,INU-06,inundación,alta,10.996551,-74.838566,135,0,zinc,ruinoso,2,temporal,0,5,1
+INM-0875,Calle 6 # 36-52,SanRoque,Norte,INU-07,inundación,media,10.96382,-74.821373,24,2,concreto,malo,2,temporal,2,5,1
+INM-0876,Calle 14 # 88-71,rebolo,Norte,DES-01,deslizamiento,baja,10.958095,-74.845903,,19,bahareque,bueno,1,temporal,0,4,1
+INM-0877,Calle 29 # 18-91,Los Andes,Norte,DES-02,deslizamiento,alta,10.939428,-74.853932,,24,concreto,malo,1,temporal,0,1,1
+INM-0878,Calle 49 # 81-72,Las Nieves,Centro,DES-03,deslizamiento,alta,10.947627,-74.814895,,40,concreto,ruinoso,2,mixta,1,4,1
+INM-0879,Calle 82 # 90-19,Villa Del Carmen,Suroccidente,DES-04,deslizamiento,alta,10.931887,-74.814033,,21,bloque,malo,3,permanente,1,9,3
+INM-0880,Calle 85 # 10-82,siape,Norte,DES-05,deslizamiento,alta,10.911853,-74.789271,,11,madera,ruinoso,1,mixta,0,2,1
+INM-0881,Calle 38 # 58-78,LasNieves,Norte,INC-01,incendio,media,10.952995,-74.790456,,4,zinc,bueno,3,permanente,1,3,1
+INM-0882,Calle 65 # 85-24,EL PRADO,Suroccidente,INC-02,incendio,alta,10.94881,-74.763003,,1,madera,bueno,2,mixta,0,3,1
+INM-0883,Calle 42 # 43-27,LaMagdalena,Norte,INU-01,inundación,alta,10.961252,-74.783241,20,3,ladrillo,malo,1,mixta,0,6,1
+INM-0884,Calle 74 # 16-59,REBOLO,Ribera,INU-02,inundación,baja,10.971133,-74.76075,167,8,ladrillo,bueno,3,mixta,0,7,2
+INM-0885,Calle 64 # 40-31,REBOLO,Suroccidente,INU-03,inundación,alta,10.993359,-74.759939,64,3,bahareque,ruinoso,3,permanente,0,6,2
+INM-0886,Calle 78 # 76-55,Villa Del Carmen,Suroriente,INU-04,inundación,alta,10.97661,-74.798728,279,5,zinc,regular,1,temporal,0,7,2
+INM-0887,Calle 14 # 73-13,Rebolo ,Ribera,INU-05,inundación,alta,10.99151,-74.813784,83,4,ladrillo,bueno,2,permanente,0,4,2
+INM-0888,Calle 85 # 35-21,Simon Bolívar,Ribera,INU-06,inundación,alta,10.997127,-74.841646,96,7,zinc,regular,1,temporal,1,2,1
+INM-0889,Calle 4 # 19-21,san roque,Ribera,INU-07,inundación,media,10.962449,-74.812886,86,6,concreto,regular,1,permanente,0,5,1
+INM-0890,Calle 92 # 80-32,Los Andes,Norte,DES-01,deslizamiento,alta,10.959319,-74.84558,,31,bloque,malo,1,temporal,0,7,2
+INM-0891,Calle 33 # 38-62,Los Andes,Suroccidente,DES-02,deslizamiento,alta,10.941675,-74.861324,,30,bahareque,regular,1,mixta,0,3,1
+INM-0892,Calle 48 # 48-89,El Prado,Suroccidente,DES-03,deslizamiento,media,10.949444,-74.806848,,35,madera,regular,2,temporal,0,2,1
+INM-0893,Calle 69 # 40-61,Siape,Suroriente,DES-04,deslizamiento,baja,10.934506,-74.80536,,24,concreto,bueno,2,mixta,0,5,1
+INM-0894,Calle 70 # 84-31,san roque,Suroccidente,DES-05,deslizamiento,alta,10.917168,-74.787957,,34,ladrillo,ruinoso,1,temporal,0,5,1
+INM-0895,Calle 87 # 21-90,villa del carmen,Ribera,INC-01,incendio,alta,-74.784808,10.946545,,5,concreto,regular,2,permanente,0,3,1
+INM-0896,Calle 28 # 56-59,San Roque,Centro,INC-02,incendio,alta,-74.762376,10.94855,,,madera,malo,2,mixta,0,6,1
+INM-0897,Calle 11 # 1-65,Simon Bolívar,Norte,INU-01,inundación,baja,10.958685,-74.780333,,7,bahareque,bueno,1,permanente,0,3,1
+INM-0898,Calle 25 # 19-28,rebolo,Norte,INU-02,inundación,alta,10.972308,-74.763614,53,5,bahareque,malo,3,mixta,0,5,1
+INM-0899,Calle 42 # 24-96,siape,Centro,INU-03,inundación,baja,10.997985,-74.763004,186,1,bahareque,bueno,2,temporal,0,2,1
+INM-0900,Calle 15 # 95-64,Simon Bolivar,Suroriente,INU-04,inundación,media,10.974117,-74.793138,279,5,madera,bueno,3,mixta,0,5,1
+INM-0901,Calle 99 # 84-82,Villa del Carmen,Centro,INU-05,inundación,alta,10.989207,-74.811589,50,0,zinc,bueno,2,mixta,2,1,1
+INM-0902,Calle 6 # 4-12,REBOLO,Suroccidente,INU-06,inundación,alta,10.999932,-74.845242,245,3,bloque,malo,1,permanente,0,5,1
+INM-0903,Calle 16 # 53-46,Las Nieves,Centro,INU-07,inundación,media,10.96352,-74.814574,240,2,ladrillo,bueno,3,temporal,0,5,2
+INM-0904,Calle 94 # 36-54,Los Andes,Suroriente,DES-01,deslizamiento,baja,10.959603,-74.838082,,33,madera,bueno,3,mixta,0,4,1
+INM-0905,Calle 25 # 98-37,siape,Norte,DES-02,deslizamiento,baja,10.943012,-74.856102,,28,bloque,regular,1,temporal,0,5,1
+INM-0906,Calle 14 # 90-8,SanRoque,Centro,DES-03,deslizamiento,alta,10.952806,-74.813784,,34,concreto,malo,2,temporal,0,1,1
+INM-0907,Calle 62 # 99-52,La Chinita,Ribera,DES-04,deslizamiento,media,10.929181,-74.811951,,14,zinc,malo,1,temporal,0,5,1
+INM-0908,Calle 71 # 86-99,San Roque,Suroriente,DES-05,deslizamiento,baja,10.916082,-74.787939,,30,bloque,bueno,3,mixta,0,2,1
+INM-0909,Calle 45 # 24-10,ElPrado,Suroccidente,INC-01,incendio,alta,10.951007,-74.792938,,4,bahareque,regular,1,mixta,0,3,1
+INM-0910,Calle 85 # 95-21,SanRoque,Norte,INC-02,incendio,baja,10.944296,-74.76464,,5,madera,regular,2,permanente,0,2,1
+INM-0905,Calle 25 # 98-37,siape,Norte,DES-02,deslizamiento,baja,10.943012,-74.856102,,28,bloque,regular,1,temporal,0,5,1
+INM-0190,Calle 23 # 70-21,LasNieves,Suroriente,DES-01,deslizamiento,baja,10.961622,-74.838943,,18,madera,bueno,1,temporal,0,1,1
+INM-0464,Calle 97 # 72-36,La Magdalena,Centro,INU-02,inundación,alta,10.974713,-74.763372,249,4,madera,regular,2,temporal,1,2,1
+INM-0904,Calle 94 # 36-54,Los Andes,Suroriente,DES-01,deslizamiento,baja,10.959603,-74.838082,,33,madera,bueno,3,mixta,0,4,1
+INM-0108,Calle 34 # 14-29,los andes,Norte,DES-03,deslizamiento,baja,10.950474,-74.810035,,17,ladrillo,ruinoso,1,permanente,0,6,2

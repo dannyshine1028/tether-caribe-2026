@@ -1,0 +1,56 @@
+{
+  "inmuebles_por_nivel": {
+    "critico": 11,
+    "alto": 49,
+    "medio": 221,
+    "bajo": 629
+  },
+  "personas_por_nivel": {
+    "critico": 42,
+    "alto": 197,
+    "medio": 979,
+    "bajo": 2788
+  },
+  "hogares_por_nivel": {
+    "critico": 14,
+    "alto": 71,
+    "medio": 303,
+    "bajo": 832
+  },
+  "grupos_vulnerables_en_critico": {
+    "menores_5": 4,
+    "adultos_mayores": 8,
+    "discapacidad": 3,
+    "total_personas": 42
+  },
+  "meta_reduccion": {
+    "criticos_antes": 11,
+    "criticos_despues_si_se_aplica_el_plan": 0,
+    "criticos_evitados": 11,
+    "pct": 100,
+    "inversion_total_cop": 306450000
+  },
+  "modelo": {
+    "formula": "riesgo = amenaza * (w_fis * vulnerabilidad_fisica + w_soc * vulnerabilidad_social) * exposicion",
+    "w_fisica": 0.55,
+    "w_social": 0.45,
+    "niveles": {
+      "critico": ">= 60",
+      "alto": ">= 45",
+      "medio": ">= 28",
+      "bajo": ">= 0"
+    },
+    "version": "1.0"
+  },
+  "notificaciones": {
+    "mensajes_en_cola": 36,
+    "hogares_bloqueados_por_no_aceptar": 39,
+    "por_canal": {
+      "llamada": 6,
+      "correo": 14,
+      "sms": 10,
+      "whatsapp": 6
+    },
+    "nota": "Ningún mensaje se envía: la demo simula el envío. Los destinos son teléfonos enmascarados del sample sintético, nunca números reales."
+  }
+}

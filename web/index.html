@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Territorio Previene — Riesgo por inmueble y plan por zona</title>
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- ===================== BARRA SUPERIOR ===================== -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">TP</div>
+      <div>
+        <h1>Territorio Previene</h1>
+        <p>Riesgo por inmueble y plan de prevención por zona · Barranquilla</p>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <div class="ai-badge" id="aiBadge" title="Estado del modelo local QVAC">
+        <span class="dot" id="aiDot"></span>
+        <span id="aiText">IA local: comprobando…</span>
+      </div>
+
+      <div class="rol" role="group" aria-label="Rol de usuario">
+        <button class="rol-btn on" data-rol="prevencion">Prevención</button>
+        <button class="rol-btn" data-rol="campo">Campo</button>
+        <button class="rol-btn" data-rol="publico">Consulta pública</button>
+      </div>
+
+      <button class="ghost" id="btnEvidencia">Evidencia IA</button>
+    </div>
+  </header>
+
+  <!-- ===================== COLUMNA IZQUIERDA ===================== -->
+  <aside class="panel-left" id="panelLeft">
+
+    <section class="kpis" id="kpis"></section>
+
+    <section class="filters">
+      <div class="chips" id="levelChips"></div>
+      <div class="row">
+        <select id="fLocalidad" aria-label="Filtrar por localidad"><option value="">Todas las localidades</option></select>
+        <select id="fZona" aria-label="Filtrar por zona"><option value="">Todas las zonas</option></select>
+      </div>
+      <div class="row">
+        <select id="fTipo" aria-label="Filtrar por tipo de amenaza"><option value="">Todas las amenazas</option></select>
+        <select id="fOrden" aria-label="Ordenar">
+          <option value="prioridad">Orden: prioridad</option>
+          <option value="puntaje">Orden: puntaje</option>
+          <option value="personas">Orden: personas</option>
+          <option value="id">Orden: código</option>
+        </select>
+      </div>
+      <input id="fTexto" type="search" placeholder="Buscar código o barrio (ej. INM-0206, Rebolo)">
+    </section>
+
+    <div class="list-head">
+      <span id="listCount">—</span>
+      <button class="link" id="btnLimpiar">Limpiar filtros</button>
+    </div>
+    <div class="list" id="list" tabindex="0"></div>
+
+    <div class="left-foot" id="leftFoot"></div>
+  </aside>
+
+  <!-- ===================== MAPA ===================== -->
+  <main class="map-wrap">
+    <div id="map"></div>
+
+    <div class="legend" id="legend">
+      <div class="lg-title">Nivel de riesgo</div>
+      <div><i style="background:#e23b4e"></i>Crítico ≥ 60</div>
+      <div><i style="background:#ef7d2b"></i>Alto 45–59</div>
+      <div><i style="background:#e0b425"></i>Medio 28–44</div>
+      <div><i style="background:#3f9c5a"></i>Bajo &lt; 28</div>
+      <div class="lg-sep"></div>
+      <div><i class="poly high"></i>Zona amenaza alta</div>
+      <div><i class="poly med"></i>Zona amenaza media</div>
+      <div><i class="line"></i>Cauce</div>
+    </div>
+
+    <div class="map-tools">
+      <button id="btnZonas" class="on" title="Mostrar u ocultar zonas de amenaza">Zonas</button>
+      <button id="btnPuntos" class="on" title="Mostrar u ocultar inmuebles">Inmuebles</button>
+      <button id="btnAjustar" title="Ajustar la vista a los datos">Ajustar</button>
+    </div>
+
+    <div class="hint" id="mapHint">Selecciona un inmueble en el mapa o en la lista para ver por qué tiene ese riesgo.</div>
+  </main>
+
+  <!-- ===================== COLUMNA DERECHA ===================== -->
+  <aside class="panel-right">
+    <nav class="tabs" id="tabs">
+      <button class="tab on" data-tab="plan">Plan por zona</button>
+      <button class="tab" data-tab="indicadores">Indicadores</button>
+      <button class="tab" data-tab="datos">Datos</button>
+      <button class="tab" data-tab="campo">Campo</button>
+    </nav>
+
+    <div class="tab-body" id="tab-plan">
+      <div class="tab-head">
+        <p class="muted">Cada zona recibe una medida según reglas explícitas. La meta de reducción se calcula
+          recalculando el puntaje con la medida aplicada, no con un porcentaje declarado.</p>
+        <button class="primary sm" id="btnPlanIA">Justificar el plan con IA local</button>
+      </div>
+      <div id="planList" class="plan-list"></div>
+      <div class="compare-wrap">
+        <h3>Mitigar vs. reubicar <span class="muted">(costo por crítico evitado)</span></h3>
+        <div id="compareTable"></div>
+      </div>
+    </div>
+
+    <div class="tab-body hidden" id="tab-indicadores">
+      <div id="indicadores"></div>
+    </div>
+
+    <div class="tab-body hidden" id="tab-datos">
+      <div id="datos"></div>
+    </div>
+
+    <div class="tab-body hidden" id="tab-campo">
+      <div id="campo"></div>
+    </div>
+  </aside>
+</div>
+
+<!-- ===================== MODAL DE DETALLE ===================== -->
+<div class="modal hidden" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card" id="modalCard">
+    <button class="close" id="btnCerrarModal" aria-label="Cerrar">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<div class="toast hidden" id="toast"></div>
+
+<script src="vendor/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

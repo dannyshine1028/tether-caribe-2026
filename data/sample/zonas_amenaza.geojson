@@ -1,0 +1,843 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "zona_id": "INU-01",
+    "nombre": "Zona INU-01",
+    "tipo_amenaza": "inundaci\u00f3n",
+    "nivel_amenaza": "media",
+    "umbral_lluvia_mm_h": 25,
+    "pendiente_media_grados": 0,
+    "distancia_cauce_m": 80
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -74.775106,
+       10.96
+      ],
+      [
+       -74.777573,
+       10.963402
+      ],
+      [
+       -74.782576,
+       10.964973
+      ],
+      [
+       -74.786059,
+       10.961837
+      ],
+      [
+       -74.786873,
+       10.957861
+      ],
+      [
+       -74.782452,
+       10.955444
+      ],
+      [
+       -74.777686,
+       10.956707
+      ],
+      [
+       -74.775106,
+       10.96
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "zona_id": "INU-02",
+    "nombre": "Zona INU-02",
+    "tipo_amenaza": "inundaci\u00f3n",
+    "nivel_amenaza": "alta",
+    "umbral_lluvia_mm_h": 30,
+    "pendiente_media_grados": 0,
+    "distancia_cauce_m": 120
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -74.755807,
+       10.973017
+      ],
+      [
+       -74.758316,
+       10.975973
+      ],
+      [
+       -74.762159,
+       10.977792
+      ],
+      [
+       -74.766047,
+       10.976007
+      ],
+      [
+       -74.767699,
+       10.973017
+      ],
+      [
+       -74.766537,
+       10.969649
+      ],
+      [
+       -74.762159,
+       10.967651
+      ],
+      [
+       -74.758197,
+       10.969968
+      ],
+      [
+       -74.755807,
+       10.973017
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "zona_id": "INU-03",
+    "nombre": "Zona INU-03",
+    "tipo_amenaza": "inundaci\u00f3n",
+    "nivel_amenaza": "alta",
+    "umbral_lluvia_mm_h": 35,
+    "pendiente_media_grados": 0,
+    "distancia_cauce_m": 160
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -74.753613,
+       10.996355
+      ],
+      [
+       -74.754366,
+       10.999612
+      ],
+      [
+       -74.758159,
+       11.001817
+      ],
+      [
+       -74.762655,
+       11.000677
+      ],
+      [
+       -74.765177,
+       10.99797
+      ],
+      [
+       -74.766239,
+       10.994443
+      ],
+      [
+       -74.762137,
+       10.992722
+      ],
+      [
+       -74.758189,
+       10.991025
+      ],
+      [
+       -74.75487,
+       10.993424
+      ],
+      [
+       -74.753613,
+       10.996355
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "zona_id": "INU-04",
+    "nombre": "Zona INU-04",
+    "tipo_amenaza": "inundaci\u00f3n",
+    "nivel_amenaza": "media",
+    "umbral_lluvia_mm_h": 40,
+    "pendiente_media_grados": 0,
+    "distancia_cauce_m": 200
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -74.790151,
+       10.973162
+      ],
+      [
+       -74.79127,
+       10.97569
+      ],
+      [
+       -74.793951,
+       10.977525
+      ],
+      [
+       -74.797943,
+       10.978249
+      ],
+      [
+       -74.800418,
+       10.975745
+      ],
+      [
+       -74.802291,
+       10.973162
+      ],
+      [
+       -74.801141,
+       10.970174
+      ],
+      [
+       -74.797676,
+       10.968707
+      ],
+      [
+       -74.793807,
+       10.968457
+      ],
+      [
+       -74.791357,
+       10.970682
+      ],
+      [
+       -74.790151,
+       10.973162
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "zona_id": "INU-05",
+    "nombre": "Zona INU-05",
+    "tipo_amenaza": "inundaci\u00f3n",
+    "nivel_amenaza": "alta",
+    "umbral_lluvia_mm_h": 25,
+    "pendiente_media_grados": 0,
+    "distancia_cauce_m": 240
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -74.803867,
+       10.989248
+      ],
+      [
+       -74.805752,
+       10.992714
+      ],
+      [
+       -74.810834,
+       10.994264
+      ],
+      [
+       -74.814929,
+       10.991316
+      ],
+      [
+       -74.814729,
+       10.987254
+      ],
+      [
+       -74.810793,
+       10.98437
+      ],
+      [
+       -74.805451,
+       10.985491
+      ],
+      [
+       -74.803867,
+       10.989248
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "zona_id": "INU-06",
+    "nombre": "Zona INU-06",
+    "tipo_amenaza": "inundaci\u00f3n",
+    "nivel_amenaza": "alta",
+    "umbral_lluvia_mm_h": 30,
+    "pendiente_media_grados": 0,
+    "distancia_cauce_m": 280
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -74.834642,
+       10.996355
+      ],
+      [
+       -74.835702,
+       11.000115
+      ],
+      [
+       -74.840589,
+       11.001529
+      ],
+      [
+       -74.844718,
+       10.999531
+      ],
+      [
+       -74.847072,
+       10.996355
+      ],
+      [
+       -74.845105,
+       10.992881
+      ],
+      [
+       -74.840589,
+       10.990917
+      ],
+      [
+       -74.835792,
+       10.992665
+      ],
+      [
+       -74.834642,
+       10.996355
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "zona_id": "INU-07",
+    "nombre": "Zona INU-07",
+    "tipo_amenaza": "inundaci\u00f3n",
+    "nivel_amenaza": "media",
+    "umbral_lluvia_mm_h": 35,
+    "pendiente_media_grados": 0,
+    "distancia_cauce_m": 80
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -74.811104,
+       10.965857
+      ],
+      [
+       -74.811456,
+       10.969454
+      ],
+      [
+       -74.816057,
+       10.970094
+      ],
+      [
+       -74.820117,
+       10.969973
+      ],
+      [
+       -74.823455,
+       10.967657
+      ],
+      [
+       -74.822346,
+       10.964369
+      ],
+      [
+       -74.820186,
+       10.96165
+      ],
+      [
+       -74.816084,
+       10.961737
+      ],
+      [
+       -74.811922,
+       10.962562
+      ],
+      [
+       -74.811104,
+       10.965857
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "zona_id": "DES-01",
+    "nombre": "Zona DES-01",
+    "tipo_amenaza": "deslizamiento",
+    "nivel_amenaza": "alta",
+    "umbral_lluvia_mm_h": 40,
+    "pendiente_media_grados": 34,
+    "distancia_cauce_m": null
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -74.835147,
+       10.96
+      ],
+      [
+       -74.836758,
+       10.96293
+      ],
+      [
+       -74.839815,
+       10.965172
+      ],
+      [
+       -74.843846,
+       10.964371
+      ],
+      [
+       -74.847435,
+       10.963038
+      ],
+      [
+       -74.848522,
+       10.96
+      ],
+      [
+       -74.847253,
+       10.957064
+      ],
+      [
+       -74.843932,
+       10.955426
+      ],
+      [
+       -74.839837,
+       10.954879
+      ],
+      [
+       -74.836171,
+       10.956742
+      ],
+      [
+       -74.835147,
+       10.96
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "zona_id": "DES-02",
+    "nombre": "Zona DES-02",
+    "tipo_amenaza": "deslizamiento",
+    "nivel_amenaza": "alta",
+    "umbral_lluvia_mm_h": 25,
+    "pendiente_media_grados": 42,
+    "distancia_cauce_m": null
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -74.852366,
+       10.939824
+      ],
+      [
+       -74.854502,
+       10.943828
+      ],
+      [
+       -74.859873,
+       10.943935
+      ],
+      [
+       -74.864717,
+       10.942071
+      ],
+      [
+       -74.864621,
+       10.937613
+      ],
+      [
+       -74.860277,
+       10.934351
+      ],
+      [
+       -74.85431,
+       10.935635
+      ],
+      [
+       -74.852366,
+       10.939824
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "zona_id": "DES-03",
+    "nombre": "Zona DES-03",
+    "tipo_amenaza": "deslizamiento",
+    "nivel_amenaza": "media",
+    "umbral_lluvia_mm_h": 30,
+    "pendiente_media_grados": 50,
+    "distancia_cauce_m": null
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -74.805866,
+       10.949445
+      ],
+      [
+       -74.80746,
+       10.952771
+      ],
+      [
+       -74.811784,
+       10.954573
+      ],
+      [
+       -74.815607,
+       10.952386
+      ],
+      [
+       -74.818047,
+       10.949445
+      ],
+      [
+       -74.815808,
+       10.94635
+      ],
+      [
+       -74.811784,
+       10.945145
+      ],
+      [
+       -74.807911,
+       10.946466
+      ],
+      [
+       -74.805866,
+       10.949445
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "zona_id": "DES-04",
+    "nombre": "Zona DES-04",
+    "tipo_amenaza": "deslizamiento",
+    "nivel_amenaza": "alta",
+    "umbral_lluvia_mm_h": 35,
+    "pendiente_media_grados": 18,
+    "distancia_cauce_m": null
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -74.802485,
+       10.930752
+      ],
+      [
+       -74.805045,
+       10.933528
+      ],
+      [
+       -74.808331,
+       10.93518
+      ],
+      [
+       -74.812408,
+       10.934832
+      ],
+      [
+       -74.815982,
+       10.93261
+      ],
+      [
+       -74.814533,
+       10.9293
+      ],
+      [
+       -74.812465,
+       10.926596
+      ],
+      [
+       -74.808229,
+       10.925878
+      ],
+      [
+       -74.803918,
+       10.927249
+      ],
+      [
+       -74.802485,
+       10.930752
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "zona_id": "DES-05",
+    "nombre": "Zona DES-05",
+    "tipo_amenaza": "deslizamiento",
+    "nivel_amenaza": "alta",
+    "umbral_lluvia_mm_h": 40,
+    "pendiente_media_grados": 26,
+    "distancia_cauce_m": null
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -74.778554,
+       10.914666
+      ],
+      [
+       -74.779813,
+       10.917852
+      ],
+      [
+       -74.783689,
+       10.918986
+      ],
+      [
+       -74.787421,
+       10.919181
+      ],
+      [
+       -74.790418,
+       10.917407
+      ],
+      [
+       -74.792601,
+       10.914666
+      ],
+      [
+       -74.791363,
+       10.911397
+      ],
+      [
+       -74.787262,
+       10.910527
+      ],
+      [
+       -74.783751,
+       10.910491
+      ],
+      [
+       -74.78081,
+       10.912037
+      ],
+      [
+       -74.778554,
+       10.914666
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "zona_id": "INC-01",
+    "nombre": "Zona INC-01",
+    "tipo_amenaza": "incendio",
+    "nivel_amenaza": "media",
+    "umbral_lluvia_mm_h": 25,
+    "pendiente_media_grados": 0,
+    "distancia_cauce_m": null
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -74.782399,
+       10.949445
+      ],
+      [
+       -74.784283,
+       10.953239
+      ],
+      [
+       -74.789665,
+       10.954328
+      ],
+      [
+       -74.793509,
+       10.951406
+      ],
+      [
+       -74.793055,
+       10.947653
+      ],
+      [
+       -74.789591,
+       10.944811
+      ],
+      [
+       -74.784424,
+       10.945787
+      ],
+      [
+       -74.782399,
+       10.949445
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "zona_id": "INC-02",
+    "nombre": "Zona INC-02",
+    "tipo_amenaza": "incendio",
+    "nivel_amenaza": "alta",
+    "umbral_lluvia_mm_h": 30,
+    "pendiente_media_grados": 0,
+    "distancia_cauce_m": null
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -74.755692,
+       10.946983
+      ],
+      [
+       -74.757053,
+       10.950911
+      ],
+      [
+       -74.762159,
+       10.952144
+      ],
+      [
+       -74.766662,
+       10.950447
+      ],
+      [
+       -74.768726,
+       10.946983
+      ],
+      [
+       -74.766884,
+       10.943349
+      ],
+      [
+       -74.762159,
+       10.942777
+      ],
+      [
+       -74.757127,
+       10.943113
+      ],
+      [
+       -74.755692,
+       10.946983
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "zona_id": "CAUCE-1",
+    "tipo": "cauce"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -74.80109999999999,
+      10.96
+     ],
+     [
+      -74.7811,
+      10.97
+     ],
+     [
+      -74.7611,
+      10.965000000000002
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "zona_id": "CAUCE-2",
+    "tipo": "cauce"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -74.78215930754808,
+      10.973016512173528
+     ],
+     [
+      -74.76215930754809,
+      10.983016512173528
+     ],
+     [
+      -74.74215930754809,
+      10.978016512173529
+     ]
+    ]
+   }
+  }
+ ]
+}

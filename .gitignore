@@ -1,0 +1,24 @@
+# Dependencias
+node_modules
+node_modules/
+__pycache__/
+*.pyc
+
+# Modelo: 365 MB, no debe ir al repositorio.
+# Se descarga solo al arrancar (`node server.mjs`) o se apunta con QVAC_MODEL_PATH.
+models/*.gguf
+
+# OJO: out/ SÍ se versiona. Contiene el archivo de resultados exigido por el reto
+# (inmuebles_scored.csv, plan_zonas.csv), además de los indicadores. Es pequeño
+# (~900 KB en total) y es un entregable, no un artefacto desechable.
+
+# Datos temporales
+*.log
+/tmp/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Grabaciones temporales de Playwright
+docs/.rec/

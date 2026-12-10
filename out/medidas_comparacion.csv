@@ -1,0 +1,8 @@
+zona_id,tipo_amenaza,criticos,reubicar_costo_cop,reubicar_criticos_restantes,reubicar_costo_por_critico_evitado_cop,mitigar_costo_cop,mitigar_criticos_restantes,mitigar_costo_por_critico_evitado_cop
+INU-03,inundación,2,60000000,0,30000000,96000000,0,48000000
+INU-05,inundación,2,60000000,0,30000000,84000000,0,42000000
+INU-01,inundación,2,60000000,0,30000000,72000000,0,36000000
+DES-03,deslizamiento,2,60000000,0,30000000,48000000,1,48000000
+DES-01,deslizamiento,1,30000000,0,30000000,60000000,0,60000000
+DES-05,deslizamiento,1,30000000,0,30000000,72000000,0,72000000
+INU-07,inundación,1,30000000,0,30000000,48000000,0,48000000

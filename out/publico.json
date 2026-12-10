@@ -1,0 +1,580 @@
+{
+  "generado_por": "pipeline/score.py",
+  "aviso": "Vista pública agregada por barrio y zona. No contiene datos por inmueble.",
+  "por_zona": [
+    {
+      "zona_id": "INU-03",
+      "tipo_amenaza": "inundación",
+      "medida": "mitigar",
+      "orden_intervencion": 1,
+      "inmuebles": 65,
+      "criticos": 2,
+      "altos": 6,
+      "personas_cubiertas": 38,
+      "meta_reduccion_criticos_pct": 100
+    },
+    {
+      "zona_id": "INU-05",
+      "tipo_amenaza": "inundación",
+      "medida": "mitigar",
+      "orden_intervencion": 2,
+      "inmuebles": 65,
+      "criticos": 2,
+      "altos": 5,
+      "personas_cubiertas": 28,
+      "meta_reduccion_criticos_pct": 100
+    },
+    {
+      "zona_id": "INU-01",
+      "tipo_amenaza": "inundación",
+      "medida": "mitigar",
+      "orden_intervencion": 3,
+      "inmuebles": 65,
+      "criticos": 2,
+      "altos": 4,
+      "personas_cubiertas": 19,
+      "meta_reduccion_criticos_pct": 100
+    },
+    {
+      "zona_id": "DES-03",
+      "tipo_amenaza": "deslizamiento",
+      "medida": "reubicar",
+      "orden_intervencion": 4,
+      "inmuebles": 65,
+      "criticos": 2,
+      "altos": 2,
+      "personas_cubiertas": 15,
+      "meta_reduccion_criticos_pct": 100
+    },
+    {
+      "zona_id": "DES-01",
+      "tipo_amenaza": "deslizamiento",
+      "medida": "reubicar",
+      "orden_intervencion": 5,
+      "inmuebles": 65,
+      "criticos": 1,
+      "altos": 4,
+      "personas_cubiertas": 22,
+      "meta_reduccion_criticos_pct": 100
+    },
+    {
+      "zona_id": "DES-05",
+      "tipo_amenaza": "deslizamiento",
+      "medida": "mitigar",
+      "orden_intervencion": 6,
+      "inmuebles": 65,
+      "criticos": 1,
+      "altos": 5,
+      "personas_cubiertas": 21,
+      "meta_reduccion_criticos_pct": 100
+    },
+    {
+      "zona_id": "INU-07",
+      "tipo_amenaza": "inundación",
+      "medida": "mitigar",
+      "orden_intervencion": 7,
+      "inmuebles": 65,
+      "criticos": 1,
+      "altos": 3,
+      "personas_cubiertas": 15,
+      "meta_reduccion_criticos_pct": 100
+    },
+    {
+      "zona_id": "INU-02",
+      "tipo_amenaza": "inundación",
+      "medida": "mitigar",
+      "orden_intervencion": 8,
+      "inmuebles": 65,
+      "criticos": 0,
+      "altos": 5,
+      "personas_cubiertas": 29,
+      "meta_reduccion_criticos_pct": 0
+    },
+    {
+      "zona_id": "DES-04",
+      "tipo_amenaza": "deslizamiento",
+      "medida": "vigilar",
+      "orden_intervencion": 9,
+      "inmuebles": 65,
+      "criticos": 0,
+      "altos": 6,
+      "personas_cubiertas": 25,
+      "meta_reduccion_criticos_pct": 0
+    },
+    {
+      "zona_id": "INU-04",
+      "tipo_amenaza": "inundación",
+      "medida": "mitigar",
+      "orden_intervencion": 10,
+      "inmuebles": 65,
+      "criticos": 0,
+      "altos": 4,
+      "personas_cubiertas": 16,
+      "meta_reduccion_criticos_pct": 0
+    },
+    {
+      "zona_id": "DES-02",
+      "tipo_amenaza": "deslizamiento",
+      "medida": "vigilar",
+      "orden_intervencion": 11,
+      "inmuebles": 65,
+      "criticos": 0,
+      "altos": 3,
+      "personas_cubiertas": 6,
+      "meta_reduccion_criticos_pct": 0
+    },
+    {
+      "zona_id": "INC-02",
+      "tipo_amenaza": "incendio",
+      "medida": "comunicar",
+      "orden_intervencion": 12,
+      "inmuebles": 65,
+      "criticos": 0,
+      "altos": 2,
+      "personas_cubiertas": 5,
+      "meta_reduccion_criticos_pct": 0
+    },
+    {
+      "zona_id": "INC-01",
+      "tipo_amenaza": "incendio",
+      "medida": "comunicar",
+      "orden_intervencion": 13,
+      "inmuebles": 65,
+      "criticos": 0,
+      "altos": 0,
+      "personas_cubiertas": 0,
+      "meta_reduccion_criticos_pct": 0
+    },
+    {
+      "zona_id": "INU-06",
+      "tipo_amenaza": "inundación",
+      "medida": "vigilar",
+      "orden_intervencion": 14,
+      "inmuebles": 65,
+      "criticos": 0,
+      "altos": 0,
+      "personas_cubiertas": 0,
+      "meta_reduccion_criticos_pct": 0
+    }
+  ],
+  "por_barrio": [
+    {
+      "barrio": "El Prado",
+      "localidad": "Norte",
+      "inmuebles": 14,
+      "criticos": 1,
+      "altos": 0,
+      "personas": 80
+    },
+    {
+      "barrio": "El Prado",
+      "localidad": "Centro",
+      "inmuebles": 21,
+      "criticos": 1,
+      "altos": 0,
+      "personas": 99
+    },
+    {
+      "barrio": "La Magdalena",
+      "localidad": "Centro",
+      "inmuebles": 23,
+      "criticos": 1,
+      "altos": 0,
+      "personas": 97
+    },
+    {
+      "barrio": "La Magdalena",
+      "localidad": "Ribera",
+      "inmuebles": 15,
+      "criticos": 1,
+      "altos": 2,
+      "personas": 74
+    },
+    {
+      "barrio": "La Magdalena",
+      "localidad": "Suroccidente",
+      "inmuebles": 18,
+      "criticos": 1,
+      "altos": 3,
+      "personas": 64
+    },
+    {
+      "barrio": "LaChinita",
+      "localidad": "Suroccidente",
+      "inmuebles": 22,
+      "criticos": 1,
+      "altos": 0,
+      "personas": 112
+    },
+    {
+      "barrio": "LasNieves",
+      "localidad": "Ribera",
+      "inmuebles": 13,
+      "criticos": 1,
+      "altos": 1,
+      "personas": 59
+    },
+    {
+      "barrio": "Rebolo",
+      "localidad": "Centro",
+      "inmuebles": 16,
+      "criticos": 1,
+      "altos": 1,
+      "personas": 68
+    },
+    {
+      "barrio": "Rebolo",
+      "localidad": "Norte",
+      "inmuebles": 26,
+      "criticos": 1,
+      "altos": 3,
+      "personas": 101
+    },
+    {
+      "barrio": "San Roque",
+      "localidad": "Suroccidente",
+      "inmuebles": 20,
+      "criticos": 1,
+      "altos": 3,
+      "personas": 86
+    },
+    {
+      "barrio": "Villa del Carmen",
+      "localidad": "Suroccidente",
+      "inmuebles": 15,
+      "criticos": 1,
+      "altos": 1,
+      "personas": 81
+    },
+    {
+      "barrio": "El Prado",
+      "localidad": "Ribera",
+      "inmuebles": 17,
+      "criticos": 0,
+      "altos": 1,
+      "personas": 72
+    },
+    {
+      "barrio": "El Prado",
+      "localidad": "Suroriente",
+      "inmuebles": 12,
+      "criticos": 0,
+      "altos": 1,
+      "personas": 49
+    },
+    {
+      "barrio": "El Prado",
+      "localidad": "Suroccidente",
+      "inmuebles": 19,
+      "criticos": 0,
+      "altos": 0,
+      "personas": 86
+    },
+    {
+      "barrio": "La Magdalena",
+      "localidad": "Suroriente",
+      "inmuebles": 19,
+      "criticos": 0,
+      "altos": 1,
+      "personas": 67
+    },
+    {
+      "barrio": "La Magdalena",
+      "localidad": "Norte",
+      "inmuebles": 18,
+      "criticos": 0,
+      "altos": 2,
+      "personas": 82
+    },
+    {
+      "barrio": "LaChinita",
+      "localidad": "Norte",
+      "inmuebles": 9,
+      "criticos": 0,
+      "altos": 2,
+      "personas": 30
+    },
+    {
+      "barrio": "LaChinita",
+      "localidad": "Ribera",
+      "inmuebles": 19,
+      "criticos": 0,
+      "altos": 1,
+      "personas": 87
+    },
+    {
+      "barrio": "LaChinita",
+      "localidad": "Centro",
+      "inmuebles": 22,
+      "criticos": 0,
+      "altos": 1,
+      "personas": 103
+    },
+    {
+      "barrio": "LaChinita",
+      "localidad": "Suroriente",
+      "inmuebles": 12,
+      "criticos": 0,
+      "altos": 0,
+      "personas": 57
+    },
+    {
+      "barrio": "LasNieves",
+      "localidad": "Norte",
+      "inmuebles": 18,
+      "criticos": 0,
+      "altos": 3,
+      "personas": 91
+    },
+    {
+      "barrio": "LasNieves",
+      "localidad": "Centro",
+      "inmuebles": 22,
+      "criticos": 0,
+      "altos": 1,
+      "personas": 101
+    },
+    {
+      "barrio": "LasNieves",
+      "localidad": "Suroccidente",
+      "inmuebles": 14,
+      "criticos": 0,
+      "altos": 0,
+      "personas": 57
+    },
+    {
+      "barrio": "LasNieves",
+      "localidad": "Suroriente",
+      "inmuebles": 14,
+      "criticos": 0,
+      "altos": 0,
+      "personas": 51
+    },
+    {
+      "barrio": "Rebolo",
+      "localidad": "Suroriente",
+      "inmuebles": 21,
+      "criticos": 0,
+      "altos": 1,
+      "personas": 95
+    },
+    {
+      "barrio": "Rebolo",
+      "localidad": "Suroccidente",
+      "inmuebles": 24,
+      "criticos": 0,
+      "altos": 1,
+      "personas": 111
+    },
+    {
+      "barrio": "Rebolo",
+      "localidad": "Ribera",
+      "inmuebles": 20,
+      "criticos": 0,
+      "altos": 1,
+      "personas": 87
+    },
+    {
+      "barrio": "San Roque",
+      "localidad": "Suroriente",
+      "inmuebles": 20,
+      "criticos": 0,
+      "altos": 1,
+      "personas": 91
+    },
+    {
+      "barrio": "San Roque",
+      "localidad": "Ribera",
+      "inmuebles": 22,
+      "criticos": 0,
+      "altos": 2,
+      "personas": 96
+    },
+    {
+      "barrio": "San Roque",
+      "localidad": "Norte",
+      "inmuebles": 23,
+      "criticos": 0,
+      "altos": 0,
+      "personas": 103
+    },
+    {
+      "barrio": "San Roque",
+      "localidad": "Centro",
+      "inmuebles": 16,
+      "criticos": 0,
+      "altos": 0,
+      "personas": 62
+    },
+    {
+      "barrio": "Siape",
+      "localidad": "Suroriente",
+      "inmuebles": 23,
+      "criticos": 0,
+      "altos": 1,
+      "personas": 98
+    },
+    {
+      "barrio": "Siape",
+      "localidad": "Suroccidente",
+      "inmuebles": 17,
+      "criticos": 0,
+      "altos": 1,
+      "personas": 75
+    },
+    {
+      "barrio": "Siape",
+      "localidad": "Ribera",
+      "inmuebles": 13,
+      "criticos": 0,
+      "altos": 1,
+      "personas": 68
+    },
+    {
+      "barrio": "Siape",
+      "localidad": "Centro",
+      "inmuebles": 21,
+      "criticos": 0,
+      "altos": 1,
+      "personas": 99
+    },
+    {
+      "barrio": "Siape",
+      "localidad": "Norte",
+      "inmuebles": 19,
+      "criticos": 0,
+      "altos": 0,
+      "personas": 78
+    },
+    {
+      "barrio": "Villa del Carmen",
+      "localidad": "Ribera",
+      "inmuebles": 8,
+      "criticos": 0,
+      "altos": 1,
+      "personas": 23
+    },
+    {
+      "barrio": "Villa del Carmen",
+      "localidad": "Suroriente",
+      "inmuebles": 20,
+      "criticos": 0,
+      "altos": 1,
+      "personas": 92
+    },
+    {
+      "barrio": "Villa del Carmen",
+      "localidad": "Centro",
+      "inmuebles": 15,
+      "criticos": 0,
+      "altos": 1,
+      "personas": 68
+    },
+    {
+      "barrio": "Villa del Carmen",
+      "localidad": "Norte",
+      "inmuebles": 20,
+      "criticos": 0,
+      "altos": 0,
+      "personas": 81
+    },
+    {
+      "barrio": "los andes",
+      "localidad": "Norte",
+      "inmuebles": 25,
+      "criticos": 0,
+      "altos": 1,
+      "personas": 111
+    },
+    {
+      "barrio": "los andes",
+      "localidad": "Suroriente",
+      "inmuebles": 18,
+      "criticos": 0,
+      "altos": 1,
+      "personas": 81
+    },
+    {
+      "barrio": "los andes",
+      "localidad": "Centro",
+      "inmuebles": 23,
+      "criticos": 0,
+      "altos": 2,
+      "personas": 116
+    },
+    {
+      "barrio": "los andes",
+      "localidad": "Ribera",
+      "inmuebles": 20,
+      "criticos": 0,
+      "altos": 0,
+      "personas": 75
+    },
+    {
+      "barrio": "los andes",
+      "localidad": "Suroccidente",
+      "inmuebles": 21,
+      "criticos": 0,
+      "altos": 0,
+      "personas": 89
+    },
+    {
+      "barrio": "simón bolívar",
+      "localidad": "Suroccidente",
+      "inmuebles": 14,
+      "criticos": 0,
+      "altos": 2,
+      "personas": 77
+    },
+    {
+      "barrio": "simón bolívar",
+      "localidad": "Ribera",
+      "inmuebles": 16,
+      "criticos": 0,
+      "altos": 1,
+      "personas": 75
+    },
+    {
+      "barrio": "simón bolívar",
+      "localidad": "Norte",
+      "inmuebles": 19,
+      "criticos": 0,
+      "altos": 2,
+      "personas": 65
+    },
+    {
+      "barrio": "simón bolívar",
+      "localidad": "Centro",
+      "inmuebles": 13,
+      "criticos": 0,
+      "altos": 0,
+      "personas": 40
+    },
+    {
+      "barrio": "simón bolívar",
+      "localidad": "Suroriente",
+      "inmuebles": 21,
+      "criticos": 0,
+      "altos": 0,
+      "personas": 96
+    }
+  ],
+  "resumen": {
+    "inmuebles": 910,
+    "criticos": 11,
+    "personas_en_critico": 42,
+    "grupos_vulnerables_en_critico": {
+      "menores_5": 4,
+      "adultos_mayores": 8,
+      "discapacidad": 3,
+      "total_personas": 42
+    },
+    "meta_reduccion": {
+      "criticos_antes": 11,
+      "criticos_despues_si_se_aplica_el_plan": 0,
+      "criticos_evitados": 11,
+      "pct": 100,
+      "inversion_total_cop": 306450000
+    }
+  }
+}

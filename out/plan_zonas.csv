@@ -1,0 +1,15 @@
+orden_intervencion,zona_id,tipo_amenaza,regla_id,medida,inmuebles_totales,criticos_antes,altos_antes,inmuebles_cubiertos,personas_cubiertas,inmuebles_que_bajan,criticos_despues,meta_reduccion_criticos_pct,costo_estimado_cop,costo_por_inmueble_cop,justificacion
+1,INU-03,inundación,R3,mitigar,65,2,6,8,38,26,0,100,9500000,1187500,"Varios inmuebles críticos junto al cauce: obra hidráulica reduce la amenaza para toda la zona, no solo para el predio intervenido."
+2,INU-05,inundación,R3,mitigar,65,2,5,7,28,15,0,100,9500000,1357143,"Varios inmuebles críticos junto al cauce: obra hidráulica reduce la amenaza para toda la zona, no solo para el predio intervenido."
+3,INU-01,inundación,R3,mitigar,65,2,4,6,19,19,0,100,9500000,1583333,"Varios inmuebles críticos junto al cauce: obra hidráulica reduce la amenaza para toda la zona, no solo para el predio intervenido."
+4,DES-03,deslizamiento,R1,reubicar,65,2,2,4,15,20,0,100,60000000,15000000,"Ladera con vivienda estructuralmente vulnerable y tenencia insegura: la exposición debe llevarse a cero, no se puede reforzar lo que no se puede titular."
+5,DES-01,deslizamiento,R1,reubicar,65,1,4,5,22,23,0,100,30000000,6000000,"Ladera con vivienda estructuralmente vulnerable y tenencia insegura: la exposición debe llevarse a cero, no se puede reforzar lo que no se puede titular."
+6,DES-05,deslizamiento,R2,mitigar,65,1,5,6,21,19,0,100,72000000,12000000,Ladera con inmuebles críticos: obra de contención y refuerzo estructural reducen la amenaza y la vulnerabilidad física de forma permanente.
+7,INU-07,inundación,R4,mitigar,65,1,3,4,15,12,0,100,9500000,2375000,Riesgo alto concentrado en el cauce: canales y sumideros bajan el nivel de amenaza con costo bajo por inmueble cubierto.
+8,INU-02,inundación,R4,mitigar,65,0,5,5,29,15,0,0,9500000,1900000,Riesgo alto concentrado en el cauce: canales y sumideros bajan el nivel de amenaza con costo bajo por inmueble cubierto.
+9,DES-04,deslizamiento,R7,vigilar,65,0,6,6,25,0,0,0,23950000,3991667,Riesgo medio o bajo: monitoreo de lluvia y visita técnica antes de comprometer inversión. Se reevalúa cuando la lluvia supera el umbral de la zona.
+10,INU-04,inundación,R4,mitigar,65,0,4,4,16,15,0,0,9500000,2375000,Riesgo alto concentrado en el cauce: canales y sumideros bajan el nivel de amenaza con costo bajo por inmueble cubierto.
+11,DES-02,deslizamiento,R7,vigilar,65,0,3,3,6,0,0,0,23950000,7983333,Riesgo medio o bajo: monitoreo de lluvia y visita técnica antes de comprometer inversión. Se reevalúa cuando la lluvia supera el umbral de la zona.
+12,INC-02,incendio,R6,comunicar,65,0,2,2,5,0,0,0,7800000,3900000,"Amenaza estacional sin inmuebles críticos: la medida costo-efectiva es informar y preparar a las familias, no invertir en obra."
+13,INC-01,incendio,R6,comunicar,65,0,0,0,0,0,0,0,7800000,0,"Amenaza estacional sin inmuebles críticos: la medida costo-efectiva es informar y preparar a las familias, no invertir en obra."
+14,INU-06,inundación,R7,vigilar,65,0,0,0,0,0,0,0,23950000,0,Riesgo medio o bajo: monitoreo de lluvia y visita técnica antes de comprometer inversión. Se reevalúa cuando la lluvia supera el umbral de la zona.

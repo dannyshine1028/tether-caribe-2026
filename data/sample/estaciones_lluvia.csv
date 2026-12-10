@@ -1,0 +1,5 @@
+id_estacion,nombre,zona_id,latitud,longitud
+EST-1,Estación 1,INU-01,10.96,-74.7811
+EST-2,Estación 2,INU-02,10.973017,-74.762159
+EST-3,Estación 3,INU-03,10.996355,-74.759411
+EST-4,Estación 4,INU-04,10.973162,-74.795794

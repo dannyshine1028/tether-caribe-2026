@@ -1,0 +1,9 @@
+medida_id,tipo,costo_cop,descripcion
+M-01,mitigar,18000000,Obra hidráulica menor; reduce amenaza de inundación
+M-02,mitigar,12000000,Refuerzo de cubierta y muros; reduce vulnerabilidad física
+M-03,mitigar,9500000,Canales y sumideros; reduce amenaza de inundación
+M-04,mitigar,2500000,Retiro de vegetación; reduce amenaza de incendio
+M-05,reubicar,30000000,Traslado y alojamiento; lleva exposición a cero
+M-06,vigilar,1200000,Sensor y alerta por umbral
+M-07,vigilar,350000,Inspección y actualización de ficha
+M-08,comunicar,120000,Ficha y mensajes por hogar

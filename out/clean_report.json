@@ -1,0 +1,13 @@
+{
+  "duplicados_ids": 5,
+  "fuera_de_ciudad_ids": 0,
+  "barrio_normalizado": 561,
+  "pendiente_fuera_de_rango": 4,
+  "coordenadas_invertidas": 12,
+  "estado_vacio_o_desconocido": 5,
+  "pendiente_faltante": 6,
+  "material_vacio_o_desconocido": 2,
+  "duplicados_eliminados": 5,
+  "filas_entrada": 915,
+  "filas_salida": 910
+}

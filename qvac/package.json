@@ -1,0 +1,18 @@
+{
+  "name": "territorio-previene-qvac",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Puente de inferencia 100% local con QVAC para Territorio Previene (Tether Caribe Hack 2026)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs"
+  },
+  "dependencies": {
+    "@qvac/embed-llamacpp": "^0.62.0",
+    "@qvac/sdk": "0.26.0"
+  }
+}
