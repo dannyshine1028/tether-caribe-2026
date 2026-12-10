@@ -234,6 +234,11 @@ select:focus,input[type=search]:focus,input[type=password]:focus{border-color:va
 .map-tools button:hover{color:var(--txt);background:var(--bg-3)}
 .map-tools button.on{background:var(--accent);color:#fff}
 
+/* El control de zoom de Leaflet nace en la misma esquina que la barra de capas y se
+   solapaba con el botón «Zonas». Se baja justo por debajo de ella:
+   12 (top de .map-tools) + 31 (su alto) + 8 (aire) − 10 (margen propio del control). */
+.map-wrap .leaflet-top.leaflet-left{top:41px}
+
 .hint{
   position:absolute;left:12px;bottom:14px;z-index:600;
   background:rgba(20,25,32,.95);border:1px solid var(--line);border-radius:8px;
