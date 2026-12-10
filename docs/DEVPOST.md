@@ -33,17 +33,20 @@ frente a una contraloría porque **cada número tiene una explicación**.
    duplicados, coordenadas invertidas, barrios con variantes de escritura, pendientes
    imposibles).
 2. **Puntúa los 910 inmuebles** de 0 a 100 y los clasifica en crítico / alto / medio / bajo.
-3. **Explica cada puntaje**: qué variable lo subió, comparado con la mediana de su propia
+3. **Los sitúa en un mapa interactivo**: polígonos de amenaza alta y media, cauces e
+   inmuebles coloreados por nivel, con una lista priorizada y filtros por localidad,
+   barrio, zona y tipo de amenaza.
+4. **Explica cada puntaje**: qué variable lo subió, comparado con la mediana de su propia
    zona (comparar contra cero no informa: en una zona de amenaza alta todos tienen amenaza
    alta).
-4. **Genera un plan por zona** con 7 reglas auditables: medida, inmuebles y personas
+5. **Genera un plan por zona** con 7 reglas auditables: medida, inmuebles y personas
    cubiertas, orden de intervención, costo y meta de reducción **recalculada** aplicando
    la medida — no un descuento inventado.
-5. **Separa roles en el servidor**: la aplicación arranca en consulta pública (solo
+6. **Separa roles en el servidor**: la aplicación arranca en consulta pública (solo
    agregados por zona y barrio); ver datos por vivienda exige una clave que vive en el
    entorno del servidor. Cambiar `?rol=` en la URL devuelve **401**, y los archivos de
    `out/` con datos por inmueble están protegidos igual.
-6. **Exporta en formatos estándar**: GeoJSON (RFC 7946) y CSV (RFC 4180), con el
+7. **Exporta en formatos estándar**: GeoJSON (RFC 7946) y CSV (RFC 4180), con el
    contrato de la API publicado en `/api/openapi.json`. `zonas.geojson` sale con la
    medida, el orden y la meta en las propiedades: se abre en QGIS sin transformar nada.
 
@@ -52,14 +55,16 @@ Con el sample: **11 críticos → 0**, 42 personas en riesgo crítico (4 menores
 
 ### How we built it
 
-**Python determinista** para limpieza, modelo y plan (solo biblioteca estándar, ~1.500
-líneas). Corre dos veces y produce archivos idénticos: verificado con `cmp`. Eso importa
+**Python determinista** para limpieza, modelo y plan (solo biblioteca estándar, 999
+líneas en `pipeline/score.py`; 1.321 contando el generador del sample). Corre dos veces y produce archivos idénticos: verificado con `cmp`. Eso importa
 para una entidad pública — un indicador que cambia al recalcularlo no sirve para rendir
 cuentas.
 
 **Node + `@qvac/sdk`** como puente de inferencia local, sirviendo también la aplicación.
 
-**JS + Leaflet vendorizado** con 558 teselas locales: el mapa funciona sin internet.
+**JS + Leaflet vendorizado** con 558 teselas de **OpenStreetMap** (© colaboradores de
+OpenStreetMap, ODbL) empaquetadas en el repositorio: el mapa funciona sin internet, y la
+atribución se muestra en el propio mapa.
 
 El modelo de riesgo:
 
@@ -89,8 +94,10 @@ diseño más importante del proyecto.
 
 **La latencia.** Una explicación tarda ~50 s en GPU modesta. En un pitch de 5 minutos eso
 es fatal. Añadimos caché en disco con clave = hash del prompt completo (si cambia un dato,
-se recalcula): la segunda consulta tarda **6 ms**. Las explicaciones de la demo se
-pre-generan antes de presentar.
+se recalcula): la segunda consulta se sirve en **milisegundos**. La interfaz dice las dos
+cosas por separado — «servida en 4 ms desde caché · generada en este equipo en 48,9 s» —
+porque enseñar solo el tiempo guardado haría parecer lento al modelo sobre una respuesta
+instantánea. Las explicaciones de la demo se pre-generan antes de presentar.
 
 **Los defectos del sample son la evaluación.** El reto dice explícitamente que los errores
 intencionales forman parte de la evaluación técnica. Por eso no los corregimos en
@@ -100,7 +107,8 @@ tocamos y por qué.
 ### Accomplishments that we're proud of
 
 - **11 críticos → 0** con una meta que se recalcula, no se estima. El CSV expone el
-  `rule_id` de cada zona, así que la decisión es auditable.
+  `regla_id` de cada zona —y `zonas.geojson` lo lleva en sus propiedades—, así que la
+  decisión es auditable.
 - **Cero llamadas a APIs de IA en la nube**, demostrable apagando la red en vivo.
 - La **explicación por inmueble** compara contra la mediana de la zona, que es lo que
   convierte «tiene 83» en «tiene 10 puntos más que su vecino típico por el material y la
@@ -141,10 +149,23 @@ cd qvac && npm install && node server.mjs
 Comprobar sin abrir el navegador:
 
 ```bash
-curl -s http://127.0.0.1:8081/api/health      # modelo local cargado, dispositivo, claves
-curl -s http://127.0.0.1:8081/api/export      # exportaciones disponibles
+curl -s http://127.0.0.1:8081/api/health     # modelo cargado, tiempo de carga, tipo de claves
+curl -s http://127.0.0.1:8081/api/evidencia  # dispositivo de cómputo y llamadas a IA externa: 0
+curl -s http://127.0.0.1:8081/api/export     # exportaciones disponibles
 curl -s "http://127.0.0.1:8081/api/inmuebles?rol=prevencion"   # -> 401 sin clave
 ```
+
+### Imagen de portada
+
+Devpost no deja enviar un proyecto sin al menos una imagen. Ya están generadas en el
+repositorio, en la proporción que pide la galería:
+
+| Archivo | Uso |
+|---|---|
+| `docs/thumbnail-3x2.png` | **portada** (3:2, el formato que recorta Devpost) |
+| `docs/thumbnail.png` | alternativa cuadrada |
+
+Se regeneran con `python3 tools/make_thumbnail.py`.
 
 ### Video demo
 
@@ -164,9 +185,14 @@ python3 tools/record_demo.py               # graba docs/demo.webm y docs/demo.mp
 - [ ] Nombre del proyecto
 - [ ] Tagline
 - [ ] Descripción (arriba)
+- [ ] **Imagen de portada** — `docs/thumbnail-3x2.png`. Sin imagen, Devpost no deja enviar
+- [ ] **Built with** — etiquetas sueltas, sin comillas ni formato: python, node.js, qvac,
+      gguf, llama.cpp, leaflet, geojson, openapi, javascript, html, css
+- [ ] **Categorías / premios** — marcar las dos: «Mayor impacto y potencial de
+      implementación real» y «Mejor implementación tecnológica (Tether)»
 - [ ] **URL del repositorio público de GitHub** — crear y subir (ver `.gitignore`)
 - [ ] **URL del video (≤ 2 min)** — subir `docs/demo.mp4` a YouTube/Vimeo como «no listado»
 - [ ] URL del prototipo o instrucciones de ejecución local
-- [ ] Todos los integrantes registrados en Devpost y añadidos al proyecto
+- [ ] Todos los integrantes registrados en **Luma** y en **Devpost**, y añadidos al proyecto
 - [ ] Confirmar que el equipo no supera 4 personas
 - [ ] Enviar antes de **2026-12-10 16:30 −05**

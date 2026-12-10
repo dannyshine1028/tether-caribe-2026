@@ -297,7 +297,9 @@ function iniciarMapa() {
     minNativeZoom: Z_NATIVO_MIN, maxNativeZoom: Z_NATIVO_MAX,
     bounds: L.latLngBounds(LIMITE_MAPA),
     errorTileUrl: TESELA_VACIA,
-    attribution: 'Datos sintéticos del reto · base cartográfica local',
+    attribution: 'Datos sintéticos del reto · base cartográfica '
+      + '© <a href="https://www.openstreetmap.org/copyright" target="_blank" '
+      + 'rel="noopener">OpenStreetMap</a> (ODbL), empaquetada localmente',
   }).addTo(mapa);
 
   capaZonas = L.layerGroup().addTo(mapa);
@@ -693,6 +695,7 @@ async function explicarConIA(a) {
   out.textContent = 'Pensando con el modelo local…';
   meta.textContent = '';
 
+  const t0 = performance.now();
   try {
     const r = await fetch(rutaAPI('explicar'), {
       method: 'POST',
@@ -709,7 +712,16 @@ async function explicarConIA(a) {
     }
     if (d.que_hacer) partes.push('\nQué hacer: ' + d.que_hacer);
     out.textContent = partes.length ? partes.join('\n') : (j.text || '(sin respuesta)');
-    meta.textContent = `${j.modelo || 'modelo local'} · ${j.tokens || 0} tokens · ${(j.ms / 1000).toFixed(2)} s · ejecución local`;
+    // El servidor devuelve `ms` = lo que costó GENERAR la respuesta. En un acierto de
+    // caché eso es el tiempo de la generación original, no el de esta petición: enseñar
+    // «48 s» sobre una respuesta instantánea hace parecer lento al modelo y contradice
+    // lo que el jurado acaba de ver. Se dicen las dos cosas, cada una por su nombre.
+    const msServida = Math.round(performance.now() - t0);
+    meta.textContent = j.cache
+      ? `${j.modelo || 'modelo local'} · servida en ${msServida} ms desde caché · `
+        + `generada en este equipo en ${(j.ms / 1000).toFixed(1)} s`
+      : `${j.modelo || 'modelo local'} · ${j.tokens || 0} tokens · `
+        + `${(j.ms / 1000).toFixed(2)} s · ejecución local`;
     S.ai.inferencias++;
     pintarBadgeIA(true);
   } catch (err) {

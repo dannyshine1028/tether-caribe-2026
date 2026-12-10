@@ -128,7 +128,7 @@ El modelo no devuelve solo un número:
 
 ## 8. Plan por zona y meta de reducción
 
-Siete reglas, evaluadas en orden; la primera que aplica gana (`rule_id` queda en el CSV
+Siete reglas, evaluadas en orden; la primera que aplica gana (`regla_id` queda en el CSV
 para que la decisión sea auditable).
 
 | id | Condición | Medida |

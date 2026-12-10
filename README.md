@@ -117,7 +117,8 @@ puntos aporta cada uno frente a la mediana de su zona, y las frases de evidencia
 
 ## 6. Plan por zona
 
-Siete reglas, la primera que aplica gana. El `rule_id` queda en el CSV para que la
+Siete reglas, la primera que aplica gana. El `regla_id` queda en el CSV (y en las
+propiedades de `zonas.geojson`) para que la
 decisión sea auditable.
 
 | id | Condición | Medida |
@@ -247,7 +248,9 @@ La aplicación no depende de internet:
 
 - Leaflet y sus estilos están en `web/vendor/`.
 - Las teselas del mapa están en `web/tiles/`: 558 archivos, zoom 12 a 15,
-  sobre la ventana de Barranquilla que cubre todo el sample. `tools/fetch_tiles.py`
+  descargadas de **OpenStreetMap** (© colaboradores de OpenStreetMap, ODbL) y
+  empaquetadas para poder trabajar sin red; la atribución se muestra en el mapa.
+  Abarcan la ventana de Barranquilla donde cae todo el sample. `tools/fetch_tiles.py`
   las regenera. El mapa se limita a esa ventana (`maxBounds`) y reescala el zoom 15
   más allá de z15, así que nunca pide una tesela que no esté empaquetada.
 - Los datos son archivos locales.
