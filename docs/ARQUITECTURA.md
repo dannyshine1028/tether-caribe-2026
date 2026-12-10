@@ -33,18 +33,14 @@ una vez y queda en disco.
 
 ### Endpoints
 
-| Método | Ruta | Acceso | Función |
-|---|---|---|---|
-| GET | `/api/health` | público | estado del modelo, backend (gpu/cpu), tiempo de carga |
-| GET | `/api/evidencia` | público | prueba de ejecución local para el jurado |
-| POST | `/api/sesion` | público | valida la clave de un rol sin entregar datos |
-| GET | `/api/inmuebles?rol=` | según rol | datos **según rol**, autorizados en el servidor |
-| POST | `/api/explicar` | público | explicación en lenguaje natural de un inmueble |
-| POST | `/api/plan` | público | justificación redactada de la medida de una zona |
-| POST | `/api/mensaje` | público | borrador de mensaje para un hogar (**nunca se envía**) |
-| GET | `/api/export` | público | índice de exportaciones |
-| GET | `/api/openapi.json` | público | contrato OpenAPI 3.1 de toda la API |
-| GET | `/api/export/*.geojson\|csv\|json` | mixto | exportaciones (ver §4) |
+| Ruta | Acceso | Función |
+|---|---|---|
+| `/api/health`, `/api/evidencia` | público | estado del modelo y prueba de ejecución local |
+| `/api/explicar`, `/api/plan`, `/api/mensaje` | público | redacción con el modelo local (el mensaje **nunca se envía**) |
+| `/api/sesion` | público | valida la clave de un rol sin entregar datos |
+| `/api/inmuebles?rol=` | según rol | datos autorizados en el servidor |
+| `/api/export`, `/api/openapi.json` | público | índice de exportaciones y contrato OpenAPI 3.1 |
+| `/api/export/…` | mixto | GeoJSON / CSV / JSON (ver §4) |
 
 ### Configuración
 
@@ -101,8 +97,8 @@ explicación determinista como respaldo si el modelo no está disponible.
 
 ## 4. Conexión con sistemas institucionales
 
-La herramienta no se integra en producción con estos sistemas (está fuera del alcance
-del reto), pero el modelo de datos está pensado para absorberlos.
+La integración real está fuera del alcance del reto, pero el modelo de datos está
+pensado para absorber estos sistemas.
 
 | Sistema | Qué aportaría | Cómo entra |
 |---|---|---|
@@ -120,9 +116,9 @@ del reto), pero el modelo de datos está pensado para absorberlos.
   en las propiedades** (medida, regla, orden, cobertura, costo, meta): se abre en QGIS
   o ArcGIS sin transformar nada.
 - **CSV (RFC 4180)** para lo que un funcionario abre en Excel: puntajes, plan, costos,
-  alertas, cola de notificaciones.
-- **REST + JSON** para la API (`/api/*`), con contrato **OpenAPI 3.1** publicado en
-  `/api/openapi.json`: la integración no depende de que alguien lea el código fuente.
+  alertas, notificaciones.
+- **REST + JSON**, con contrato **OpenAPI 3.1** en `/api/openapi.json`: la integración
+  no depende de que alguien lea el código fuente.
 - **CORS** abierto en lectura, para que otra herramienta del municipio consulte desde
   el navegador; las rutas con datos por inmueble siguen exigiendo `X-TP-Clave`.
 - **WGS84 / CRS84** en todas las coordenadas, declarado en los FeatureCollection.
@@ -132,10 +128,9 @@ la clave de rol. Lista completa en `/api/export`.
 
 ### Actualización de datos
 
-El pipeline es idempotente: reemplazar los CSV y volver a correr `score.py` regenera todo.
-Como los subíndices usan anclas fijas y no se re-escalan al conjunto, un puntaje de 72
-sigue significando lo mismo después de la actualización, y los indicadores son
-comparables en el tiempo.
+El pipeline es idempotente: se reemplazan los CSV, se corre `score.py` y se regenera
+todo. Como los subíndices usan anclas fijas y no se re-escalan al conjunto, un puntaje
+de 72 significa lo mismo antes y después, y los indicadores son comparables en el tiempo.
 
 ---
 
@@ -171,9 +166,7 @@ Requisitos: Python 3.10+ (sin dependencias externas) y Node 20+. El GGUF ocupa 3
 
 ## 7. Límites
 
-- No hay integración real con catastro ni SISBÉN: el mapeo está descrito, no ejecutado.
-- El modelo de lenguaje local es pequeño (0,6 B). Redacta bien explicaciones cortas y
-  mensajes; no se le pide razonamiento numérico.
-- Los costos son ficticios (`costos_referencia.csv`) y deben reemplazarse por tarifas
-  reales del municipio antes de comprometer presupuesto.
+- El mapeo a catastro y SISBÉN está descrito, no ejecutado.
+- El modelo local es pequeño (0,6 B): redacta, no razona con números.
+- Los costos son ficticios y deben reemplazarse por tarifas del municipio.
 - La lluvia entra como umbral binario por zona, no como modelo hidrológico.
