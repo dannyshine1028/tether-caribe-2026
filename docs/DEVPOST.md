@@ -59,7 +59,7 @@ cuentas.
 
 **Node + `@qvac/sdk`** como puente de inferencia local, sirviendo también la aplicación.
 
-**JS + Leaflet vendorizado** con 201 teselas locales: el mapa funciona sin internet.
+**JS + Leaflet vendorizado** con 558 teselas locales: el mapa funciona sin internet.
 
 El modelo de riesgo:
 

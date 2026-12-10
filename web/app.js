@@ -46,6 +46,18 @@ const cop = (v) => '$' + nf.format(Math.round(Number(v) || 0));
 // Las teselas viven junto al HTML (web/tiles), así que la ruta es siempre relativa
 // al documento. La API del puente QVAC sí depende de dónde se sirva la app.
 const RUTA_TESELAS = 'tiles/{z}/{x}/{y}.png';
+
+// Ventana cubierta por `web/tiles/` (la misma que descarga tools/fetch_tiles.py).
+// Se usa como límite del mapa: fuera de aquí no hay tesela, así que tampoco se pide.
+const LIMITE_MAPA = [[10.890, -74.920], [11.070, -74.670]];
+const Z_NATIVO_MIN = 12;
+const Z_NATIVO_MAX = 15;
+
+// Tesela neutra para cualquier hueco residual: un cuadro del color del fondo es mucho
+// mejor que el icono de imagen rota, y evita ruido 404 en la consola del jurado.
+const TESELA_VACIA = 'data:image/svg+xml;charset=utf-8,'
+  + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256">'
+    + '<rect width="256" height="256" fill="#0a0c10"/></svg>');
 const rutaAPI = (p) => `${BASE}api/${p}`;
 
 // Claves de rol. Viven en `sessionStorage` (se borran al cerrar la pestaña) y se
@@ -265,14 +277,26 @@ async function iniciar() {
 let mapa, capaZonas, capaPuntos, capaEtiquetas;
 
 function iniciarMapa() {
-  mapa = L.map('map', { zoomControl: true, preferCanvas: true, attributionControl: true })
-    .setView([10.982, -74.79], 13);
+  mapa = L.map('map', {
+    zoomControl: true, preferCanvas: true, attributionControl: true,
+    // El basemap es local y acotado: se impide salirse de la zona descargada en vez
+    // de dejar que el mapa se quede en blanco al arrastrarlo.
+    maxBounds: L.latLngBounds(LIMITE_MAPA),
+    maxBoundsViscosity: 0.9,
+    minZoom: Z_NATIVO_MIN,
+    maxZoom: 17,
+  }).setView([10.982, -74.79], 13);
 
   // Teselas locales @2x (carpeta web/tiles). Si faltan, el fondo queda oscuro
   // pero los polígonos y puntos siguen visibles: la demo nunca depende de la red.
   L.tileLayer(RUTA_TESELAS, {
-    maxZoom: 17, minZoom: 11, tileSize: 256, zoomOffset: 0,
-    detectRetina: false,
+    tileSize: 256, zoomOffset: 0, detectRetina: false,
+    // Hay teselas de z12 a z15. Más allá de z15 Leaflet reescala la de z15 en vez de
+    // pedir uno que no existe: se ve con menos detalle, pero nunca con huecos.
+    minZoom: Z_NATIVO_MIN, maxZoom: 17,
+    minNativeZoom: Z_NATIVO_MIN, maxNativeZoom: Z_NATIVO_MAX,
+    bounds: L.latLngBounds(LIMITE_MAPA),
+    errorTileUrl: TESELA_VACIA,
     attribution: 'Datos sintéticos del reto · base cartográfica local',
   }).addTo(mapa);
 

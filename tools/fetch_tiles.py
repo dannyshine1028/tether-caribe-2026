@@ -11,21 +11,40 @@ from __future__ import annotations
 
 import argparse
 import math
+import struct
 import time
 import urllib.request
 from pathlib import Path
 
-# Ventana geografica de Barranquilla usada por el sample (con margen)
-LAT_MIN, LAT_MAX = 10.930, 11.030
-LON_MIN, LON_MAX = -74.860, -74.720
+# Ventana geografica de Barranquilla usada por el sample (con margen).
+#
+# El margen no es estetico: a z=13 una ventana de navegador de 1440 px pide ~6 teselas
+# de ancho, y con la ventana justa el mapa se quedaba con huecos en los bordes. Estos
+# limites son tambien los que `web/app.js` usa como `maxBounds`, asi que no se puede
+# pedir una tesela que no este descargada.
+LAT_MIN, LAT_MAX = 10.890, 11.070
+LON_MIN, LON_MAX = -74.920, -74.670
 
 TEMPLATE = "https://tile.openstreetmap.org/{z}/{x}/{y}.png"
 OUT = Path(__file__).resolve().parent.parent / "web" / "tiles"
 
-# Las teselas de CARTO ahora exigen API key y devuelven una imagen de error con ese
-# texto. Una tesela valida de OSM en esta zona pesa >3 KB, asi que ese es el umbral
-# para distinguir una descarga buena de un placeholder.
-MIN_BYTES = 3000
+# Antes se descartaba toda tesela de menos de 3 KB, porque CARTO devolvia una imagen
+# de error ("API KEY REQUIRED") de ese tamano. Con OSM ese riesgo no existe, y el
+# umbral rechazaba teselas legitimas: una de mar abierto o de zona vacia es de color
+# casi uniforme y comprime a ~100 bytes. Se valida la estructura del PNG en su lugar.
+PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
+TILE_PX = 256
+
+
+def png_valido(data: bytes) -> tuple[bool, str]:
+    """Una tesela buena es un PNG de 256x256. El tamano en bytes no dice nada:
+    una de mar abierto pesa 103 bytes y es perfectamente valida."""
+    if len(data) < len(PNG_MAGIC) + 16 or not data.startswith(PNG_MAGIC):
+        return False, f"no es PNG ({len(data)} bytes)"
+    ancho, alto = struct.unpack(">II", data[16:24])
+    if (ancho, alto) != (TILE_PX, TILE_PX):
+        return False, f"tamano inesperado {ancho}x{alto}"
+    return True, ""
 
 
 def lon_to_x(lon: float, z: int) -> int:
@@ -51,7 +70,7 @@ def main() -> None:
             for y in range(y0, y1 + 1):
                 total += 1
                 dest = OUT / str(z) / str(x) / f"{y}.png"
-                if dest.exists() and dest.stat().st_size >= MIN_BYTES:
+                if dest.exists() and png_valido(dest.read_bytes())[0]:
                     skipped += 1
                     continue
                 dest.parent.mkdir(parents=True, exist_ok=True)
@@ -60,11 +79,9 @@ def main() -> None:
                     req = urllib.request.Request(url, headers={"User-Agent": "TerritorioPreviene/1.0"})
                     with urllib.request.urlopen(req, timeout=30) as resp:
                         data = resp.read()
-                    # Una imagen de error de CARTO pesa ~2.5 KB. Si no llega al umbral
-                    # se descarta: es preferible un hueco a una tesela que diga
-                    # "API KEY REQUIRED" en medio del mapa.
-                    if len(data) < MIN_BYTES:
-                        raise ValueError(f"tesela sospechosa ({len(data)} bytes)")
+                    bien, motivo = png_valido(data)
+                    if not bien:
+                        raise ValueError(motivo)
                     dest.write_bytes(data)
                     ok += 1
                 except Exception as exc:                      # noqa: BLE001

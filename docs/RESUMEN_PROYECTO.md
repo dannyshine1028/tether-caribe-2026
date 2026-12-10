@@ -76,7 +76,7 @@ Tres decisiones que sostienen el resultado:
 | APIs de IA externas | **0** |
 
 **Prueba para el jurado:** apagar el WiFi y usar la app. Las teselas del mapa son locales
-(201 archivos), Leaflet está vendorizado, los datos son archivos y el modelo ya está en
+(558 archivos), Leaflet está vendorizado, los datos son archivos y el modelo ya está en
 disco. Nada deja de funcionar porque nada dependía de la red.
 
 Las explicaciones de los inmuebles de la demo están **pre-generadas en caché**: la primera

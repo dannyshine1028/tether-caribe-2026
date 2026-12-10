@@ -246,7 +246,10 @@ técnica:
 La aplicación no depende de internet:
 
 - Leaflet y sus estilos están en `web/vendor/`.
-- Las teselas del mapa están en `web/tiles/` (`tools/fetch_tiles.py` las regenera).
+- Las teselas del mapa están en `web/tiles/`: 558 archivos, zoom 12 a 15,
+  sobre la ventana de Barranquilla que cubre todo el sample. `tools/fetch_tiles.py`
+  las regenera. El mapa se limita a esa ventana (`maxBounds`) y reescala el zoom 15
+  más allá de z15, así que nunca pide una tesela que no esté empaquetada.
 - Los datos son archivos locales.
 - La inferencia es local vía QVAC.
 
